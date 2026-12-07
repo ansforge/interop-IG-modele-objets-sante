@@ -28,7 +28,7 @@ jobs:
         run: |
           pip install openpyxl --quiet --break-system-packages
           python3 igSource/script/generate_mos_xlsx.py
-      - uses: ansforge/IG-workflows@main
+      - uses: ansforge/IG-workflows@feat/trust-template-input
         with:
           repo_ig: "./igSource"
           github_page: "true"
@@ -38,3 +38,4 @@ jobs:
           generate_testscript: "false"
           generate_plantuml: "false"
           container_mode: "true"
+          trust_template: "https://github.com/ansforge/IG-template"
