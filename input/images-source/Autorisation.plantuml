@@ -32,9 +32,10 @@ package "Accord" as Accord_part {
   Class "[[StructureDefinition-Engagement.html Engagement]]" as Engagement
 }
 
-ActiviteAutoriseeExercee "*" -- "0..1" EntiteGeographiqueExercice
+ActiviteAutoriseeExercee "*" --> "0..1" EntiteGeographiqueExercice : exercéé dans
 ActiviteAutoriseeExercee "*" -- "*" GroupeCooperationConventionnelle
-ActiviteAutoriseeExercee "*" -- "1" PersonneMorale
+ActiviteAutoriseeExercee "*" <-- "1" PersonneMorale : titulaire
+ActiviteAutoriseeExercee "*" <-- "0..1" PersonneMorale : exploitante
 ActiviteAutoriseeExercee "*" -- "1..*" Engagement
 ActiviteAutoriseeExercee "1" -- "*" CapaciteActiviteAutoriseeExercee
 Engagement "0..1" -- "*" CapaciteActiviteAutoriseeExercee

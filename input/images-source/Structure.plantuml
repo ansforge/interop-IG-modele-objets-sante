@@ -140,7 +140,8 @@ package "Dispositif médical" as Dispositif_médical_part {
 EntiteGeographiqueExercice "1..*" -- "1" PersonneMorale
 EntiteGeographiqueExercice "0..1" -- "*" EntiteGroupementStructure
 EntiteGeographiqueExercice "*" -- "0..1" EtablissementINSEE
-EntiteGeographiqueExercice "1" -- "*" RelationEGE
+EntiteGeographiqueExercice "1..*" --> "*" RelationEGE : portée par
+EntiteGeographiqueExercice "1" --> "*" RelationEGE : porteuse
 EntiteGroupementStructure "*" -- "0..1" PersonneMorale
 GroupeCooperationConventionnelle "*" -- "1" PersonneMorale
 PersonneMorale "1" -- "0..1" UniteLegaleINSEE
@@ -148,9 +149,10 @@ EntiteGeographiqueExercice "0..1" -- "*" SituationExercice
 EntiteGeographiqueExercice "0..1" -- "*" Certificat
 PersonneMorale "0..1" -- "0..1" Certificat
 EntiteGeographiqueExercice "1" -- "*" EquipementMaterielLourd
-EntiteGeographiqueExercice "0..1" -- "*" ActiviteAutoriseeExercee
+EntiteGeographiqueExercice "0..1" <-- "*" ActiviteAutoriseeExercee : exercée dans
 GroupeCooperationConventionnelle "*" -- "*" ActiviteAutoriseeExercee
-PersonneMorale "1" -- "*" ActiviteAutoriseeExercee
+PersonneMorale "1" --> "*" ActiviteAutoriseeExercee : titulaire
+PersonneMorale "0..1" --> "*" ActiviteAutoriseeExercee : exploitante
 EntiteGeographiqueExercice "1" -- "0..1" LicenceExploitation
 EntiteGeographiqueExercice "0..1" -- "*" Engagement
 PersonneMorale "0..1" -- "*" Engagement

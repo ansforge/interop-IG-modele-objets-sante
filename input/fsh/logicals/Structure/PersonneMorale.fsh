@@ -44,5 +44,6 @@ Description: "Une PM-EJ ou Personne Morale / Entité Juridique est une entité r
 * EntiteGroupementStructure 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteGroupementStructure "Lien vers la classe EntiteGroupementStructure" "Lien vers la classe EntiteGroupementStructure"
 * UniteLegaleINSEE 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/UniteLegaleINSEE "Lien vers la classe UniteLegaleINSEE" "Lien vers la classe UniteLegaleINSEE"
 * GroupeCooperationConventionnelle 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/GroupeCooperationConventionnelle "Lien vers la classe GroupeCooperationConventionnelle" "Lien vers la classe GroupeCooperationConventionnelle"
-* ActiviteAutoriseeExercee 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee" "Lien vers la classe ActiviteAutoriseeExercee"
+* ActiviteAutoriseeExerceeExploitee 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee (exploitée )" "Lien vers la classe ActiviteAutoriseeExercee (exploitée)"
+* ActiviteAutoriseeExerceeTitulaire 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee (titulaire)" "Lien vers la classe ActiviteAutoriseeExercee (titulaire)"
 * Engagement 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Engagement "Lien vers la classe Engagement" "Lien vers la classe Engagement"
