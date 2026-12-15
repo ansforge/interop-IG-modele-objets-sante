@@ -72,6 +72,7 @@ Description: "Une EGE ou Entité Géographique d’Exercice correspond au lieu d
 * CapaciteHabitation 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/CapaciteHabitation "Lien vers la classe CapaciteHabitation" "Lien vers la classe CapaciteHabitation"
 * ActiviteAutoriseeExercee 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee" "Lien vers la classe ActiviteAutoriseeExercee"
 * EtablissementINSEE 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EtablissementINSEE "Lien vers la classe EtablissementINSEE" "Lien vers la classe EtablissementINSEE"
+* EntiteGroupementStructure 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteGroupementStructure "Lien vers la classe EntiteGroupementStructure" "Lien vers la classe EntiteGroupementStructure"
 * RelationEGE 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/RelationEGE "Lien vers la classe RelationEGE" "Lien vers la classe RelationEGE"
 * OffreOperationnelle 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/OffreOperationnelle "Lien vers la classe OffreOperationnelle" "Lien vers la classe OffreOperationnelle"
 * OrganisationInterne 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/OrganisationInterne "Lien vers la classe OrganisationInterne" "Lien vers la classe OrganisationInterne"

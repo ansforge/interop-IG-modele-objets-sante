@@ -18,5 +18,6 @@ Description: "Les engagements regroupent l’ensemble des documents permettant d
 * typeEngagement 0..1 Coding "Type d'engagement" "Type d'engagement"
 * typeEngagement from https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r395-engagement?vs (preferred)
 * ActiviteAutoriseeExercee 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee" "Lien vers la classe ActiviteAutoriseeExercee"
+* CapaciteActiviteAutoriseeExercee 0..* https://interop.esante.gouv.fr/ig/mos/StructureDefinition/CapaciteActiviteAutoriseeExercee "Lien vers la classe CapaciteActiviteAutoriseeExercee" "Lien vers la classe CapaciteActiviteAutoriseeExercee"
 * PersonneMorale 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/PersonneMorale "Lien vers la classe PersonneMorale" "Lien vers la classe PersonneMorale"
 * EntiteGeographiqueExercice 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteGeographiqueExercice "Lien vers la classe EntiteGeographiqueExercice" "Lien vers la classe EntiteGeographiqueExercice"

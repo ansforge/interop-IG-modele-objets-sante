@@ -15,4 +15,5 @@ Description: "En complément de l'utilisation d'une unité de mesure, la capacit
 * typeLogement 0..1 Coding "Type de logement concerné par la mesure de capacité" "Type de logement concerné par la mesure de capacité"
 * typeLogement from https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r388-type-logement?vs (preferred)
 * ActiviteAutoriseeExercee 1..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/ActiviteAutoriseeExercee "Lien vers la classe ActiviteAutoriseeExercee" "Lien vers la classe ActiviteAutoriseeExercee"
+* Engagement 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/Engagement "Lien vers la classe Engagement" "Lien vers la classe Engagement"
 * MesureCapacite 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/MesureCapacite "Lien vers la classe MesureCapacite" "Lien vers la classe MesureCapacite"

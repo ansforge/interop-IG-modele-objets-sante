@@ -10,3 +10,4 @@ Description: "Les membres d'un groupement  de structure  sont des  PM-EJ ou des 
 * role from https://smt.esante.gouv.fr/fhir/CodeSystem/tre-r360-type-role-entite-groupe?vs (preferred)
 * PersonneMorale 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/PersonneMorale "Lien vers la classe PersonneMorale" "Lien vers la classe PersonneMorale"
 * GroupementStructure 1..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/GroupementStructure "Lien vers la classe GroupementStructure" "Lien vers la classe GroupementStructure"
+* EntiteGeographiqueExercice 0..1 https://interop.esante.gouv.fr/ig/mos/StructureDefinition/EntiteGeographiqueExercice "Lien vers la classe EntiteGeographiqueExercice" "Lien vers la classe EntiteGeographiqueExercice"

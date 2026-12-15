@@ -37,5 +37,6 @@ ActiviteAutoriseeExercee "*" -- "*" GroupeCooperationConventionnelle
 ActiviteAutoriseeExercee "*" -- "1" PersonneMorale
 ActiviteAutoriseeExercee "*" -- "1..*" Engagement
 ActiviteAutoriseeExercee "1" -- "*" CapaciteActiviteAutoriseeExercee
+Engagement "0..1" -- "*" CapaciteActiviteAutoriseeExercee
 
 @enduml
