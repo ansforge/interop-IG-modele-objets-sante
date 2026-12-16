@@ -16,7 +16,7 @@ Class "[[StructureDefinition-DossierPersonnePriseCharge.html DossierPersonnePris
   identifiantDossier : Identifier [0..1]
 }
 
-Class "[[StructureDefinition-DocumentDossierPersonnePriseCharge.html DocumentDossierPersonnePriseCharge]]" as DocumentDossierPersonnePriseCharge {
+Class "[[StructureDefinition-DocumentDossierPersonnePriseCharge.html DocumentDossierPersonnePriseCharge]]" as DocumentDossierPersonnePriseCharge #LightCyan {
   typeDocument : Coding [1..1]
 }
 
@@ -45,6 +45,10 @@ package "Dispositif médical" as Dispositif_médical_part {
   Class "[[StructureDefinition-DispositifMedical.html DispositifMedical]]" as DispositifMedical
 }
 
+package "Classes communes" as Classes_communes_part {
+  Class "[[StructureDefinition-Document.html Document]]" as Document
+}
+
 Demande "1" -- "*" Decision
 Demande "*" -- "*" DocumentDossierPersonnePriseCharge
 Demande "*" -- "1" DossierPersonnePriseCharge
@@ -55,5 +59,6 @@ NoteLiaison "*" -- "1" PersonnePriseCharge
 NoteLiaison "*" -- "0..1" Professionnel
 NoteLiaison "*" -- "0..1" EntiteGeographiqueExercice
 NoteLiaison "*" -- "0..1" DispositifMedical
+DocumentDossierPersonnePriseCharge --|> Document
 
 @enduml

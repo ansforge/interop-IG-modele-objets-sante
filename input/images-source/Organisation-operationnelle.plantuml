@@ -1,13 +1,13 @@
 @startuml
 !theme carbon-gray
 
-Class "[[StructureDefinition-PoleActivite.html PoleActivite]]" as PoleActivite {
+Class "[[StructureDefinition-PoleActivite.html PoleActivite]]" as PoleActivite #LightCyan {
 }
 
-Class "[[StructureDefinition-StructureInterne.html StructureInterne]]" as StructureInterne {
+Class "[[StructureDefinition-StructureInterne.html StructureInterne]]" as StructureInterne #LightCyan {
 }
 
-Class "[[StructureDefinition-UniteFonctionnelle.html UniteFonctionnelle]]" as UniteFonctionnelle {
+Class "[[StructureDefinition-UniteFonctionnelle.html UniteFonctionnelle]]" as UniteFonctionnelle #LightCyan {
 }
 
 Class "[[StructureDefinition-OrganisationInterne.html OrganisationInterne]]" as OrganisationInterne {
@@ -38,5 +38,8 @@ OrganisationInterne "*" -- "*" OrganisationInterne
 OrganisationInterne "0..1" -- "1..*" OffreOperationnelle
 OrganisationInterne "*" -- "*" Agenda
 OrganisationInterne "*" -- "*" RendezVous
+PoleActivite --|> OrganisationInterne
+StructureInterne --|> OrganisationInterne
+UniteFonctionnelle --|> OrganisationInterne
 
 @enduml

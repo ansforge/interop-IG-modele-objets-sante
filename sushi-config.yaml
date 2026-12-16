@@ -46,6 +46,8 @@ pages:
             title : Dossier
         offre-operationnelle.md:
             title : Offre opérationnelle
+        organisation-operationnelle.md:
+            title : Organisation opérationnelle
         ppec.md:
             title: Personne prise en charge        
         professionnel.md:
@@ -74,6 +76,7 @@ menu:
       Dispositif médical : dispositif-medical.html
       Dossier : dossier.html
       Offre opérationnelle : offre-operationnelle.html
+      Organisation opérationnelle : organisation-operationnelle.md
       Personne prise en charge: ppec.html
       Professionnel: professionnel.html
       # Professionnel_2: professionnel_2.html

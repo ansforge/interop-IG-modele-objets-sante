@@ -29,6 +29,26 @@ Class "[[StructureDefinition-Engagement.html Engagement]]" as Engagement {
   typeEngagement : Coding [0..1]
 }
 
+Class "[[StructureDefinition-Arrete.html Arrete]]" as Arrete #LightCyan {
+  dateArrete : date [0..1]
+  motifArrete : Coding [0..1]
+  numeroArrete : Identifier [0..1]
+}
+
+Class "[[StructureDefinition-Convention.html Convention]]" as Convention #LightCyan {
+  numeroConvention : Identifier [0..1]
+  numeroHabilitationAideSociale : Identifier [0..1]
+  titre : string [0..1]
+  dateDebutConvention : date [0..1]
+  dateFinConvention : date [0..1]
+}
+
+Class "[[StructureDefinition-Label.html Label]]" as Label #LightCyan {
+  dateDebutLabel : date [0..1]
+  dateEcheanceLabel : date [0..1]
+  numeroLabel : Identifier [0..1]
+}
+
 package "Structure" as Structure_part {
   Class "[[StructureDefinition-PersonneMorale.html PersonneMorale]]" as PersonneMorale
   Class "[[StructureDefinition-EntiteGeographiqueExercice.html EntiteGeographiqueExercice]]" as EntiteGeographiqueExercice
@@ -49,5 +69,8 @@ Engagement "*" -- "0..1" EntiteGeographiqueExercice
 LicenceExploitation "0..1" -- "1" EntiteGeographiqueExercice
 Engagement "1..*" -- "*" ActiviteAutoriseeExercee
 Engagement "0..1" -- "*" CapaciteActiviteAutoriseeExercee
+Arrete --|> Engagement
+Convention --|> Engagement
+Label --|> Engagement
 
 @enduml

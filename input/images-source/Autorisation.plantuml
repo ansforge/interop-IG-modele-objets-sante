@@ -15,6 +15,94 @@ Class "[[StructureDefinition-ActiviteAutoriseeExercee.html ActiviteAutoriseeExer
   typeActiviteSMSSE : Coding [0..1]
 }
 
+Class "[[StructureDefinition-ActiviteEnseignementRegulee.html ActiviteEnseignementRegulee]]" as ActiviteEnseignementRegulee #LightCyan {
+  activite : Coding [0..1]
+  agregatActiviteEnseignementNiv1 : Coding [0..1]
+  agregatActiviteEnseignementNiv2 : Coding [0..1]
+  agregatActiviteEnseignementNiv3 : Coding [0..1]
+  agregatPublicNiv1 : Coding [0..1]
+  agregatPublicNiv2 : Coding [0..1]
+  modeFonctionnement : Coding [0..1]
+  public : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteMedicoSocialeRegulee.html ActiviteMedicoSocialeRegulee]]" as ActiviteMedicoSocialeRegulee #LightCyan {
+  activite : Coding [0..1]
+  agregatActiviteSocialeReguleeNiv1 : Coding [0..1]
+  agregatActiviteSocialeReguleeNiv2 : Coding [0..1]
+  agregatActiviteSocialeReguleeNiv3 : Coding [0..1]
+  agregatPublicNiv1 : Coding [0..1]
+  agregatPublicNiv2 : Coding [0..1]
+  modeFonctionnement : Coding [0..1]
+  public : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteSanitaireDiverseRegulee.html ActiviteSanitaireDiverseRegulee]]" as ActiviteSanitaireDiverseRegulee #LightCyan {
+  activite : Coding [0..1]
+  agregatActiviteSanitaireDiverseReguleeNiv1 : Coding [0..1]
+  agregatActiviteSanitaireDiverseReguleeNiv2 : Coding [0..1]
+  agregatActiviteSanitaireDiverseReguleeNiv3 : Coding [0..1]
+  agregatPublicNiv1 : Coding [0..1]
+  agregatPublicNiv2 : Coding [0..1]
+  modeFonctionnement : Coding [0..1]
+  public : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteSOCialeRegulee.html ActiviteSOCialeRegulee]]" as ActiviteSOCialeRegulee #LightCyan {
+  activite : Coding [0..1]
+  ageMinAutorise : Patientele [0..1]
+  ageMaxAutorise : Patientele [0..1]
+  ageMinInstalle : Patientele [0..1]
+  ageMaxInstalle : Patientele [0..1]
+  agregatActiviteSocialeReguleeNiv1 : Coding [0..1]
+  agregatActiviteSocialeReguleeNiv2 : Coding [0..1]
+  agregatActiviteSocialeReguleeNiv3 : Coding [0..1]
+  agregatPublicNiv1 : Coding [0..1]
+  agregatPublicNiv2 : Coding [0..1]
+  dateDerniereInstallation : date [0..1]
+  indicateurSuppressionInstallation : boolean [0..1]
+  modeFonctionnement : Coding [0..1]
+  public : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteSoinAutoriseeAMF.html ActiviteSoinAutoriseeAMF]]" as ActiviteSoinAutoriseeAMF #LightCyan {
+  activite : Coding [0..1]
+  forme : Coding [0..1]
+  modalite : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteSoinAutoriseeAMM.html ActiviteSoinAutoriseeAMM]]" as ActiviteSoinAutoriseeAMM #LightCyan {
+  activite : Coding [0..1]
+  declaration : Coding [0..1]
+  mention : Coding [0..1]
+  modalite : Coding [0..1]
+  pratiqueTherapeutiqueSpecifique : Coding [0..1]
+}
+
+Class "[[StructureDefinition-ActiviteSoumiseReconnaissance.html ActiviteSoumiseReconnaissance]]" as ActiviteSoumiseReconnaissance #LightCyan {
+  activite : Coding [0..1]
+  modalite : Coding [0..1]
+  forme : Coding [0..1]
+  dateReconnaissance : date [0..1]
+}
+
+Class "[[StructureDefinition-AutreActiviteSoumiseAutorisation.html AutreActiviteSoumiseAutorisation]]" as AutreActiviteSoumiseAutorisation #LightCyan {
+  activite : Coding [0..1]
+  modalite : Coding [0..1]
+  forme : Coding [0..1]
+  dateLimite : date [0..1]
+  dateLimiteDepot : date [0..1]
+  dateLimiteVisiteConformite : date [0..1]
+  dateVisiteConformite : date [0..1]
+  numeroDecision : string [0..1]
+}
+
+Class "[[StructureDefinition-EquipementMaterielLourd.html EquipementMaterielLourd]]" as EquipementMaterielLourd #LightCyan {
+  activite : Coding [0..1]
+  marque : string [0..1]
+  numeroSerie : string [0..1]
+}
+
 Class "[[StructureDefinition-CapaciteActiviteAutoriseeExercee.html CapaciteActiviteAutoriseeExercee]]" as CapaciteActiviteAutoriseeExercee {
   genreConcerne : Coding [0..1]
   habilitation : Coding [0..1]
@@ -32,12 +120,22 @@ package "Accord" as Accord_part {
   Class "[[StructureDefinition-Engagement.html Engagement]]" as Engagement
 }
 
-ActiviteAutoriseeExercee "*" --> "0..1" EntiteGeographiqueExercice : exercéé dans
+ActiviteAutoriseeExercee "*" --> "0..1" EntiteGeographiqueExercice : exercéé dans >
 ActiviteAutoriseeExercee "*" -- "*" GroupeCooperationConventionnelle
-ActiviteAutoriseeExercee "*" <-- "1" PersonneMorale : titulaire
-ActiviteAutoriseeExercee "*" <-- "0..1" PersonneMorale : exploitante
+ActiviteAutoriseeExercee "*" -- "1" PersonneMorale : titulaire <
+ActiviteAutoriseeExercee "*" -- "0..1" PersonneMorale : exploitante <
 ActiviteAutoriseeExercee "*" -- "1..*" Engagement
 ActiviteAutoriseeExercee "1" -- "*" CapaciteActiviteAutoriseeExercee
 Engagement "0..1" -- "*" CapaciteActiviteAutoriseeExercee
+ActiviteEnseignementRegulee --|> ActiviteAutoriseeExercee
+ActiviteMedicoSocialeRegulee --|> ActiviteAutoriseeExercee
+ActiviteSanitaireDiverseRegulee --|> ActiviteAutoriseeExercee
+ActiviteSOCialeRegulee --|> ActiviteAutoriseeExercee
+ActiviteSoinAutoriseeAMF --|> ActiviteAutoriseeExercee
+ActiviteSoinAutoriseeAMM --|> ActiviteAutoriseeExercee
+ActiviteSoumiseReconnaissance --|> ActiviteAutoriseeExercee
+AutreActiviteSoumiseAutorisation --|> ActiviteAutoriseeExercee
+EquipementMaterielLourd --|> ActiviteAutoriseeExercee
+EquipementMaterielLourd "0..*" -- "1" EntiteGeographiqueExercice
 
 @enduml

@@ -1,5 +1,5 @@
 Logical: UniteFonctionnelle
-Parent: $Base
+Parent: OrganisationInterne
 Id: UniteFonctionnelle
 Title: "UniteFonctionnelle"
 Description: "L'unité fonctionnelle (UF) désigne la plus petite unité compatible avec les contraintes de gestion qui présente une activité médicale homogène."

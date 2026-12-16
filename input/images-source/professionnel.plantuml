@@ -80,6 +80,50 @@ Class NiveauFormation #LightBlue {
   dateFin : date [0..1]
 }
 
+Class "[[StructureDefinition-CapaciteSavoirfaire.html CapaciteSavoirfaire]]" as CapaciteSavoirfaire #LightCyan {
+  capaciteSavoirFaire : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceExclusive.html CompetenceExclusive]]" as CompetenceExclusive #LightCyan {
+  competenceExclusive : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceMedecine.html CompetenceMedecine]]" as CompetenceMedecine #LightCyan {
+  competenceMedecine : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceMetier.html CompetenceMetier]]" as CompetenceMetier #LightCyan {
+  competenceMetier : Coding [0..1]
+}
+
+Class "[[StructureDefinition-DESCNonQualifiant.html DESCNonQualifiant]]" as DESCNonQualifiant #LightCyan {
+  DESCNonQualifiant : Coding [0..1]
+}
+
+Class "[[StructureDefinition-droitExerciceComplementaire.html DroitExerciceComplementaire]]" as DroitExerciceComplementaire #LightCyan {
+  droitExerciceComplementaire : Coding [0..1]
+}
+
+Class "[[StructureDefinition-FonctionQualifiee.html FonctionQualifiee]]" as FonctionQualifiee #LightCyan {
+  fonctionQualifiee : Coding [0..1]
+}
+
+Class "[[StructureDefinition-OrientationParticuliere.html OrientationParticuliere]]" as OrientationParticuliere #LightCyan {
+  orientationParticuliere : Coding [0..1]
+}
+
+Class "[[StructureDefinition-QualificationPAC.html QualificationPAC]]" as QualificationPAC #LightCyan {
+  qualificationPAC : Coding [0..1]
+}
+
+Class "[[StructureDefinition-Specialite.html Specialite]]" as Specialite #LightCyan {
+  specialite : Coding [0..1]
+}
+
+Class "[[StructureDefinition-SurspecialiteTransversale.html SurspecialiteTransversale]]" as SurspecialiteTransversale #LightCyan {
+  surspecialiteTransversale : Coding [0..1]
+}
+
 package "Dispositif d'authentification" as Dispositif_d'authentification_part {
   Class "[[StructureDefinition-Certificat.html Certificat]]" as Certificat
   Class "[[StructureDefinition-CarteProfessionnel.html CarteProfessionnel]]" as CarteProfessionnel
@@ -129,5 +173,16 @@ SituationOperationnelle "*" -- "1" OffreOperationnelle
 ExerciceProfessionnel --> InscriptionOrdre : 0..*
 ExerciceProfessionnel --> AttributionParticuliere : 0..1
 ExerciceProfessionnel --> NiveauFormation : 0..*
+CapaciteSavoirfaire --|> SavoirFaire
+CompetenceExclusive --|> SavoirFaire
+CompetenceMedecine --|> SavoirFaire
+CompetenceMetier --|> SavoirFaire
+DESCNonQualifiant --|> SavoirFaire
+SavoirFaire <|- DroitExerciceComplementaire
+SavoirFaire <|-- FonctionQualifiee
+SavoirFaire <|-- OrientationParticuliere
+SavoirFaire <|-- QualificationPAC
+SavoirFaire <|-- Specialite
+SavoirFaire <|-- SurspecialiteTransversale
 
 @enduml

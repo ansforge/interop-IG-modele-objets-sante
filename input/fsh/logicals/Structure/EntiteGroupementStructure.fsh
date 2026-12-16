@@ -1,5 +1,5 @@
 Logical: EntiteGroupementStructure
-Parent: $Base
+Parent: Membre
 Id: EntiteGroupementStructure
 Title: "EntiteGroupementStructure"
 Description: "Les membres d'un groupement  de structure  sont des  PM-EJ ou des EGE"

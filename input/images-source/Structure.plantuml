@@ -37,7 +37,7 @@ Class "[[StructureDefinition-EntiteGeographiqueExercice.html EntiteGeographiqueE
   typeIdNatStruct : Coding [0..1]
 }
 
-Class "[[StructureDefinition-EntiteGroupementStructure.html EntiteGroupementStructure]]" as EntiteGroupementStructure {
+Class "[[StructureDefinition-EntiteGroupementStructure.html EntiteGroupementStructure]]" as EntiteGroupementStructure #LightCyan {
   role : Coding [0..*]
 }
 
@@ -49,7 +49,7 @@ Class "[[StructureDefinition-EtablissementINSEE.html EtablissementINSEE]]" as Et
   siret : Identifier [0..1]
 }
 
-Class "[[StructureDefinition-GroupeCooperationConventionnelle.html GroupeCooperationConventionnelle]]" as GroupeCooperationConventionnelle {
+Class "[[StructureDefinition-GroupeCooperationConventionnelle.html GroupeCooperationConventionnelle]]" as GroupeCooperationConventionnelle #LightCyan {
   autoriteRegulation : Coding [0..1]
   nomGroupeGCC : string [0..1]
   typeGroupeGCC : Coding [0..1]
@@ -87,6 +87,27 @@ Class "[[StructureDefinition-UniteLegaleINSEE.html UniteLegaleINSEE]]" as UniteL
   dateINSEECreationEntreprise : date [0..1]
   denominationINSEE : string [0..1]
   siren : Identifier [0..1]
+}
+
+Class "[[StructureDefinition-DocumentStructure.html DocumentStructure]]" as DocumentStructure #LightCyan {
+  description : string [0..1]
+  indicateurJustificatif : boolean [0..1]
+  typeDocumentStructure : Coding [0..1]
+}
+
+Class "[[StructureDefinition-EvenementStructure.html EvenementStructure]]" as EvenementStructure #LightCyan {
+  etatObjet : Coding [0..1]
+  macroEtatObjet : Coding [0..1]
+  systemeInformation : Coding [0..1]
+  typeEvenementStructure : Coding [0..1]
+}
+
+Class "[[StructureDefinition-GroupementStructure.html GroupementStructure]]" as GroupementStructure #LightCyan {
+  typeGroupeGCO : Coding [0..1]
+}
+
+Class "[[StructureDefinition-GroupeCooperationOrganique.html GroupeCooperationOrganique]]" as GroupeCooperationOrganique #LightCyan {
+  role : Coding [0..1]
 }
 
 package "Professionnel" as Professionnel_part {
@@ -137,22 +158,30 @@ package "Dispositif médical" as Dispositif_médical_part {
   Class "[[StructureDefinition-DispositifMedical.html DispositifMedical]]" as DispositifMedical
 }
 
+package "Classes communes" as Classes_communes_part {
+  Class "[[StructureDefinition-Document.html Document]]" as Document
+  Class "[[StructureDefinition-Evenement.html Evenement]]" as Evenement
+  Class "[[StructureDefinition-Groupement.html Groupement]]" as Groupement
+  Class "[[StructureDefinition-Membre.html Membre]]" as Membre
+}
+
 EntiteGeographiqueExercice "1..*" -- "1" PersonneMorale
 EntiteGeographiqueExercice "0..1" -- "*" EntiteGroupementStructure
 EntiteGeographiqueExercice "*" -- "0..1" EtablissementINSEE
-EntiteGeographiqueExercice "1..*" --> "*" RelationEGE : portée par
-EntiteGeographiqueExercice "1" --> "*" RelationEGE : porteuse
+EntiteGeographiqueExercice "1..*" -- "*" RelationEGE : portée par >
+EntiteGeographiqueExercice "1" -- "*" RelationEGE : porteuse >
 EntiteGroupementStructure "*" -- "0..1" PersonneMorale
+EntiteGroupementStructure "*" -- "1..1" GroupementStructure
 GroupeCooperationConventionnelle "*" -- "1" PersonneMorale
 PersonneMorale "1" -- "0..1" UniteLegaleINSEE
 EntiteGeographiqueExercice "0..1" -- "*" SituationExercice
 EntiteGeographiqueExercice "0..1" -- "*" Certificat
 PersonneMorale "0..1" -- "0..1" Certificat
 EntiteGeographiqueExercice "1" -- "*" EquipementMaterielLourd
-EntiteGeographiqueExercice "0..1" <-- "*" ActiviteAutoriseeExercee : exercée dans
+EntiteGeographiqueExercice "0..1" -- "*" ActiviteAutoriseeExercee : exercée dans <
 GroupeCooperationConventionnelle "*" -- "*" ActiviteAutoriseeExercee
-PersonneMorale "1" --> "*" ActiviteAutoriseeExercee : titulaire
-PersonneMorale "0..1" --> "*" ActiviteAutoriseeExercee : exploitante
+PersonneMorale "1" -- "*" ActiviteAutoriseeExercee : titulaire >
+PersonneMorale "0..1" -- "*" ActiviteAutoriseeExercee : exploitante >
 EntiteGeographiqueExercice "1" -- "0..1" LicenceExploitation
 EntiteGeographiqueExercice "0..1" -- "*" Engagement
 PersonneMorale "0..1" -- "*" Engagement
@@ -165,5 +194,12 @@ EntiteGeographiqueExercice "0..1" -- "*" NoteLiaison
 EntiteGeographiqueExercice "*" -- "*" Agenda
 EntiteGeographiqueExercice "*" -- "*" RendezVous
 PersonneMorale "1" -- "*" DispositifMedical
+DocumentStructure --|> Document
+EvenementStructure --|> Evenement
+GroupementStructure --|> Groupement
+GroupeCooperationOrganique --|> GroupementStructure
+GroupeCooperationConventionnelle --|> GroupementStructure
+EntiteGroupementStructure --|> Membre
+
 
 @enduml
