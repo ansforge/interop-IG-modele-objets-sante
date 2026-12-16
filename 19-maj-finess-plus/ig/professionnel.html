@@ -1,0 +1,772 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+    <title>Professionnel - Modèle des Objets de Santé (MOS) v0.1.0-ballot</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link rel="stylesheet" href="fhir.css"/>
+
+    <!-- Bootstrap core CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap-fhir.css"/>
+
+    <!-- Project extras -->
+    <link rel="stylesheet" href="assets/css/project.css"/>
+    <link rel="stylesheet" href="assets/css/pygments-manni.css"/>
+    <link rel="stylesheet" href="assets/css/jquery-ui.css"/>
+  	<link rel="stylesheet" href="assets/css/prism.css"/>
+    <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script src="fhir-table-scripts.js" type="text/javascript"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- [if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif] -->
+
+    <!-- Favicons -->
+    <link sizes="144x144" rel="fhir-logo" href="assets/ico/icon-fhir-144.png"/>
+    <link sizes="114x114" rel="fhir-logo" href="assets/ico/icon-fhir-114.png"/>
+    <link sizes="72x72" rel="fhir-logo" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+
+    <style type="text/css">h2{--heading-prefix:"3.11"}
+    h3,h4,h5,h6{--heading-prefix:"3.11"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a no-external="true" id="hl7-search-lnk" href="https://esante.gouv.fr/produits-services/ci-sis"><img src="assets/images/ci-sis-logo.jpeg" alt="Visit the CI-SIS website" height="50"/> </a>
+  </div>
+  <div style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; " id="ans-nav">
+    <a no-external="true" id="hl7-logo" href="https://esante.gouv.fr/"><img src="assets/images/logo-ANS.svg" alt="ANS Logo" height="50"/></a>
+  </div>
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">Modèle des Objets de Santé (MOS)</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0-ballot - public-comment
+
+
+
+  France (la)
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!-- status-bar -->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" data-toggle="collapse" type="button" class="navbar-toggle">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a href="http://hl7.org/fhir/R4/index.html" class="navbar-brand hidden">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml -->
+
+<ul class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li>
+    <a href="classes_communes.html">Classes communes</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Composants élémentaires
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="accompagnant.html">Accompagnant</a>
+      </li>
+      <li>
+        <a href="accord.html">Accord</a>
+      </li>
+      <li>
+        <a href="agenda.html">Agenda</a>
+      </li>
+      <li>
+        <a href="autorisation.html">Autorisation</a>
+      </li>
+      <li>
+        <a href="dispo-authent.html">Dispositif d'authentification</a>
+      </li>
+      <li>
+        <a href="dispositif-medical.html">Dispositif médical</a>
+      </li>
+      <li>
+        <a href="dossier.html">Dossier</a>
+      </li>
+      <li>
+        <a href="offre-operationnelle.html">Offre opérationnelle</a>
+      </li>
+      <li>
+        <a href="organisation-operationnelle.html">Organisation opérationnelle</a>
+      </li>
+      <li>
+        <a href="ppec.html">Personne prise en charge</a>
+      </li>
+      <li>
+        <a href="professionnel.html">Professionnel</a>
+      </li>
+      <li>
+        <a href="ressops.html">Ressources opérationnelles</a>
+      </li>
+      <li>
+        <a href="structure.html">Structure</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a href="change_notes.html">Historique</a>
+  </li>
+  <li>
+    <a href="https://interop.esante.gouv.fr/ig/documentation/" target="_blank">Documentation</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!-- status-bar -->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href="toc.html"><b>Table of Contents</b></a></li><li><a href="composants_elementaires.html"><b>Composants élémentaires</b></a></li><li><b>Professionnel</b></li>
+
+          <span style="float:right;">
+
+            <a href="ppec.html">&lt;prev</a> | 
+
+            <a href="#bottom">bottom</a>
+
+          | <a href="ressops.html">next&gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!-- ReleaseHeader --><p id="publish-box">Modèle des Objets de Santé (MOS) - version de développement local (intégration continue v0.1.0-ballot) construite par les outils de publication FHIR (HL7&reg; FHIR&reg; Standard). Voir le <a href="https://interop.esante.gouv.fr/ig/mos/history.html">répertoire des versions publiées</a></p><!-- EndReleaseHeader -->
+  <h2>Professionnel</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown. -->
+</div>
+<p>Cette partie présente les différents concepts utilisés pour définir et caractériser un professionnel (Personne physique) et ses modalités d'exercice.</p>
+
+<h3 id="remarques">Remarques</h3>
+
+<ul>
+  <li>Les définitions des classes et attributs de cette partie sont toujours sujettes à des ajouts en concertation avec les autorités d'enregistrement (AE) lors de l'étude de nouveaux concepts.</li>
+  <li>La classe "SavoirFaire" et ses classes spécialisées sont décrites dans cette partie, dans un diagramme dédié.</li>
+  <li>La classe "Diplome" et ses classes spécialisées sont décrites dans la partie "Classes Communes", dans un diagramme dédié.</li>
+  <li>Les classes non déployées, c'est à dire celles dont les attributs sont masqués, sont décrites dans leur propre partie (ou package).</li>
+</ul>
+
+<!-- CSS pour les contrôles SVG interactifs -->
+<style>
+/* ===========================
+   CONTENEUR SVG - MODE NORMAL
+   =========================== */
+.svg-wrap {
+  position: relative;
+  cursor: default;
+  overflow: visible !important;
+  text-align: center;
+}
+
+.svg-wrap > p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svg-wrap svg {
+  transition: transform 0.1s ease-out;
+  display: block;
+  margin: 0 auto;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* ===========================
+   CONTENEUR SVG - FULLSCREEN
+   =========================== */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) {
+  background: white;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) > p {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) svg {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+/* Curseur grabbing pendant le drag */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen).grabbing {
+  cursor: grabbing;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen).grabbing * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* ===========================
+   BOUTONS DE CONTRÔLE
+   =========================== */
+.svg-controls {
+  z-index: 99999 !important;
+  position: absolute !important;
+  top: 8px !important;
+  right: 8px !important;
+}
+
+.svg-controls .btn {
+  opacity: 0.9;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+  transition: none !important;
+  z-index: 99999 !important;
+  border-radius: 0.25rem !important;
+  position: relative;
+  background: white;
+  color: var(--body-color);
+}
+
+/* Surcharge Bootstrap btn-group-vertical */
+.svg-controls.btn-group-vertical .btn {
+  border-radius: 0.25rem !important;
+  margin-top: 2px;
+}
+
+/* Boutons zoom cachés en mode normal */
+.svg-controls .svg-zoom-in,
+.svg-controls .svg-zoom-out,
+.svg-controls .svg-zoom-reset {
+  display: none;
+}
+
+/* Boutons zoom visibles en fullscreen */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-in,
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-out,
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-reset {
+  display: block;
+}
+
+/* Z-index élevé pour les contrôles en fullscreen */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls {
+  z-index: 99999 !important;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .btn {
+  z-index: 99999 !important;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .btn:is(:hover, :focus, :active) {
+  z-index: 99999 !important;
+}
+</style>
+
+<div style="width:100%;" class="figure svg-wrap">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button title="Zoom avant" class="btn btn-light btn-sm svg-zoom-in">&#x1F50D;+</button>
+    <button title="Zoom arrière" class="btn btn-light btn-sm svg-zoom-out">&#x1F50D;−</button>
+    <button title="Réinitialiser" class="btn btn-light btn-sm svg-zoom-reset">↻</button>
+    <button title="Plein écran" class="btn btn-light btn-sm svg-fullscreen">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    <!-- ?xml version="1.0" encoding="us-ascii" standalone="no"? --><svg contentstyletype="text/css" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3550 1155" zoomAndPan="magnify" preserveAspectRatio="none" width="3550px" xmlns:xlink="http://www.w3.org/1999/xlink" style="width:3550px;height:1155px;" version="1.1" height="1155px"><defs><linearGradient y1="0%" x1="50%" y2="100%" x2="50%" id="gyyrhcd83n5ri0"><stop offset="0%" stop-color="#F4F4F4"></stop><stop offset="100%" stop-color="#F4F4F4"></stop></linearGradient></defs><g><!-- cluster Dispositif_d'authentification_part --><g id="cluster_Dispositif_d'authentification_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="838.5,650,1062.5,650,1069.5,689.9688,1165.5,689.9688,1165.5,777,838.5,777,838.5,650"></polygon><line y1="689.9688" x1="838.5" y2="689.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1069.5"></line><text font-weight="bold" lengthAdjust="spacing" x="852.5" font-size="12" textLength="198" y="673.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Dispositif d'authentification</text></g><!-- cluster Dossier_part --><g id="cluster_Dossier_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="1653.5,1021,1733.5,1021,1740.5,1060.9688,1801.5,1060.9688,1801.5,1148,1653.5,1148,1653.5,1021"></polygon><line y1="1060.9688" x1="1653.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1740.5"></line><text font-weight="bold" lengthAdjust="spacing" x="1667.5" font-size="12" textLength="54" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Dossier</text></g><!-- cluster Personne_prise_en_charge_part --><g id="cluster_Personne_prise_en_charge_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="1268.5,1021,1477.5,1021,1484.5,1060.9688,1629.5,1060.9688,1629.5,1148,1268.5,1148,1268.5,1021"></polygon><line y1="1060.9688" x1="1268.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1484.5"></line><text font-weight="bold" lengthAdjust="spacing" x="1282.5" font-size="12" textLength="183" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Personne prise en charge</text></g><!-- cluster Accord_part --><g id="cluster_Accord_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="745.5,1021,818.5,1021,825.5,1060.9688,943.5,1060.9688,943.5,1148,745.5,1148,745.5,1021"></polygon><line y1="1060.9688" x1="745.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="825.5"></line><text font-weight="bold" lengthAdjust="spacing" x="759.5" font-size="12" textLength="47" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Accord</text></g><!-- cluster Agenda_part --><g id="cluster_Agenda_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="967.5,1021,1047.5,1021,1054.5,1060.9688,1244.5,1060.9688,1244.5,1148,967.5,1148,967.5,1021"></polygon><line y1="1060.9688" x1="967.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1054.5"></line><text font-weight="bold" lengthAdjust="spacing" x="981.5" font-size="12" textLength="54" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Agenda</text></g><!-- cluster Structure_part --><g id="cluster_Structure_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="1825.5,1021,1918.5,1021,1925.5,1060.9688,2067.5,1060.9688,2067.5,1148,1825.5,1148,1825.5,1021"></polygon><line y1="1060.9688" x1="1825.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1925.5"></line><text font-weight="bold" lengthAdjust="spacing" x="1839.5" font-size="12" textLength="67" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Structure</text></g><!-- cluster Offre_op?rationnelle_part --><g id="cluster_Offre_opérationnelle_part"><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#FFFFFF" points="2091.5,1021,2262.5,1021,2269.5,1060.9688,2285.5,1060.9688,2285.5,1148,2091.5,1148,2091.5,1021"></polygon><line y1="1060.9688" x1="2091.5" y2="1060.9688" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2269.5"></line><text font-weight="bold" lengthAdjust="spacing" x="2105.5" font-size="12" textLength="145" y="1044.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">Offre opérationnelle</text></g><!-- class Certificat --><g id="elem_Certificat"><rect width="101" x="855" y="702" style="stroke:#C6C6C6;stroke-width:1.0;" id="Certificat" fill="url(#gyyrhcd83n5ri0)" codeline="127" height="58.8047"></rect><rect width="101" x="855" y="702" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="869" cy="723.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M870.8281,727.6523 Q870.4219,727.8555 869.9688,727.9648 Q869.5156,728.0742 869.0313,728.0742 Q867.25,728.0742 866.3125,726.918 Q865.3906,725.7461 865.3906,723.543 Q865.3906,721.3242 866.3125,720.168 Q867.25,718.9961 869.0313,718.9961 Q869.5156,718.9961 869.9688,719.1055 Q870.4375,719.1992 870.8281,719.418 L870.8281,721.3398 Q870.3906,720.9336 869.9688,720.7461 Q869.5469,720.543 869.1094,720.543 Q868.1563,720.543 867.6719,721.3086 Q867.1875,722.0586 867.1875,723.543 Q867.1875,725.0117 867.6719,725.7617 Q868.1563,726.5117 869.1094,726.5117 Q869.5469,726.5117 869.9688,726.3242 Q870.3906,726.1367 870.8281,725.7305 L870.8281,727.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-Certificat.html" href="StructureDefinition-Certificat.html" xlink:actuate="onRequest" title="StructureDefinition-Certificat.html" xlink:href="StructureDefinition-Certificat.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="892" font-size="11" textLength="51" y="727.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">Certificat</text></a><line y1="744.8047" x1="856" y2="744.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="955"></line><line y1="752.8047" x1="856" y2="752.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="955"></line></g><!-- class CarteProfessionnel --><g id="elem_CarteProfessionnel"><rect width="159" x="991" y="702" style="stroke:#C6C6C6;stroke-width:1.0;" id="CarteProfessionnel" fill="url(#gyyrhcd83n5ri0)" codeline="128" height="58.8047"></rect><rect width="159" x="991" y="702" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1005" cy="723.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1006.8281,727.6523 Q1006.4219,727.8555 1005.9688,727.9648 Q1005.5156,728.0742 1005.0313,728.0742 Q1003.25,728.0742 1002.3125,726.918 Q1001.3906,725.7461 1001.3906,723.543 Q1001.3906,721.3242 1002.3125,720.168 Q1003.25,718.9961 1005.0313,718.9961 Q1005.5156,718.9961 1005.9688,719.1055 Q1006.4375,719.1992 1006.8281,719.418 L1006.8281,721.3398 Q1006.3906,720.9336 1005.9688,720.7461 Q1005.5469,720.543 1005.1094,720.543 Q1004.1563,720.543 1003.6719,721.3086 Q1003.1875,722.0586 1003.1875,723.543 Q1003.1875,725.0117 1003.6719,725.7617 Q1004.1563,726.5117 1005.1094,726.5117 Q1005.5469,726.5117 1005.9688,726.3242 Q1006.3906,726.1367 1006.8281,725.7305 L1006.8281,727.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-CarteProfessionnel.html" href="StructureDefinition-CarteProfessionnel.html" xlink:actuate="onRequest" title="StructureDefinition-CarteProfessionnel.html" xlink:href="StructureDefinition-CarteProfessionnel.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1028" font-size="11" textLength="109" y="727.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">CarteProfessionnel</text></a><line y1="744.8047" x1="992" y2="744.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1149"></line><line y1="752.8047" x1="992" y2="752.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1149"></line></g><!-- class NoteLiaison --><g id="elem_NoteLiaison"><rect width="116" x="1669.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="NoteLiaison" fill="url(#gyyrhcd83n5ri0)" codeline="132" height="58.8047"></rect><rect width="116" x="1669.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1683.5" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1685.3281,1098.6523 Q1684.9219,1098.8555 1684.4688,1098.9648 Q1684.0156,1099.0742 1683.5313,1099.0742 Q1681.75,1099.0742 1680.8125,1097.918 Q1679.8906,1096.7461 1679.8906,1094.543 Q1679.8906,1092.3242 1680.8125,1091.168 Q1681.75,1089.9961 1683.5313,1089.9961 Q1684.0156,1089.9961 1684.4688,1090.1055 Q1684.9375,1090.1992 1685.3281,1090.418 L1685.3281,1092.3398 Q1684.8906,1091.9336 1684.4688,1091.7461 Q1684.0469,1091.543 1683.6094,1091.543 Q1682.6563,1091.543 1682.1719,1092.3086 Q1681.6875,1093.0586 1681.6875,1094.543 Q1681.6875,1096.0117 1682.1719,1096.7617 Q1682.6563,1097.5117 1683.6094,1097.5117 Q1684.0469,1097.5117 1684.4688,1097.3242 Q1684.8906,1097.1367 1685.3281,1096.7305 L1685.3281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-NoteLiaison.html" href="StructureDefinition-NoteLiaison.html" xlink:actuate="onRequest" title="StructureDefinition-NoteLiaison.html" xlink:href="StructureDefinition-NoteLiaison.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1706.5" font-size="11" textLength="66" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">NoteLiaison</text></a><line y1="1115.8047" x1="1670.5" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1784.5"></line><line y1="1123.8047" x1="1670.5" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1784.5"></line></g><!-- class Observation --><g id="elem_Observation"><rect width="119" x="1494" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="Observation" fill="url(#gyyrhcd83n5ri0)" codeline="136" height="58.8047"></rect><rect width="119" x="1494" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1508" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1509.8281,1098.6523 Q1509.4219,1098.8555 1508.9688,1098.9648 Q1508.5156,1099.0742 1508.0313,1099.0742 Q1506.25,1099.0742 1505.3125,1097.918 Q1504.3906,1096.7461 1504.3906,1094.543 Q1504.3906,1092.3242 1505.3125,1091.168 Q1506.25,1089.9961 1508.0313,1089.9961 Q1508.5156,1089.9961 1508.9688,1090.1055 Q1509.4375,1090.1992 1509.8281,1090.418 L1509.8281,1092.3398 Q1509.3906,1091.9336 1508.9688,1091.7461 Q1508.5469,1091.543 1508.1094,1091.543 Q1507.1563,1091.543 1506.6719,1092.3086 Q1506.1875,1093.0586 1506.1875,1094.543 Q1506.1875,1096.0117 1506.6719,1096.7617 Q1507.1563,1097.5117 1508.1094,1097.5117 Q1508.5469,1097.5117 1508.9688,1097.3242 Q1509.3906,1097.1367 1509.8281,1096.7305 L1509.8281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-Observation.html" href="StructureDefinition-Observation.html" xlink:actuate="onRequest" title="StructureDefinition-Observation.html" xlink:href="StructureDefinition-Observation.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1531" font-size="11" textLength="69" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">Observation</text></a><line y1="1115.8047" x1="1495" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1612"></line><line y1="1123.8047" x1="1495" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1612"></line></g><!-- class PersonnePriseCharge --><g id="elem_PersonnePriseCharge"><rect width="174" x="1284.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="PersonnePriseCharge" fill="url(#gyyrhcd83n5ri0)" codeline="137" height="58.8047"></rect><rect width="174" x="1284.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1298.5" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1300.3281,1098.6523 Q1299.9219,1098.8555 1299.4688,1098.9648 Q1299.0156,1099.0742 1298.5313,1099.0742 Q1296.75,1099.0742 1295.8125,1097.918 Q1294.8906,1096.7461 1294.8906,1094.543 Q1294.8906,1092.3242 1295.8125,1091.168 Q1296.75,1089.9961 1298.5313,1089.9961 Q1299.0156,1089.9961 1299.4688,1090.1055 Q1299.9375,1090.1992 1300.3281,1090.418 L1300.3281,1092.3398 Q1299.8906,1091.9336 1299.4688,1091.7461 Q1299.0469,1091.543 1298.6094,1091.543 Q1297.6563,1091.543 1297.1719,1092.3086 Q1296.6875,1093.0586 1296.6875,1094.543 Q1296.6875,1096.0117 1297.1719,1096.7617 Q1297.6563,1097.5117 1298.6094,1097.5117 Q1299.0469,1097.5117 1299.4688,1097.3242 Q1299.8906,1097.1367 1300.3281,1096.7305 L1300.3281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-PersonnePriseCharge.html" href="StructureDefinition-PersonnePriseCharge.html" xlink:actuate="onRequest" title="StructureDefinition-PersonnePriseCharge.html" xlink:href="StructureDefinition-PersonnePriseCharge.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1321.5" font-size="11" textLength="124" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">PersonnePriseCharge</text></a><line y1="1115.8047" x1="1285.5" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1457.5"></line><line y1="1123.8047" x1="1285.5" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1457.5"></line></g><!-- class AutorisationExercice --><g id="elem_AutorisationExercice"><rect width="165" x="762" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="AutorisationExercice" fill="url(#gyyrhcd83n5ri0)" codeline="141" height="58.8047"></rect><rect width="165" x="762" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="776" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M777.8281,1098.6523 Q777.4219,1098.8555 776.9688,1098.9648 Q776.5156,1099.0742 776.0313,1099.0742 Q774.25,1099.0742 773.3125,1097.918 Q772.3906,1096.7461 772.3906,1094.543 Q772.3906,1092.3242 773.3125,1091.168 Q774.25,1089.9961 776.0313,1089.9961 Q776.5156,1089.9961 776.9688,1090.1055 Q777.4375,1090.1992 777.8281,1090.418 L777.8281,1092.3398 Q777.3906,1091.9336 776.9688,1091.7461 Q776.5469,1091.543 776.1094,1091.543 Q775.1563,1091.543 774.6719,1092.3086 Q774.1875,1093.0586 774.1875,1094.543 Q774.1875,1096.0117 774.6719,1096.7617 Q775.1563,1097.5117 776.1094,1097.5117 Q776.5469,1097.5117 776.9688,1097.3242 Q777.3906,1097.1367 777.8281,1096.7305 L777.8281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-AutorisationExercice.html" href="StructureDefinition-AutorisationExercice.html" xlink:actuate="onRequest" title="StructureDefinition-AutorisationExercice.html" xlink:href="StructureDefinition-AutorisationExercice.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="799" font-size="11" textLength="115" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">AutorisationExercice</text></a><line y1="1115.8047" x1="763" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="926"></line><line y1="1123.8047" x1="763" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="926"></line></g><!-- class Agenda --><g id="elem_Agenda"><rect width="92" x="983.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="Agenda" fill="url(#gyyrhcd83n5ri0)" codeline="145" height="58.8047"></rect><rect width="92" x="983.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="997.5" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M999.3281,1098.6523 Q998.9219,1098.8555 998.4688,1098.9648 Q998.0156,1099.0742 997.5313,1099.0742 Q995.75,1099.0742 994.8125,1097.918 Q993.8906,1096.7461 993.8906,1094.543 Q993.8906,1092.3242 994.8125,1091.168 Q995.75,1089.9961 997.5313,1089.9961 Q998.0156,1089.9961 998.4688,1090.1055 Q998.9375,1090.1992 999.3281,1090.418 L999.3281,1092.3398 Q998.8906,1091.9336 998.4688,1091.7461 Q998.0469,1091.543 997.6094,1091.543 Q996.6563,1091.543 996.1719,1092.3086 Q995.6875,1093.0586 995.6875,1094.543 Q995.6875,1096.0117 996.1719,1096.7617 Q996.6563,1097.5117 997.6094,1097.5117 Q998.0469,1097.5117 998.4688,1097.3242 Q998.8906,1097.1367 999.3281,1096.7305 L999.3281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-Agenda.html" href="StructureDefinition-Agenda.html" xlink:actuate="onRequest" title="StructureDefinition-Agenda.html" xlink:href="StructureDefinition-Agenda.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1020.5" font-size="11" textLength="42" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">Agenda</text></a><line y1="1115.8047" x1="984.5" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1074.5"></line><line y1="1123.8047" x1="984.5" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1074.5"></line></g><!-- class RendezVous --><g id="elem_RendezVous"><rect width="118" x="1110.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="RendezVous" fill="url(#gyyrhcd83n5ri0)" codeline="146" height="58.8047"></rect><rect width="118" x="1110.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1124.5" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1126.3281,1098.6523 Q1125.9219,1098.8555 1125.4688,1098.9648 Q1125.0156,1099.0742 1124.5313,1099.0742 Q1122.75,1099.0742 1121.8125,1097.918 Q1120.8906,1096.7461 1120.8906,1094.543 Q1120.8906,1092.3242 1121.8125,1091.168 Q1122.75,1089.9961 1124.5313,1089.9961 Q1125.0156,1089.9961 1125.4688,1090.1055 Q1125.9375,1090.1992 1126.3281,1090.418 L1126.3281,1092.3398 Q1125.8906,1091.9336 1125.4688,1091.7461 Q1125.0469,1091.543 1124.6094,1091.543 Q1123.6563,1091.543 1123.1719,1092.3086 Q1122.6875,1093.0586 1122.6875,1094.543 Q1122.6875,1096.0117 1123.1719,1096.7617 Q1123.6563,1097.5117 1124.6094,1097.5117 Q1125.0469,1097.5117 1125.4688,1097.3242 Q1125.8906,1097.1367 1126.3281,1096.7305 L1126.3281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-RendezVous.html" href="StructureDefinition-RendezVous.html" xlink:actuate="onRequest" title="StructureDefinition-RendezVous.html" xlink:href="StructureDefinition-RendezVous.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1147.5" font-size="11" textLength="68" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">RendezVous</text></a><line y1="1115.8047" x1="1111.5" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1227.5"></line><line y1="1123.8047" x1="1111.5" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1227.5"></line></g><!-- class EntiteGeographiqueExercice --><g id="elem_EntiteGeographiqueExercice"><rect width="209" x="1842" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="EntiteGeographiqueExercice" fill="url(#gyyrhcd83n5ri0)" codeline="150" height="58.8047"></rect><rect width="209" x="1842" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1856" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1857.8281,1098.6523 Q1857.4219,1098.8555 1856.9688,1098.9648 Q1856.5156,1099.0742 1856.0313,1099.0742 Q1854.25,1099.0742 1853.3125,1097.918 Q1852.3906,1096.7461 1852.3906,1094.543 Q1852.3906,1092.3242 1853.3125,1091.168 Q1854.25,1089.9961 1856.0313,1089.9961 Q1856.5156,1089.9961 1856.9688,1090.1055 Q1857.4375,1090.1992 1857.8281,1090.418 L1857.8281,1092.3398 Q1857.3906,1091.9336 1856.9688,1091.7461 Q1856.5469,1091.543 1856.1094,1091.543 Q1855.1563,1091.543 1854.6719,1092.3086 Q1854.1875,1093.0586 1854.1875,1094.543 Q1854.1875,1096.0117 1854.6719,1096.7617 Q1855.1563,1097.5117 1856.1094,1097.5117 Q1856.5469,1097.5117 1856.9688,1097.3242 Q1857.3906,1097.1367 1857.8281,1096.7305 L1857.8281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-EntiteGeographiqueExercice.html" href="StructureDefinition-EntiteGeographiqueExercice.html" xlink:actuate="onRequest" title="StructureDefinition-EntiteGeographiqueExercice.html" xlink:href="StructureDefinition-EntiteGeographiqueExercice.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1879" font-size="11" textLength="159" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">EntiteGeographiqueExercice</text></a><line y1="1115.8047" x1="1843" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2050"></line><line y1="1123.8047" x1="1843" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2050"></line></g><!-- class OffreOperationnelle --><g id="elem_OffreOperationnelle"><rect width="162" x="2107.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" id="OffreOperationnelle" fill="url(#gyyrhcd83n5ri0)" codeline="154" height="58.8047"></rect><rect width="162" x="2107.5" y="1073" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="2121.5" cy="1094.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2123.3281,1098.6523 Q2122.9219,1098.8555 2122.4688,1098.9648 Q2122.0156,1099.0742 2121.5313,1099.0742 Q2119.75,1099.0742 2118.8125,1097.918 Q2117.8906,1096.7461 2117.8906,1094.543 Q2117.8906,1092.3242 2118.8125,1091.168 Q2119.75,1089.9961 2121.5313,1089.9961 Q2122.0156,1089.9961 2122.4688,1090.1055 Q2122.9375,1090.1992 2123.3281,1090.418 L2123.3281,1092.3398 Q2122.8906,1091.9336 2122.4688,1091.7461 Q2122.0469,1091.543 2121.6094,1091.543 Q2120.6563,1091.543 2120.1719,1092.3086 Q2119.6875,1093.0586 2119.6875,1094.543 Q2119.6875,1096.0117 2120.1719,1096.7617 Q2120.6563,1097.5117 2121.6094,1097.5117 Q2122.0469,1097.5117 2122.4688,1097.3242 Q2122.8906,1097.1367 2123.3281,1096.7305 L2123.3281,1098.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-OffreOperationnelle.html" href="StructureDefinition-OffreOperationnelle.html" xlink:actuate="onRequest" title="StructureDefinition-OffreOperationnelle.html" xlink:href="StructureDefinition-OffreOperationnelle.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2144.5" font-size="11" textLength="112" y="1098.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">OffreOperationnelle</text></a><line y1="1115.8047" x1="2108.5" y2="1115.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2268.5"></line><line y1="1123.8047" x1="2108.5" y2="1123.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2268.5"></line></g><!-- class ExerciceProfessionnel --><g id="elem_ExerciceProfessionnel"><rect width="335" x="1021" y="7" style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel" fill="url(#gyyrhcd83n5ri0)" codeline="3" height="386.8516"></rect><rect width="335" x="1021" y="7" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1112" cy="28.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1113.8281,32.6523 Q1113.4219,32.8555 1112.9688,32.9648 Q1112.5156,33.0742 1112.0313,33.0742 Q1110.25,33.0742 1109.3125,31.918 Q1108.3906,30.7461 1108.3906,28.543 Q1108.3906,26.3242 1109.3125,25.168 Q1110.25,23.9961 1112.0313,23.9961 Q1112.5156,23.9961 1112.9688,24.1055 Q1113.4375,24.1992 1113.8281,24.418 L1113.8281,26.3398 Q1113.3906,25.9336 1112.9688,25.7461 Q1112.5469,25.543 1112.1094,25.543 Q1111.1563,25.543 1110.6719,26.3086 Q1110.1875,27.0586 1110.1875,28.543 Q1110.1875,30.0117 1110.6719,30.7617 Q1111.1563,31.5117 1112.1094,31.5117 Q1112.5469,31.5117 1112.9688,31.3242 Q1113.3906,31.1367 1113.8281,30.7305 L1113.8281,32.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-ExerciceProfessionnel.html" href="StructureDefinition-ExerciceProfessionnel.html" xlink:actuate="onRequest" title="StructureDefinition-ExerciceProfessionnel.html" xlink:href="StructureDefinition-ExerciceProfessionnel.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1141" font-size="11" textLength="125" y="32.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">ExerciceProfessionnel</text></a><line y1="49.8047" x1="1022" y2="49.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1355"></line><text lengthAdjust="spacing" x="1037" font-size="11" textLength="167" y="74.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">civiliteExercice : Coding [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="151" y="106.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">nomExercice : string [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="170" y="139.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">prenomExercice : string [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="146" y="172.4292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">profession : Coding [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="170" y="205.2339" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeProfession : Coding [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="226" y="238.0386" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">categorieProfessionnelle : Coding [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="169" y="270.8433" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateEffetExercice : date [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="185" y="303.6479" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateFinEffetExercice : date [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="177" y="336.4526" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">motifFinExercice : Coding [0..1]</text><text lengthAdjust="spacing" x="1037" font-size="11" textLength="303" y="369.2573" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">departementPremierReferencementAE : Coding [0..1]</text><line y1="385.8516" x1="1022" y2="385.8516" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1355"></line></g><!-- class InterruptionExerciceProfessionnel --><g id="elem_InterruptionExerciceProfessionnel"><rect width="241" x="1185" y="620" style="stroke:#C6C6C6;stroke-width:1.0;" id="InterruptionExerciceProfessionnel" fill="url(#gyyrhcd83n5ri0)" codeline="16" height="222.8281"></rect><rect width="241" x="1185" y="620" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1199" cy="641.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1200.8281,645.6523 Q1200.4219,645.8555 1199.9688,645.9648 Q1199.5156,646.0742 1199.0313,646.0742 Q1197.25,646.0742 1196.3125,644.918 Q1195.3906,643.7461 1195.3906,641.543 Q1195.3906,639.3242 1196.3125,638.168 Q1197.25,636.9961 1199.0313,636.9961 Q1199.5156,636.9961 1199.9688,637.1055 Q1200.4375,637.1992 1200.8281,637.418 L1200.8281,639.3398 Q1200.3906,638.9336 1199.9688,638.7461 Q1199.5469,638.543 1199.1094,638.543 Q1198.1563,638.543 1197.6719,639.3086 Q1197.1875,640.0586 1197.1875,641.543 Q1197.1875,643.0117 1197.6719,643.7617 Q1198.1563,644.5117 1199.1094,644.5117 Q1199.5469,644.5117 1199.9688,644.3242 Q1200.3906,644.1367 1200.8281,643.7305 L1200.8281,645.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-InterruptionExerciceProfessionnel.html" href="StructureDefinition-InterruptionExerciceProfessionnel.html" xlink:actuate="onRequest" title="StructureDefinition-InterruptionExerciceProfessionnel.html" xlink:href="StructureDefinition-InterruptionExerciceProfessionnel.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1222" font-size="11" textLength="191" y="645.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">InterruptionExerciceProfessionnel</text></a><line y1="662.8047" x1="1186" y2="662.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1425"></line><text lengthAdjust="spacing" x="1201" font-size="11" textLength="195" y="687.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateDebutInterruption : date [0..1]</text><text lengthAdjust="spacing" x="1201" font-size="11" textLength="178" y="719.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateFinInterruption : date [0..1]</text><text lengthAdjust="spacing" x="1201" font-size="11" textLength="190" y="752.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">origineInterruption : Coding [0..1]</text><text lengthAdjust="spacing" x="1201" font-size="11" textLength="207" y="785.4292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">perimetreInterruption : Coding [0..1]</text><text lengthAdjust="spacing" x="1201" font-size="11" textLength="209" y="818.2339" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeDureeInterruption : Coding [0..1]</text><line y1="834.8281" x1="1186" y2="834.8281" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1425"></line></g><!-- class Professionnel --><g id="elem_Professionnel"><rect width="184" x="1461.5" y="653" style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel" fill="url(#gyyrhcd83n5ri0)" codeline="24" height="157.2188"></rect><rect width="184" x="1461.5" y="653" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1500.7" cy="674.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1502.5281,678.6523 Q1502.1219,678.8555 1501.6688,678.9648 Q1501.2156,679.0742 1500.7313,679.0742 Q1498.95,679.0742 1498.0125,677.918 Q1497.0906,676.7461 1497.0906,674.543 Q1497.0906,672.3242 1498.0125,671.168 Q1498.95,669.9961 1500.7313,669.9961 Q1501.2156,669.9961 1501.6688,670.1055 Q1502.1375,670.1992 1502.5281,670.418 L1502.5281,672.3398 Q1502.0906,671.9336 1501.6688,671.7461 Q1501.2469,671.543 1500.8094,671.543 Q1499.8563,671.543 1499.3719,672.3086 Q1498.8875,673.0586 1498.8875,674.543 Q1498.8875,676.0117 1499.3719,676.7617 Q1499.8563,677.5117 1500.8094,677.5117 Q1501.2469,677.5117 1501.6688,677.3242 Q1502.0906,677.1367 1502.5281,676.7305 L1502.5281,678.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-Professionnel.html" href="StructureDefinition-Professionnel.html" xlink:actuate="onRequest" title="StructureDefinition-Professionnel.html" xlink:href="StructureDefinition-Professionnel.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1529.3" font-size="11" textLength="78" y="678.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">Professionnel</text></a><line y1="695.8047" x1="1462.5" y2="695.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1644.5"></line><text lengthAdjust="spacing" x="1477.5" font-size="11" textLength="120" y="720.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">idPP : Identifier [0..1]</text><text lengthAdjust="spacing" x="1477.5" font-size="11" textLength="152" y="752.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeIdNatPP : Coding [0..1]</text><text lengthAdjust="spacing" x="1477.5" font-size="11" textLength="140" y="785.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">idNatPS : Identifier [0..1]</text><line y1="802.2188" x1="1462.5" y2="802.2188" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1644.5"></line></g><!-- class SavoirFaire --><g id="elem_SavoirFaire"><rect width="220" x="2661.5" y="653" style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire" fill="url(#gyyrhcd83n5ri0)" codeline="30" height="157.2188"></rect><rect width="220" x="2661.5" y="653" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="2725.5" cy="674.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2727.3281,678.6523 Q2726.9219,678.8555 2726.4688,678.9648 Q2726.0156,679.0742 2725.5313,679.0742 Q2723.75,679.0742 2722.8125,677.918 Q2721.8906,676.7461 2721.8906,674.543 Q2721.8906,672.3242 2722.8125,671.168 Q2723.75,669.9961 2725.5313,669.9961 Q2726.0156,669.9961 2726.4688,670.1055 Q2726.9375,670.1992 2727.3281,670.418 L2727.3281,672.3398 Q2726.8906,671.9336 2726.4688,671.7461 Q2726.0469,671.543 2725.6094,671.543 Q2724.6563,671.543 2724.1719,672.3086 Q2723.6875,673.0586 2723.6875,674.543 Q2723.6875,676.0117 2724.1719,676.7617 Q2724.6563,677.5117 2725.6094,677.5117 Q2726.0469,677.5117 2726.4688,677.3242 Q2726.8906,677.1367 2727.3281,676.7305 L2727.3281,678.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-SavoirFaire.html" href="StructureDefinition-SavoirFaire.html" xlink:actuate="onRequest" title="StructureDefinition-SavoirFaire.html" xlink:href="StructureDefinition-SavoirFaire.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2754.5" font-size="11" textLength="64" y="678.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">SavoirFaire</text></a><line y1="695.8047" x1="2662.5" y2="695.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2880.5"></line><text lengthAdjust="spacing" x="2677.5" font-size="11" textLength="173" y="720.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeSavoirFaire : Coding [0..1]</text><text lengthAdjust="spacing" x="2677.5" font-size="11" textLength="188" y="752.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateReconnaissance : date [0..1]</text><text lengthAdjust="spacing" x="2677.5" font-size="11" textLength="145" y="785.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateAbandon : date [0..1]</text><line y1="802.2188" x1="2662.5" y2="802.2188" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2880.5"></line></g><!-- class SituationExercice --><g id="elem_SituationExercice"><rect width="287" x="1685" y="489" style="stroke:#C6C6C6;stroke-width:1.0;" id="SituationExercice" fill="url(#gyyrhcd83n5ri0)" codeline="36" height="485.2656"></rect><rect width="287" x="1685" y="489" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="1766" cy="510.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M1767.8281,514.6523 Q1767.4219,514.8555 1766.9688,514.9648 Q1766.5156,515.0742 1766.0313,515.0742 Q1764.25,515.0742 1763.3125,513.918 Q1762.3906,512.7461 1762.3906,510.543 Q1762.3906,508.3242 1763.3125,507.168 Q1764.25,505.9961 1766.0313,505.9961 Q1766.5156,505.9961 1766.9688,506.1055 Q1767.4375,506.1992 1767.8281,506.418 L1767.8281,508.3398 Q1767.3906,507.9336 1766.9688,507.7461 Q1766.5469,507.543 1766.1094,507.543 Q1765.1563,507.543 1764.6719,508.3086 Q1764.1875,509.0586 1764.1875,510.543 Q1764.1875,512.0117 1764.6719,512.7617 Q1765.1563,513.5117 1766.1094,513.5117 Q1766.5469,513.5117 1766.9688,513.3242 Q1767.3906,513.1367 1767.8281,512.7305 L1767.8281,514.6523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-SituationExercice.html" href="StructureDefinition-SituationExercice.html" xlink:actuate="onRequest" title="StructureDefinition-SituationExercice.html" xlink:href="StructureDefinition-SituationExercice.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="1795" font-size="11" textLength="97" y="514.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">SituationExercice</text></a><line y1="531.8047" x1="1686" y2="531.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1971"></line><text lengthAdjust="spacing" x="1701" font-size="11" textLength="107" y="556.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">role : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="133" y="588.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeRole : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="164" y="621.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">modeExercice : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="156" y="654.4292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">numeroAM : Identifier [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="169" y="687.2339" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateDebutActivite : date [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="152" y="720.0386" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateFinActivite : date [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="158" y="752.8433" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">genreActivite : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="170" y="785.6479" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">motifFinActivite : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="179" y="818.4526" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">statutHospitalier : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="226" y="851.2573" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">sectionOrdrePharmacien : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="255" y="884.062" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">sousSectionOrdrePharmacien : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="194" y="916.8667" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">typeActiviteLiberale : Coding [0..1]</text><text lengthAdjust="spacing" x="1701" font-size="11" textLength="156" y="949.6714" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">statutPSSSA : Coding [0..1]</text><line y1="966.2656" x1="1686" y2="966.2656" style="stroke:#C6C6C6;stroke-width:1.0;" x2="1971"></line></g><!-- class SituationOperationnelle --><g id="elem_SituationOperationnelle"><rect width="317" x="2020" y="603.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="SituationOperationnelle" fill="url(#gyyrhcd83n5ri0)" codeline="52" height="255.6328"></rect><rect width="317" x="2020" y="603.5" style="stroke:#C6C6C6;stroke-width:1.0;" fill="url(#gyyrhcd83n5ri0)" height="42.8047"></rect><ellipse cx="2098" cy="624.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2099.8281,629.1523 Q2099.4219,629.3555 2098.9688,629.4648 Q2098.5156,629.5742 2098.0313,629.5742 Q2096.25,629.5742 2095.3125,628.418 Q2094.3906,627.2461 2094.3906,625.043 Q2094.3906,622.8242 2095.3125,621.668 Q2096.25,620.4961 2098.0313,620.4961 Q2098.5156,620.4961 2098.9688,620.6055 Q2099.4375,620.6992 2099.8281,620.918 L2099.8281,622.8398 Q2099.3906,622.4336 2098.9688,622.2461 Q2098.5469,622.043 2098.1094,622.043 Q2097.1563,622.043 2096.6719,622.8086 Q2096.1875,623.5586 2096.1875,625.043 Q2096.1875,626.5117 2096.6719,627.2617 Q2097.1563,628.0117 2098.1094,628.0117 Q2098.5469,628.0117 2098.9688,627.8242 Q2099.3906,627.6367 2099.8281,627.2305 L2099.8281,629.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-SituationOperationnelle.html" href="StructureDefinition-SituationOperationnelle.html" xlink:actuate="onRequest" title="StructureDefinition-SituationOperationnelle.html" xlink:href="StructureDefinition-SituationOperationnelle.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2127" font-size="11" textLength="133" y="628.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">SituationOperationnelle</text></a><line y1="646.3047" x1="2021" y2="646.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2336"></line><text lengthAdjust="spacing" x="2036" font-size="11" textLength="285" y="670.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">identifiantSituationOperationnelle : Identifier [0..1]</text><text lengthAdjust="spacing" x="2036" font-size="11" textLength="193" y="703.3198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">modeExerciceOffre : Coding [0..1]</text><text lengthAdjust="spacing" x="2036" font-size="11" textLength="212" y="736.1245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">competenceSpecifique : Coding [0..*]</text><text lengthAdjust="spacing" x="2036" font-size="11" textLength="234" y="768.9292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">secteurConventionnement : Coding [0..1]</text><text lengthAdjust="spacing" x="2036" font-size="11" textLength="253" y="801.7339" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">optionContratAccesAuxSoins : boolean [0..1]</text><text lengthAdjust="spacing" x="2036" font-size="11" textLength="202" y="834.5386" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">carteVitaleAcceptee : boolean [0..1]</text><line y1="851.1328" x1="2021" y2="851.1328" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2336"></line></g><!-- class InscriptionOrdre --><g id="elem_InscriptionOrdre"><rect width="241" x="7" y="620" style="stroke:#C6C6C6;stroke-width:1.0;" id="InscriptionOrdre" fill="#ADD8E6" codeline="61" height="222.8281"></rect><ellipse cx="67.5" cy="641.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M69.3281,645.6523 Q68.9219,645.8555 68.4688,645.9648 Q68.0156,646.0742 67.5313,646.0742 Q65.75,646.0742 64.8125,644.918 Q63.8906,643.7461 63.8906,641.543 Q63.8906,639.3242 64.8125,638.168 Q65.75,636.9961 67.5313,636.9961 Q68.0156,636.9961 68.4688,637.1055 Q68.9375,637.1992 69.3281,637.418 L69.3281,639.3398 Q68.8906,638.9336 68.4688,638.7461 Q68.0469,638.543 67.6094,638.543 Q66.6563,638.543 66.1719,639.3086 Q65.6875,640.0586 65.6875,641.543 Q65.6875,643.0117 66.1719,643.7617 Q66.6563,644.5117 67.6094,644.5117 Q68.0469,644.5117 68.4688,644.3242 Q68.8906,644.1367 69.3281,643.7305 L69.3281,645.6523 Z " fill="#000000"></path><text lengthAdjust="spacing" x="96.5" font-size="11" textLength="92" y="645.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">InscriptionOrdre</text><line y1="662.8047" x1="8" y2="662.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="247"></line><text lengthAdjust="spacing" x="23" font-size="11" textLength="116" y="687.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">ordre : Coding [0..1]</text><text lengthAdjust="spacing" x="23" font-size="11" textLength="188" y="719.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateDebutInscription : date [0..1]</text><text lengthAdjust="spacing" x="23" font-size="11" textLength="148" y="752.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateRadiation : date [0..1]</text><text lengthAdjust="spacing" x="23" font-size="11" textLength="177" y="785.4292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">statutInscription : Coding [0..1]</text><text lengthAdjust="spacing" x="23" font-size="11" textLength="209" y="818.2339" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">conseilDepartemental : Coding [0..1]</text><line y1="834.8281" x1="8" y2="834.8281" style="stroke:#C6C6C6;stroke-width:1.0;" x2="247"></line></g><!-- class AttributionParticuliere --><g id="elem_AttributionParticuliere"><rect width="253" x="283" y="653" style="stroke:#C6C6C6;stroke-width:1.0;" id="AttributionParticuliere" fill="#ADD8E6" codeline="69" height="157.2188"></rect><ellipse cx="334.5" cy="674.4023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M336.3281,678.6523 Q335.9219,678.8555 335.4688,678.9648 Q335.0156,679.0742 334.5313,679.0742 Q332.75,679.0742 331.8125,677.918 Q330.8906,676.7461 330.8906,674.543 Q330.8906,672.3242 331.8125,671.168 Q332.75,669.9961 334.5313,669.9961 Q335.0156,669.9961 335.4688,670.1055 Q335.9375,670.1992 336.3281,670.418 L336.3281,672.3398 Q335.8906,671.9336 335.4688,671.7461 Q335.0469,671.543 334.6094,671.543 Q333.6563,671.543 333.1719,672.3086 Q332.6875,673.0586 332.6875,674.543 Q332.6875,676.0117 333.1719,676.7617 Q333.6563,677.5117 334.6094,677.5117 Q335.0469,677.5117 335.4688,677.3242 Q335.8906,677.1367 336.3281,676.7305 L336.3281,678.6523 Z " fill="#000000"></path><text lengthAdjust="spacing" x="363.5" font-size="11" textLength="122" y="678.2104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">AttributionParticuliere</text><line y1="695.8047" x1="284" y2="695.8047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="535"></line><text lengthAdjust="spacing" x="299" font-size="11" textLength="207" y="720.0151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">attributionParticuliere : Coding [0..1]</text><text lengthAdjust="spacing" x="299" font-size="11" textLength="221" y="752.8198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateDebutReconnaissance : date [0..1]</text><text lengthAdjust="spacing" x="299" font-size="11" textLength="145" y="785.6245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateAbandon : date [0..1]</text><line y1="802.2188" x1="284" y2="802.2188" style="stroke:#C6C6C6;stroke-width:1.0;" x2="535"></line></g><!-- class NiveauFormation --><g id="elem_NiveauFormation"><rect width="248" x="571.5" y="636.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="NiveauFormation" fill="#ADD8E6" codeline="75" height="190.0234"></rect><ellipse cx="634" cy="657.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M635.8281,662.1523 Q635.4219,662.3555 634.9688,662.4648 Q634.5156,662.5742 634.0313,662.5742 Q632.25,662.5742 631.3125,661.418 Q630.3906,660.2461 630.3906,658.043 Q630.3906,655.8242 631.3125,654.668 Q632.25,653.4961 634.0313,653.4961 Q634.5156,653.4961 634.9688,653.6055 Q635.4375,653.6992 635.8281,653.918 L635.8281,655.8398 Q635.3906,655.4336 634.9688,655.2461 Q634.5469,655.043 634.1094,655.043 Q633.1563,655.043 632.6719,655.8086 Q632.1875,656.5586 632.1875,658.043 Q632.1875,659.5117 632.6719,660.2617 Q633.1563,661.0117 634.1094,661.0117 Q634.5469,661.0117 634.9688,660.8242 Q635.3906,660.6367 635.8281,660.2305 L635.8281,662.1523 Z " fill="#000000"></path><text lengthAdjust="spacing" x="663" font-size="11" textLength="95" y="661.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">NiveauFormation</text><line y1="679.3047" x1="572.5" y2="679.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="818.5"></line><text lengthAdjust="spacing" x="587.5" font-size="11" textLength="209" y="703.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">natureCycleFormation : Coding [0..1]</text><text lengthAdjust="spacing" x="587.5" font-size="11" textLength="216" y="736.3198" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">niveauFormationAcquis : Coding [0..1]</text><text lengthAdjust="spacing" x="587.5" font-size="11" textLength="192" y="769.1245" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">anneeUniversitaire : Coding [0..1]</text><text lengthAdjust="spacing" x="587.5" font-size="11" textLength="112" y="801.9292" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">dateFin : date [0..1]</text><line y1="818.5234" x1="572.5" y2="818.5234" style="stroke:#C6C6C6;stroke-width:1.0;" x2="818.5"></line></g><!-- class CapaciteSavoirfaire --><g id="elem_CapaciteSavoirfaire"><rect width="228" x="2115.5" y="154.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="CapaciteSavoirfaire" fill="#E0FFFF" codeline="82" height="91.6094"></rect><ellipse cx="2160" cy="175.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2161.8281,180.1523 Q2161.4219,180.3555 2160.9688,180.4648 Q2160.5156,180.5742 2160.0313,180.5742 Q2158.25,180.5742 2157.3125,179.418 Q2156.3906,178.2461 2156.3906,176.043 Q2156.3906,173.8242 2157.3125,172.668 Q2158.25,171.4961 2160.0313,171.4961 Q2160.5156,171.4961 2160.9688,171.6055 Q2161.4375,171.6992 2161.8281,171.918 L2161.8281,173.8398 Q2161.3906,173.4336 2160.9688,173.2461 Q2160.5469,173.043 2160.1094,173.043 Q2159.1563,173.043 2158.6719,173.8086 Q2158.1875,174.5586 2158.1875,176.043 Q2158.1875,177.5117 2158.6719,178.2617 Q2159.1563,179.0117 2160.1094,179.0117 Q2160.5469,179.0117 2160.9688,178.8242 Q2161.3906,178.6367 2161.8281,178.2305 L2161.8281,180.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-CapaciteSavoirfaire.html" href="StructureDefinition-CapaciteSavoirfaire.html" xlink:actuate="onRequest" title="StructureDefinition-CapaciteSavoirfaire.html" xlink:href="StructureDefinition-CapaciteSavoirfaire.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2189" font-size="11" textLength="111" y="179.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">CapaciteSavoirfaire</text></a><line y1="197.3047" x1="2116.5" y2="197.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2342.5"></line><text lengthAdjust="spacing" x="2131.5" font-size="11" textLength="196" y="221.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">capaciteSavoirFaire : Coding [0..1]</text><line y1="238.1094" x1="2116.5" y2="238.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2342.5"></line></g><!-- class CompetenceExclusive --><g id="elem_CompetenceExclusive"><rect width="238" x="2378.5" y="154.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceExclusive" fill="#E0FFFF" codeline="86" height="91.6094"></rect><ellipse cx="2422" cy="175.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2423.8281,180.1523 Q2423.4219,180.3555 2422.9688,180.4648 Q2422.5156,180.5742 2422.0313,180.5742 Q2420.25,180.5742 2419.3125,179.418 Q2418.3906,178.2461 2418.3906,176.043 Q2418.3906,173.8242 2419.3125,172.668 Q2420.25,171.4961 2422.0313,171.4961 Q2422.5156,171.4961 2422.9688,171.6055 Q2423.4375,171.6992 2423.8281,171.918 L2423.8281,173.8398 Q2423.3906,173.4336 2422.9688,173.2461 Q2422.5469,173.043 2422.1094,173.043 Q2421.1563,173.043 2420.6719,173.8086 Q2420.1875,174.5586 2420.1875,176.043 Q2420.1875,177.5117 2420.6719,178.2617 Q2421.1563,179.0117 2422.1094,179.0117 Q2422.5469,179.0117 2422.9688,178.8242 Q2423.3906,178.6367 2423.8281,178.2305 L2423.8281,180.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-CompetenceExclusive.html" href="StructureDefinition-CompetenceExclusive.html" xlink:actuate="onRequest" title="StructureDefinition-CompetenceExclusive.html" xlink:href="StructureDefinition-CompetenceExclusive.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2451" font-size="11" textLength="123" y="179.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">CompetenceExclusive</text></a><line y1="197.3047" x1="2379.5" y2="197.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2615.5"></line><text lengthAdjust="spacing" x="2394.5" font-size="11" textLength="206" y="221.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">competenceExclusive : Coding [0..1]</text><line y1="238.1094" x1="2379.5" y2="238.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2615.5"></line></g><!-- class CompetenceMedecine --><g id="elem_CompetenceMedecine"><rect width="239" x="2652" y="154.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceMedecine" fill="#E0FFFF" codeline="90" height="91.6094"></rect><ellipse cx="2695.5" cy="175.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2697.3281,180.1523 Q2696.9219,180.3555 2696.4688,180.4648 Q2696.0156,180.5742 2695.5313,180.5742 Q2693.75,180.5742 2692.8125,179.418 Q2691.8906,178.2461 2691.8906,176.043 Q2691.8906,173.8242 2692.8125,172.668 Q2693.75,171.4961 2695.5313,171.4961 Q2696.0156,171.4961 2696.4688,171.6055 Q2696.9375,171.6992 2697.3281,171.918 L2697.3281,173.8398 Q2696.8906,173.4336 2696.4688,173.2461 Q2696.0469,173.043 2695.6094,173.043 Q2694.6563,173.043 2694.1719,173.8086 Q2693.6875,174.5586 2693.6875,176.043 Q2693.6875,177.5117 2694.1719,178.2617 Q2694.6563,179.0117 2695.6094,179.0117 Q2696.0469,179.0117 2696.4688,178.8242 Q2696.8906,178.6367 2697.3281,178.2305 L2697.3281,180.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-CompetenceMedecine.html" href="StructureDefinition-CompetenceMedecine.html" xlink:actuate="onRequest" title="StructureDefinition-CompetenceMedecine.html" xlink:href="StructureDefinition-CompetenceMedecine.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2724.5" font-size="11" textLength="124" y="179.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">CompetenceMedecine</text></a><line y1="197.3047" x1="2653" y2="197.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2890"></line><text lengthAdjust="spacing" x="2668" font-size="11" textLength="207" y="221.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">competenceMedecine : Coding [0..1]</text><line y1="238.1094" x1="2653" y2="238.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2890"></line></g><!-- class CompetenceMetier --><g id="elem_CompetenceMetier"><rect width="221" x="2926" y="154.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceMetier" fill="#E0FFFF" codeline="94" height="91.6094"></rect><ellipse cx="2969.5" cy="175.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2971.3281,180.1523 Q2970.9219,180.3555 2970.4688,180.4648 Q2970.0156,180.5742 2969.5313,180.5742 Q2967.75,180.5742 2966.8125,179.418 Q2965.8906,178.2461 2965.8906,176.043 Q2965.8906,173.8242 2966.8125,172.668 Q2967.75,171.4961 2969.5313,171.4961 Q2970.0156,171.4961 2970.4688,171.6055 Q2970.9375,171.6992 2971.3281,171.918 L2971.3281,173.8398 Q2970.8906,173.4336 2970.4688,173.2461 Q2970.0469,173.043 2969.6094,173.043 Q2968.6563,173.043 2968.1719,173.8086 Q2967.6875,174.5586 2967.6875,176.043 Q2967.6875,177.5117 2968.1719,178.2617 Q2968.6563,179.0117 2969.6094,179.0117 Q2970.0469,179.0117 2970.4688,178.8242 Q2970.8906,178.6367 2971.3281,178.2305 L2971.3281,180.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-CompetenceMetier.html" href="StructureDefinition-CompetenceMetier.html" xlink:actuate="onRequest" title="StructureDefinition-CompetenceMetier.html" xlink:href="StructureDefinition-CompetenceMetier.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2998.5" font-size="11" textLength="106" y="179.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">CompetenceMetier</text></a><line y1="197.3047" x1="2927" y2="197.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3146"></line><text lengthAdjust="spacing" x="2942" font-size="11" textLength="189" y="221.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">competenceMetier : Coding [0..1]</text><line y1="238.1094" x1="2927" y2="238.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3146"></line></g><!-- class DESCNonQualifiant --><g id="elem_DESCNonQualifiant"><rect width="224" x="3182.5" y="154.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="DESCNonQualifiant" fill="#E0FFFF" codeline="98" height="91.6094"></rect><ellipse cx="3227" cy="175.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M3228.8281,180.1523 Q3228.4219,180.3555 3227.9688,180.4648 Q3227.5156,180.5742 3227.0313,180.5742 Q3225.25,180.5742 3224.3125,179.418 Q3223.3906,178.2461 3223.3906,176.043 Q3223.3906,173.8242 3224.3125,172.668 Q3225.25,171.4961 3227.0313,171.4961 Q3227.5156,171.4961 3227.9688,171.6055 Q3228.4375,171.6992 3228.8281,171.918 L3228.8281,173.8398 Q3228.3906,173.4336 3227.9688,173.2461 Q3227.5469,173.043 3227.1094,173.043 Q3226.1563,173.043 3225.6719,173.8086 Q3225.1875,174.5586 3225.1875,176.043 Q3225.1875,177.5117 3225.6719,178.2617 Q3226.1563,179.0117 3227.1094,179.0117 Q3227.5469,179.0117 3227.9688,178.8242 Q3228.3906,178.6367 3228.8281,178.2305 L3228.8281,180.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-DESCNonQualifiant.html" href="StructureDefinition-DESCNonQualifiant.html" xlink:actuate="onRequest" title="StructureDefinition-DESCNonQualifiant.html" xlink:href="StructureDefinition-DESCNonQualifiant.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="3256" font-size="11" textLength="107" y="179.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">DESCNonQualifiant</text></a><line y1="197.3047" x1="3183.5" y2="197.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3405.5"></line><text lengthAdjust="spacing" x="3198.5" font-size="11" textLength="192" y="221.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">DESCNonQualifiant : Coding [0..1]</text><line y1="238.1094" x1="3183.5" y2="238.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3405.5"></line></g><!-- class DroitExerciceComplementaire --><g id="elem_DroitExerciceComplementaire"><a name="l828">​</a><rect width="284" x="2916.5" y="685.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="DroitExerciceComplementaire" fill="#E0FFFF" codeline="102" height="91.6094"></rect><ellipse cx="2960.5" cy="706.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2962.3281,711.1523 Q2961.9219,711.3555 2961.4688,711.4648 Q2961.0156,711.5742 2960.5313,711.5742 Q2958.75,711.5742 2957.8125,710.418 Q2956.8906,709.2461 2956.8906,707.043 Q2956.8906,704.8242 2957.8125,703.668 Q2958.75,702.4961 2960.5313,702.4961 Q2961.0156,702.4961 2961.4688,702.6055 Q2961.9375,702.6992 2962.3281,702.918 L2962.3281,704.8398 Q2961.8906,704.4336 2961.4688,704.2461 Q2961.0469,704.043 2960.6094,704.043 Q2959.6563,704.043 2959.1719,704.8086 Q2958.6875,705.5586 2958.6875,707.043 Q2958.6875,708.5117 2959.1719,709.2617 Q2959.6563,710.0117 2960.6094,710.0117 Q2961.0469,710.0117 2961.4688,709.8242 Q2961.8906,709.6367 2962.3281,709.2305 L2962.3281,711.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-droitExerciceComplementaire.html" href="StructureDefinition-droitExerciceComplementaire.html" xlink:actuate="onRequest" title="StructureDefinition-droitExerciceComplementaire.html" xlink:href="StructureDefinition-droitExerciceComplementaire.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2989.5" font-size="11" textLength="168" y="710.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">DroitExerciceComplementaire</text></a><line y1="728.3047" x1="2917.5" y2="728.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3199.5"></line><text lengthAdjust="spacing" x="2932.5" font-size="11" textLength="252" y="752.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">droitExerciceComplementaire : Coding [0..1]</text><line y1="769.1094" x1="2917.5" y2="769.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3199.5"></line></g><!-- class FonctionQualifiee --><g id="elem_FonctionQualifiee"><rect width="212" x="2811.5" y="1056.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="FonctionQualifiee" fill="#E0FFFF" codeline="106" height="91.6094"></rect><ellipse cx="2855" cy="1077.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2856.8281,1082.1523 Q2856.4219,1082.3555 2855.9688,1082.4648 Q2855.5156,1082.5742 2855.0313,1082.5742 Q2853.25,1082.5742 2852.3125,1081.418 Q2851.3906,1080.2461 2851.3906,1078.043 Q2851.3906,1075.8242 2852.3125,1074.668 Q2853.25,1073.4961 2855.0313,1073.4961 Q2855.5156,1073.4961 2855.9688,1073.6055 Q2856.4375,1073.6992 2856.8281,1073.918 L2856.8281,1075.8398 Q2856.3906,1075.4336 2855.9688,1075.2461 Q2855.5469,1075.043 2855.1094,1075.043 Q2854.1563,1075.043 2853.6719,1075.8086 Q2853.1875,1076.5586 2853.1875,1078.043 Q2853.1875,1079.5117 2853.6719,1080.2617 Q2854.1563,1081.0117 2855.1094,1081.0117 Q2855.5469,1081.0117 2855.9688,1080.8242 Q2856.3906,1080.6367 2856.8281,1080.2305 L2856.8281,1082.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-FonctionQualifiee.html" href="StructureDefinition-FonctionQualifiee.html" xlink:actuate="onRequest" title="StructureDefinition-FonctionQualifiee.html" xlink:href="StructureDefinition-FonctionQualifiee.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2884" font-size="11" textLength="97" y="1081.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">FonctionQualifiee</text></a><line y1="1099.3047" x1="2812.5" y2="1099.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3022.5"></line><text lengthAdjust="spacing" x="2827.5" font-size="11" textLength="180" y="1123.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">fonctionQualifiee : Coding [0..1]</text><line y1="1140.1094" x1="2812.5" y2="1140.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3022.5"></line></g><!-- class OrientationParticuliere --><g id="elem_OrientationParticuliere"><rect width="242" x="3058.5" y="1056.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="OrientationParticuliere" fill="#E0FFFF" codeline="110" height="91.6094"></rect><ellipse cx="3102" cy="1077.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M3103.8281,1082.1523 Q3103.4219,1082.3555 3102.9688,1082.4648 Q3102.5156,1082.5742 3102.0313,1082.5742 Q3100.25,1082.5742 3099.3125,1081.418 Q3098.3906,1080.2461 3098.3906,1078.043 Q3098.3906,1075.8242 3099.3125,1074.668 Q3100.25,1073.4961 3102.0313,1073.4961 Q3102.5156,1073.4961 3102.9688,1073.6055 Q3103.4375,1073.6992 3103.8281,1073.918 L3103.8281,1075.8398 Q3103.3906,1075.4336 3102.9688,1075.2461 Q3102.5469,1075.043 3102.1094,1075.043 Q3101.1563,1075.043 3100.6719,1075.8086 Q3100.1875,1076.5586 3100.1875,1078.043 Q3100.1875,1079.5117 3100.6719,1080.2617 Q3101.1563,1081.0117 3102.1094,1081.0117 Q3102.5469,1081.0117 3102.9688,1080.8242 Q3103.3906,1080.6367 3103.8281,1080.2305 L3103.8281,1082.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-OrientationParticuliere.html" href="StructureDefinition-OrientationParticuliere.html" xlink:actuate="onRequest" title="StructureDefinition-OrientationParticuliere.html" xlink:href="StructureDefinition-OrientationParticuliere.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="3131" font-size="11" textLength="127" y="1081.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">OrientationParticuliere</text></a><line y1="1099.3047" x1="3059.5" y2="1099.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3299.5"></line><text lengthAdjust="spacing" x="3074.5" font-size="11" textLength="210" y="1123.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">orientationParticuliere : Coding [0..1]</text><line y1="1140.1094" x1="3059.5" y2="1140.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3299.5"></line></g><!-- class QualificationPAC --><g id="elem_QualificationPAC"><rect width="207" x="3336" y="1056.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="QualificationPAC" fill="#E0FFFF" codeline="114" height="91.6094"></rect><ellipse cx="3379.5" cy="1077.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M3381.3281,1082.1523 Q3380.9219,1082.3555 3380.4688,1082.4648 Q3380.0156,1082.5742 3379.5313,1082.5742 Q3377.75,1082.5742 3376.8125,1081.418 Q3375.8906,1080.2461 3375.8906,1078.043 Q3375.8906,1075.8242 3376.8125,1074.668 Q3377.75,1073.4961 3379.5313,1073.4961 Q3380.0156,1073.4961 3380.4688,1073.6055 Q3380.9375,1073.6992 3381.3281,1073.918 L3381.3281,1075.8398 Q3380.8906,1075.4336 3380.4688,1075.2461 Q3380.0469,1075.043 3379.6094,1075.043 Q3378.6563,1075.043 3378.1719,1075.8086 Q3377.6875,1076.5586 3377.6875,1078.043 Q3377.6875,1079.5117 3378.1719,1080.2617 Q3378.6563,1081.0117 3379.6094,1081.0117 Q3380.0469,1081.0117 3380.4688,1080.8242 Q3380.8906,1080.6367 3381.3281,1080.2305 L3381.3281,1082.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-QualificationPAC.html" href="StructureDefinition-QualificationPAC.html" xlink:actuate="onRequest" title="StructureDefinition-QualificationPAC.html" xlink:href="StructureDefinition-QualificationPAC.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="3408.5" font-size="11" textLength="92" y="1081.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">QualificationPAC</text></a><line y1="1099.3047" x1="3337" y2="1099.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3542"></line><text lengthAdjust="spacing" x="3352" font-size="11" textLength="175" y="1123.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">qualificationPAC : Coding [0..1]</text><line y1="1140.1094" x1="3337" y2="1140.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="3542"></line></g><!-- class Specialite --><g id="elem_Specialite"><rect width="171" x="2305" y="1056.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="Specialite" fill="#E0FFFF" codeline="118" height="91.6094"></rect><ellipse cx="2349" cy="1077.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2350.8281,1082.1523 Q2350.4219,1082.3555 2349.9688,1082.4648 Q2349.5156,1082.5742 2349.0313,1082.5742 Q2347.25,1082.5742 2346.3125,1081.418 Q2345.3906,1080.2461 2345.3906,1078.043 Q2345.3906,1075.8242 2346.3125,1074.668 Q2347.25,1073.4961 2349.0313,1073.4961 Q2349.5156,1073.4961 2349.9688,1073.6055 Q2350.4375,1073.6992 2350.8281,1073.918 L2350.8281,1075.8398 Q2350.3906,1075.4336 2349.9688,1075.2461 Q2349.5469,1075.043 2349.1094,1075.043 Q2348.1563,1075.043 2347.6719,1075.8086 Q2347.1875,1076.5586 2347.1875,1078.043 Q2347.1875,1079.5117 2347.6719,1080.2617 Q2348.1563,1081.0117 2349.1094,1081.0117 Q2349.5469,1081.0117 2349.9688,1080.8242 Q2350.3906,1080.6367 2350.8281,1080.2305 L2350.8281,1082.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-Specialite.html" href="StructureDefinition-Specialite.html" xlink:actuate="onRequest" title="StructureDefinition-Specialite.html" xlink:href="StructureDefinition-Specialite.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2378" font-size="11" textLength="55" y="1081.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">Specialite</text></a><line y1="1099.3047" x1="2306" y2="1099.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2475"></line><text lengthAdjust="spacing" x="2321" font-size="11" textLength="139" y="1123.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">specialite : Coding [0..1]</text><line y1="1140.1094" x1="2306" y2="1140.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2475"></line></g><!-- class SurspecialiteTransversale --><g id="elem_SurspecialiteTransversale"><rect width="265" x="2511" y="1056.5" style="stroke:#C6C6C6;stroke-width:1.0;" id="SurspecialiteTransversale" fill="#E0FFFF" codeline="122" height="91.6094"></rect><ellipse cx="2555" cy="1077.9023" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" fill="#ADD1B2"></ellipse><path d="M2556.8281,1082.1523 Q2556.4219,1082.3555 2555.9688,1082.4648 Q2555.5156,1082.5742 2555.0313,1082.5742 Q2553.25,1082.5742 2552.3125,1081.418 Q2551.3906,1080.2461 2551.3906,1078.043 Q2551.3906,1075.8242 2552.3125,1074.668 Q2553.25,1073.4961 2555.0313,1073.4961 Q2555.5156,1073.4961 2555.9688,1073.6055 Q2556.4375,1073.6992 2556.8281,1073.918 L2556.8281,1075.8398 Q2556.3906,1075.4336 2555.9688,1075.2461 Q2555.5469,1075.043 2555.1094,1075.043 Q2554.1563,1075.043 2553.6719,1075.8086 Q2553.1875,1076.5586 2553.1875,1078.043 Q2553.1875,1079.5117 2553.6719,1080.2617 Q2554.1563,1081.0117 2555.1094,1081.0117 Q2555.5469,1081.0117 2555.9688,1080.8242 Q2556.3906,1080.6367 2556.8281,1080.2305 L2556.8281,1082.1523 Z " fill="#000000"></path><a xlink:type="simple" xlink:show="new" xlink:title="StructureDefinition-SurspecialiteTransversale.html" href="StructureDefinition-SurspecialiteTransversale.html" xlink:actuate="onRequest" title="StructureDefinition-SurspecialiteTransversale.html" xlink:href="StructureDefinition-SurspecialiteTransversale.html" target="_top"><text lengthAdjust="spacing" text-decoration="underline" x="2584" font-size="11" textLength="149" y="1081.7104" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#0000FF">SurspecialiteTransversale</text></a><line y1="1099.3047" x1="2512" y2="1099.3047" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2775"></line><text lengthAdjust="spacing" x="2527" font-size="11" textLength="233" y="1123.5151" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">surspecialiteTransversale : Coding [0..1]</text><line y1="1140.1094" x1="2512" y2="1140.1094" style="stroke:#C6C6C6;stroke-width:1.0;" x2="2775"></line></g><!-- link ExerciceProfessionnel to SituationExercice --><g id="link_ExerciceProfessionnel_SituationExercice"><path d="M1356.25,280.31 C1453.04,331.05 1573.1,403.44 1663.5,489 C1670.78,495.89 1677.93,503.16 1684.91,510.7 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-SituationExercice" fill="none" codeline="157"></path><text lengthAdjust="spacing" x="1373.9176" font-size="12" textLength="8" y="271.1431" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text><text lengthAdjust="spacing" x="1660.8358" font-size="12" textLength="6" y="486.621" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link ExerciceProfessionnel to SavoirFaire --><g id="link_ExerciceProfessionnel_SavoirFaire"><path d="M1356.28,227.47 C1587.08,266.61 2012.73,351.17 2354.5,489 C2464.09,533.2 2579.7,602.14 2661.32,655.07 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-SavoirFaire" fill="none" codeline="158"></path><text lengthAdjust="spacing" x="1373.9488" font-size="12" textLength="8" y="216.0739" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text><text lengthAdjust="spacing" x="2637.4288" font-size="12" textLength="6" y="637.2794" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link ExerciceProfessionnel to Professionnel --><g id="link_ExerciceProfessionnel_Professionnel"><path d="M1356.08,373.87 C1387.22,410.33 1417.95,449.71 1443.5,489 C1477.03,540.57 1505.5,604.02 1525.07,652.95 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-Professionnel" fill="none" codeline="159"></path><text lengthAdjust="spacing" x="1374.2625" font-size="12" textLength="6" y="369.1422" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="1503.0259" font-size="12" textLength="8" y="632.065" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text></g><!-- link ExerciceProfessionnel to SituationOperationnelle --><g id="link_ExerciceProfessionnel_SituationOperationnelle"><path d="M1356.3,232.98 C1527.92,271.41 1796.09,349.26 1989.5,489 C2031.9,519.63 2069.59,562.33 2099.95,603.31 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-SituationOperationnelle" fill="none" codeline="160"></path><text lengthAdjust="spacing" x="1373.9697" font-size="12" textLength="8" y="256.2086" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text><text lengthAdjust="spacing" x="2078.3712" font-size="12" textLength="6" y="582.6723" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link ExerciceProfessionnel to InterruptionExerciceProfessionnel --><g id="link_ExerciceProfessionnel_InterruptionExerciceProfessionnel"><path d="M1231.15,394.35 C1247.94,470.24 1266.6,554.64 1281.03,619.88 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-InterruptionExerciceProfessionnel" fill="none" codeline="161"></path><text lengthAdjust="spacing" x="1214.1796" font-size="12" textLength="8" y="423.0682" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text><text lengthAdjust="spacing" x="1262.3954" font-size="12" textLength="6" y="599.0503" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link ExerciceProfessionnel to Certificat --><g id="link_ExerciceProfessionnel_Certificat"><path d="M1029.77,394.03 C1008.93,424.65 989.36,456.86 973.5,489 C937.85,561.27 918.21,655.2 910.06,701.75 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-Certificat" fill="none" codeline="162"></path><text lengthAdjust="spacing" x="989.275" font-size="12" textLength="24" y="422.7367" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text><text lengthAdjust="spacing" x="892.4511" font-size="12" textLength="6" y="681.1832" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link ExerciceProfessionnel to CarteProfessionnel --><g id="link_ExerciceProfessionnel_CarteProfessionnel"><path d="M1145.48,394.35 C1119.79,509.51 1089.73,644.27 1076.87,701.95 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-CarteProfessionnel" fill="none" codeline="163"></path><text lengthAdjust="spacing" x="1125.4308" font-size="12" textLength="8" y="423.0682" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text><text lengthAdjust="spacing" x="1059.5647" font-size="12" textLength="6" y="681.1372" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to NoteLiaison --><g id="link_Professionnel_NoteLiaison"><path d="M1590.19,810.3 C1628.87,892.35 1687.78,1017.27 1714.05,1072.97 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-NoteLiaison" fill="none" codeline="164"></path><text lengthAdjust="spacing" x="1557.4065" font-size="12" textLength="24" y="839.3618" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text><text lengthAdjust="spacing" x="1692.8427" font-size="12" textLength="6" y="1052.1611" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to Observation --><g id="link_Professionnel_Observation"><path d="M1553.5,810.3 C1553.5,892.35 1553.5,1017.27 1553.5,1072.97 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-Observation" fill="none" codeline="165"></path><text lengthAdjust="spacing" x="1517.6781" font-size="12" textLength="24" y="839.3618" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text><text lengthAdjust="spacing" x="1566.0594" font-size="12" textLength="6" y="1052.1611" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to PersonnePriseCharge --><g id="link_Professionnel_PersonnePriseCharge"><path d="M1520.13,810.26 C1499.14,858 1470.93,920.11 1443.5,974 C1425.92,1008.55 1403.73,1047.18 1388.67,1072.77 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-PersonnePriseCharge" fill="none" codeline="166"></path><text lengthAdjust="spacing" x="1500.29" font-size="12" textLength="6" y="839.3184" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="1373.4649" font-size="12" textLength="6" y="1052.207" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to AutorisationExercice --><g id="link_Professionnel_AutorisationExercice"><path d="M1539.56,810.27 C1525.31,865.45 1497.31,936.19 1443.5,974 C1356.67,1035.02 1067.1,976.34 967.5,1013 C932.2,1026 897.95,1052.09 874.6,1072.59 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-AutorisationExercice" fill="none" codeline="167"></path><text lengthAdjust="spacing" x="1481.7498" font-size="12" textLength="24" y="839.911" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text><text lengthAdjust="spacing" x="892.5466" font-size="12" textLength="6" y="1052.2791" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to Agenda --><g id="link_Professionnel_Agenda"><path d="M1539.16,810.1 C1524.72,865.01 1496.66,935.48 1443.5,974 C1379.95,1020.05 1160.16,973.23 1092.5,1013 C1069.25,1026.67 1052.32,1052.68 1041.9,1072.98 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-Agenda" fill="none" codeline="168"></path><text lengthAdjust="spacing" x="1527.8691" font-size="12" textLength="6" y="839.4436" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="1025.7819" font-size="12" textLength="6" y="1052.1731" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link Professionnel to RendezVous --><g id="link_Professionnel_RendezVous"><path d="M1537.4,810.15 C1522.2,863.98 1493.96,933.09 1443.5,974 C1381.61,1024.19 1339.39,976.6 1268.5,1013 C1239.58,1027.85 1212.49,1053.19 1193.98,1072.96 " style="stroke:#C6C6C6;stroke-width:1.0;" id="Professionnel-RendezVous" fill="none" codeline="169"></path><text lengthAdjust="spacing" x="1547.1336" font-size="12" textLength="6" y="839.4979" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="1180.2401" font-size="12" textLength="6" y="1052.1491" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text></g><!-- link SituationExercice to EntiteGeographiqueExercice --><g id="link_SituationExercice_EntiteGeographiqueExercice"><path d="M1905.81,974.25 C1918.43,1013.71 1929.81,1049.3 1937.3,1072.73 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SituationExercice-EntiteGeographiqueExercice" fill="none" codeline="170"></path><text lengthAdjust="spacing" x="1891.7192" font-size="12" textLength="6" y="1003.0956" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="1897.3525" font-size="12" textLength="24" y="1052.1594" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text></g><!-- link SituationOperationnelle to OffreOperationnelle --><g id="link_SituationOperationnelle_OffreOperationnelle"><path d="M2181.95,859.75 C2184.02,936.23 2186.49,1027.28 2187.72,1072.72 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SituationOperationnelle-OffreOperationnelle" fill="none" codeline="171"></path><text lengthAdjust="spacing" x="2165.4576" font-size="12" textLength="6" y="888.3868" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">*</text><text lengthAdjust="spacing" x="2166.9026" font-size="12" textLength="8" y="1052.1475" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">1</text></g><!-- link ExerciceProfessionnel to InscriptionOrdre --><g id="link_ExerciceProfessionnel_InscriptionOrdre"><path d="M1020.86,216.59 C821.48,242.26 487.77,310.43 265.5,489 C224.56,521.89 193.49,570.43 171.3,615.38 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-to-InscriptionOrdre" fill="none" codeline="172"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#C6C6C6" points="169.05,620,176.5802,613.652,171.2345,615.5025,169.3841,610.1568,169.05,620"></polygon><text lengthAdjust="spacing" x="361.5" font-size="12" textLength="22" y="446.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..*</text></g><!-- link ExerciceProfessionnel to AttributionParticuliere --><g id="link_ExerciceProfessionnel_AttributionParticuliere"><path d="M1020.99,246.57 C882.97,290.4 688.65,368.27 553.5,489 C504.65,532.64 467.44,596.9 443.1,648.15 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-to-AttributionParticuliere" fill="none" codeline="173"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#C6C6C6" points="440.93,652.76,448.3785,646.3164,443.0569,648.2349,441.1384,642.9133,440.93,652.76"></polygon><text lengthAdjust="spacing" x="638.5" font-size="12" textLength="24" y="446.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..1</text></g><!-- link ExerciceProfessionnel to NiveauFormation --><g id="link_ExerciceProfessionnel_NiveauFormation"><path d="M1020.72,319.9 C959.16,368.12 891.61,427.07 838.5,489 C801.55,532.09 768.62,585.97 743.7,631.9 " style="stroke:#C6C6C6;stroke-width:1.0;" id="ExerciceProfessionnel-to-NiveauFormation" fill="none" codeline="174"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="#C6C6C6" points="741.31,636.32,749.1011,630.2952,743.6822,631.9186,742.0588,626.4996,741.31,636.32"></polygon><text lengthAdjust="spacing" x="909.5" font-size="12" textLength="22" y="446.1387" font-family="IBM Plex Sans, Noto Sans, Verdana" fill="#262626">0..*</text></g><!-- link CapaciteSavoirfaire to SavoirFaire --><g id="link_CapaciteSavoirfaire_SavoirFaire"><path d="M2255.34,246.53 C2279.86,287.3 2319.18,347.86 2361.5,394 C2447.32,487.55 2559.61,577.93 2644.98,641.43 " style="stroke:#C6C6C6;stroke-width:1.0;" id="CapaciteSavoirfaire-to-SavoirFaire" fill="none" codeline="175"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2649.21,635.85,2661.13,653.36,2640.89,647.11,2649.21,635.85"></polygon></g><!-- link CompetenceExclusive to SavoirFaire --><g id="link_CompetenceExclusive_SavoirFaire"><path d="M2520.86,246.6 C2565.21,332.22 2662.46,519.99 2721.94,634.82 " style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceExclusive-to-SavoirFaire" fill="none" codeline="176"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2728.17,631.62,2731.15,652.6,2715.73,638.06,2728.17,631.62"></polygon></g><!-- link CompetenceMedecine to SavoirFaire --><g id="link_CompetenceMedecine_SavoirFaire"><path d="M2771.5,246.6 C2771.5,331.6 2771.5,517.29 2771.5,632.33 " style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceMedecine-to-SavoirFaire" fill="none" codeline="177"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2778.5,632.6,2771.5,652.6,2764.5,632.6,2778.5,632.6"></polygon></g><!-- link CompetenceMetier to SavoirFaire --><g id="link_CompetenceMetier_SavoirFaire"><path d="M3013.91,246.6 C2971.06,332.13 2877.15,519.6 2819.61,634.46 " style="stroke:#C6C6C6;stroke-width:1.0;" id="CompetenceMetier-to-SavoirFaire" fill="none" codeline="178"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2825.74,637.85,2810.53,652.6,2813.23,631.58,2825.74,637.85"></polygon></g><!-- link DESCNonQualifiant to SavoirFaire --><g id="link_DESCNonQualifiant_SavoirFaire"><path d="M3274.46,246.52 C3253.02,289.93 3215.13,354.66 3164.5,394 C3065.7,470.76 2994.07,407.08 2899.5,489 C2855.23,527.35 2823.89,584.85 2803.31,634.13 " style="stroke:#C6C6C6;stroke-width:1.0;" id="DESCNonQualifiant-to-SavoirFaire" fill="none" codeline="179"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2809.73,636.93,2795.81,652.91,2796.73,631.74,2809.73,636.93"></polygon></g><!-- reverse link SavoirFaire to DroitExerciceComplementaire --><g id="link_SavoirFaire_DroitExerciceComplementaire"><path d="M2901.89,731.5 C2906.65,731.5 2911.42,731.5 2916.19,731.5 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-DroitExerciceComplementaire" fill="none" codeline="180"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2901.65,738.5,2881.65,731.5,2901.65,724.5,2901.65,738.5"></polygon></g><!-- reverse link SavoirFaire to FonctionQualifiee --><g id="link_SavoirFaire_FonctionQualifiee"><path d="M2809.82,829.34 C2838.84,902.69 2877.38,1000.1 2899.61,1056.29 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-FonctionQualifiee" fill="none" codeline="181"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2803.13,831.48,2802.28,810.3,2816.15,826.33,2803.13,831.48"></polygon></g><!-- reverse link SavoirFaire to OrientationParticuliere --><g id="link_SavoirFaire_OrientationParticuliere"><path d="M2801.6,828.85 C2821.83,878.84 2853.37,937.02 2899.5,974 C2950.57,1014.94 2981.72,986.36 3041.5,1013 C3067.76,1024.7 3094.78,1040.94 3117.87,1056.32 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-OrientationParticuliere" fill="none" codeline="182"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2795.05,831.33,2794.39,810.15,2808.11,826.3,2795.05,831.33"></polygon></g><!-- reverse link SavoirFaire to QualificationPAC --><g id="link_SavoirFaire_QualificationPAC"><path d="M2798.02,829.1 C2817.43,880.79 2849.33,940.54 2899.5,974 C2977.3,1025.88 3231.05,979.87 3318.5,1013 C3344.54,1022.87 3369.95,1039.95 3390.71,1056.48 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-QualificationPAC" fill="none" codeline="183"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2791.38,831.31,2791.3,810.12,2804.57,826.64,2791.38,831.31"></polygon></g><!-- reverse link SavoirFaire to Specialite --><g id="link_SavoirFaire_Specialite"><path d="M2676.78,824.23 C2600.51,898.1 2496.55,998.79 2437.18,1056.29 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-Specialite" fill="none" codeline="184"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2671.93,819.19,2691.17,810.3,2681.67,829.25,2671.93,819.19"></polygon></g><!-- reverse link SavoirFaire to SurspecialiteTransversale --><g id="link_SavoirFaire_SurspecialiteTransversale"><path d="M2737.91,829.34 C2712.47,902.69 2678.67,1000.1 2659.18,1056.29 " style="stroke:#C6C6C6;stroke-width:1.0;" id="SavoirFaire-backto-SurspecialiteTransversale" fill="none" codeline="185"></path><polygon style="stroke:#C6C6C6;stroke-width:1.0;" fill="none" points="2731.34,826.91,2744.51,810.3,2744.57,831.49,2731.34,826.91"></polygon></g></g></svg>
+  </p>
+</div>
+
+<!-- Script pour les contrôles SVG interactifs -->
+<script>
+(function() {
+  // Attendre que le DOM soit complètement chargé
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAllSvgWrappers);
+  } else {
+    initAllSvgWrappers();
+  }
+
+  function initAllSvgWrappers() {
+    // Initialiser tous les wrappers SVG sur la page
+    const wrappers = document.querySelectorAll('.svg-wrap');
+    wrappers.forEach(wrap => initSvgWrapper(wrap));
+  }
+
+  function initSvgWrapper(wrap) {
+    if (!wrap) return;
+
+    // Trouver le SVG inclus
+    const svg = wrap.querySelector('svg');
+    if (!svg) {
+      console.warn('SVG non trouvé dans', wrap);
+      return;
+    }
+
+    let scale = 1;
+    let translateX = 0;
+    let translateY = 0;
+    const zoomStep = 0.15;
+    const minScale = 0.3;
+    const maxScale = 5;
+    const panSpeed = 1;
+
+    let isPanning = false;
+    let startX = 0;
+    let startY = 0;
+
+    // Fonction pour vérifier si on est en fullscreen
+    function isFullscreen() {
+      return document.fullscreenElement === wrap;
+    }
+
+    function applyTransform() {
+      if (isFullscreen()) {
+        svg.style.transformOrigin = "center center";
+        svg.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+      } else {
+        // En mode normal, pas de transformation
+        svg.style.transform = '';
+      }
+    }
+
+    // Récupérer les boutons de contrôle pour ce wrapper spécifique
+    const zoomInBtn = wrap.querySelector('.svg-zoom-in');
+    const zoomOutBtn = wrap.querySelector('.svg-zoom-out');
+    const zoomResetBtn = wrap.querySelector('.svg-zoom-reset');
+    const fsBtn = wrap.querySelector('.svg-fullscreen');
+
+    /* ZOOM PAR BOUTONS */
+    if (zoomInBtn) {
+      zoomInBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = Math.min(maxScale, scale + zoomStep);
+        applyTransform();
+      });
+    }
+
+    if (zoomOutBtn) {
+      zoomOutBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = Math.max(minScale, scale - zoomStep);
+        applyTransform();
+      });
+    }
+
+    if (zoomResetBtn) {
+      zoomResetBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = 1;
+        translateX = 0;
+        translateY = 0;
+        applyTransform();
+      });
+    }
+
+    /* ZOOM À LA MOLETTE */
+    wrap.addEventListener('wheel', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? zoomStep : -zoomStep;
+      scale = Math.min(maxScale, Math.max(minScale, scale + delta));
+      applyTransform();
+    }, { passive: false });
+
+    /* PAN (déplacement à la souris) */
+    wrap.addEventListener('mousedown', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+
+      // Ignorer si clic sur les boutons de contrôle
+      if (e.target.closest('.svg-controls')) return;
+
+      // Ignorer si clic sur un lien ou élément cliquable dans le SVG
+      if (e.target.tagName === 'A' || e.target.closest('a')) return;
+      if (e.target.hasAttribute('href') || e.target.getAttribute('xlink:href')) return;
+
+      // Ignorer si ce n'est pas le bouton gauche
+      if (e.button !== 0) return;
+
+      e.preventDefault();
+      isPanning = true;
+      startX = e.clientX - (translateX / panSpeed);
+      startY = e.clientY - (translateY / panSpeed);
+      wrap.classList.add('grabbing');
+    });
+
+    document.addEventListener('mousemove', (e) => {
+      if (!isPanning) return;
+      e.preventDefault();
+      const deltaX = (e.clientX - startX) * panSpeed;
+      const deltaY = (e.clientY - startY) * panSpeed;
+      translateX = deltaX;
+      translateY = deltaY;
+      applyTransform();
+    });
+
+    document.addEventListener('mouseup', (e) => {
+      if (isPanning) {
+        isPanning = false;
+        wrap.classList.remove('grabbing');
+      }
+    });
+
+    document.addEventListener('mouseleave', () => {
+      if (isPanning) {
+        isPanning = false;
+        wrap.classList.remove('grabbing');
+      }
+    });
+
+    /* PINCH ZOOM (mobile) */
+    let touchDistance = null;
+    let lastTouchX = 0;
+    let lastTouchY = 0;
+
+    wrap.addEventListener('touchstart', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      if (e.touches.length === 2) {
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        touchDistance = Math.sqrt(dx*dx + dy*dy);
+
+        lastTouchX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+        lastTouchY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      } else if (e.touches.length === 1) {
+        lastTouchX = e.touches[0].clientX;
+        lastTouchY = e.touches[0].clientY;
+      }
+    });
+
+    wrap.addEventListener('touchmove', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      if (e.touches.length === 2) {
+        e.preventDefault();
+
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        const newDist = Math.sqrt(dx*dx + dy*dy);
+
+        if (touchDistance) {
+          const diff = newDist - touchDistance;
+          scale += diff * 0.005;
+          scale = Math.min(maxScale, Math.max(minScale, scale));
+          applyTransform();
+        }
+
+        touchDistance = newDist;
+      } else if (e.touches.length === 1 && scale > 1) {
+        e.preventDefault();
+        const touchX = e.touches[0].clientX;
+        const touchY = e.touches[0].clientY;
+
+        translateX += touchX - lastTouchX;
+        translateY += touchY - lastTouchY;
+        applyTransform();
+
+        lastTouchX = touchX;
+        lastTouchY = touchY;
+      }
+    }, { passive: false });
+
+    wrap.addEventListener('touchend', () => {
+      touchDistance = null;
+    });
+
+    /* FULLSCREEN */
+    if (fsBtn) {
+      fsBtn.addEventListener('click', async (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        try {
+          if (!document.fullscreenElement) {
+            // Réinitialiser zoom/pan avant fullscreen
+            scale = 1;
+            translateX = 0;
+            translateY = 0;
+            applyTransform();
+            await wrap.requestFullscreen();
+          } else {
+            await document.exitFullscreen();
+          }
+        } catch (err) {
+          console.error('Erreur fullscreen:', err);
+        }
+      });
+    }
+
+    // Gérer fullscreenchange pour réinitialiser quand on sort du fullscreen
+    document.addEventListener('fullscreenchange', () => {
+      if (!isFullscreen()) {
+        // Sortie du fullscreen : réinitialiser le zoom/pan
+        scale = 1;
+        translateX = 0;
+        translateY = 0;
+        applyTransform();
+      }
+    });
+  }
+})();
+</script>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script src="assets/js/jquery.js" type="text/javascript"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script src="assets/js/jquery-ui.min.js" type="text/javascript"> </script>
+
+<script src="assets/js/window-hash.js" type="text/javascript"> </script>
+  <a name="bottom"> </a>
+  <div igtool="footer" id="segment-footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:left">&nbsp;
+
+                <a href="ppec.html">&lt;prev</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">top</a>
+              </td>
+              <td style="text-align:right">&nbsp;
+
+                <a href="ressops.html">next&gt;</a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+          IG &copy; 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d'Oradour-sur-Glane, 75015 Paris</a>.  Package ans.fr.mos#0.1.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 16, 2026 15:44+0000">2026-12-16</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)"></span>
+            Liens: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table des matières </a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA </a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="https://interop.esante.gouv.fr/ig/mos/history.html" target="_blank">Historique des versions </a>
+ | <a style="color: var(--footer-hyperlink-text-color)" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new" target="_blank">New Issue</a>
+
+          
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+  
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script src="assets/js/bootstrap.min.js" type="text/javascript"> </script>
+  <script src="assets/js/respond.min.js" type="text/javascript"> </script>
+  <script src="assets/js/anchor.min.js" type="text/javascript"> </script>
+  <script src="assets/js/clipboard.min.js" type="text/javascript"> </script>
+  <script src="assets/js/clipboard-btn.js" type="text/javascript"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+
+  <script src="assets/js/anchor-hover.js" type="text/javascript"> </script>
+  
+
+  <!-- Analytics Below
+  ================================================== -->
+
+
+  <!-- AJOUT ANS -->
+
+<footer role="contentinfo" class="footer footer-principal">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a rel="nofollow" href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" loading="lazy" height="77"/>
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a rel="nofollow" href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" loading="lazy" height="74"/>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg aria-hidden="true" focusable="false" class="svg-icon svg-angle-right"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li> -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>

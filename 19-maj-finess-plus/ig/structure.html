@@ -1,0 +1,766 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Structure - Modèle des Objets de Santé (MOS) v0.1.0-ballot</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style-ans.css"/>
+    <link rel="stylesheet" href="assets/css/style-add-ans.css"/>
+    <!-- Placeholder for child template CSS declarations -->
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+
+    <style type="text/css">h2{--heading-prefix:"3.13"}
+    h3,h4,h5,h6{--heading-prefix:"3.13"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+        <!-- Placeholder for child template header declarations -->
+<div id="family-nav">
+    <a id="hl7-search-lnk" no-external="true" href="https://esante.gouv.fr/produits-services/ci-sis"><img height="50" alt="Visit the CI-SIS website" src="assets/images/ci-sis-logo.jpeg"/> </a>
+  </div>
+  <div id="ans-nav" style="line-height: 50px; float: left; margin-top: 4px; margin-bottom: 8px; color: #808080; ">
+    <a id="hl7-logo" no-external="true" href="https://esante.gouv.fr/"><img height="50" alt="ANS Logo" src="assets/images/logo-ANS.svg"/></a>
+  </div>
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">Modèle des Objets de Santé (MOS)</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0-ballot - public-comment
+
+
+
+  France (la)
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Accueil</a>
+  </li>
+  <li>
+    <a href="classes_communes.html">Classes communes</a>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Composants élémentaires
+      <b class="caret"></b>
+    </a>
+    <ul class="dropdown-menu">
+      <li>
+        <a href="accompagnant.html">Accompagnant</a>
+      </li>
+      <li>
+        <a href="accord.html">Accord</a>
+      </li>
+      <li>
+        <a href="agenda.html">Agenda</a>
+      </li>
+      <li>
+        <a href="autorisation.html">Autorisation</a>
+      </li>
+      <li>
+        <a href="dispo-authent.html">Dispositif d&apos;authentification</a>
+      </li>
+      <li>
+        <a href="dispositif-medical.html">Dispositif médical</a>
+      </li>
+      <li>
+        <a href="dossier.html">Dossier</a>
+      </li>
+      <li>
+        <a href="offre-operationnelle.html">Offre opérationnelle</a>
+      </li>
+      <li>
+        <a href="organisation-operationnelle.html">Organisation opérationnelle</a>
+      </li>
+      <li>
+        <a href="ppec.html">Personne prise en charge</a>
+      </li>
+      <li>
+        <a href="professionnel.html">Professionnel</a>
+      </li>
+      <li>
+        <a href="ressops.html">Ressources opérationnelles</a>
+      </li>
+      <li>
+        <a href="structure.html">Structure</a>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="artifacts.html">Ressources de conformité</a>
+  </li>
+  <li>
+    <a href="change_notes.html">Historique</a>
+  </li>
+  <li>
+    <a target="_blank" href="https://interop.esante.gouv.fr/ig/documentation/">Documentation</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='composants_elementaires.html'><b>Composants élémentaires</b></a></li><li><b>Structure</b></li>
+
+          <span style="float:right;">
+
+            <a href="ressops.html">&lt;prev</a> | 
+
+            <a href="#bottom">bottom</a>
+
+          | <a href="change_notes.html">next&gt;</a>
+
+          </span>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Modèle des Objets de Santé (MOS) - version de développement local (intégration continue v0.1.0-ballot) construite par les outils de publication FHIR (HL7® FHIR® Standard). Voir le <a href='https://interop.esante.gouv.fr/ig/mos/history.html'>répertoire des versions publiées</a></p><!--EndReleaseHeader-->
+  <h2>Structure</h2>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+    <p><!-- white space is critical inside of capture --></p>
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+</div>
+<p>Cette partie décrit les organismes du domaine sanitaire, médico-social et social immatriculés dans le fichier national des établissements sanitaires et sociaux (FINESS) ou dans le Système Informatique pour le Répertoire des Entreprises et de leurs Établissements (SIRENE) dédié aux entreprises, associations et organismes du secteur public.
+Remarque : Les classes non déployées, c'est à dire celles dont les attributs sont masqués, sont décrites dans d'autres parties (ou packages).</p>
+
+<!-- CSS pour les contrôles SVG interactifs -->
+<style>
+/* ===========================
+   CONTENEUR SVG - MODE NORMAL
+   =========================== */
+.svg-wrap {
+  position: relative;
+  cursor: default;
+  overflow: visible !important;
+  text-align: center;
+}
+
+.svg-wrap > p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svg-wrap svg {
+  transition: transform 0.1s ease-out;
+  display: block;
+  margin: 0 auto;
+  max-width: 100% !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* ===========================
+   CONTENEUR SVG - FULLSCREEN
+   =========================== */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) {
+  background: white;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) > p {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) svg {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+}
+
+/* Curseur grabbing pendant le drag */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen).grabbing {
+  cursor: grabbing;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen).grabbing * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* ===========================
+   BOUTONS DE CONTRÔLE
+   =========================== */
+.svg-controls {
+  z-index: 99999 !important;
+  position: absolute !important;
+  top: 8px !important;
+  right: 8px !important;
+}
+
+.svg-controls .btn {
+  opacity: 0.9;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+  transition: none !important;
+  z-index: 99999 !important;
+  border-radius: 0.25rem !important;
+  position: relative;
+  background: white;
+  color: var(--body-color);
+}
+
+/* Surcharge Bootstrap btn-group-vertical */
+.svg-controls.btn-group-vertical .btn {
+  border-radius: 0.25rem !important;
+  margin-top: 2px;
+}
+
+/* Boutons zoom cachés en mode normal */
+.svg-controls .svg-zoom-in,
+.svg-controls .svg-zoom-out,
+.svg-controls .svg-zoom-reset {
+  display: none;
+}
+
+/* Boutons zoom visibles en fullscreen */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-in,
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-out,
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .svg-zoom-reset {
+  display: block;
+}
+
+/* Z-index élevé pour les contrôles en fullscreen */
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls {
+  z-index: 99999 !important;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .btn {
+  z-index: 99999 !important;
+}
+
+.svg-wrap:is(:fullscreen, :-webkit-full-screen, :-moz-full-screen) .svg-controls .btn:is(:hover, :focus, :active) {
+  z-index: 99999 !important;
+}
+</style>
+
+<div class="figure svg-wrap" style="width:100%;">
+  <div class="btn-group-vertical position-absolute top-0 end-0 p-2 svg-controls">
+    <button class="btn btn-light btn-sm svg-zoom-in" title="Zoom avant">🔍+</button>
+    <button class="btn btn-light btn-sm svg-zoom-out" title="Zoom arrière">🔍−</button>
+    <button class="btn btn-light btn-sm svg-zoom-reset" title="Réinitialiser">↻</button>
+    <button class="btn btn-light btn-sm svg-fullscreen" title="Plein écran">⛶</button>
+  </div>
+  <p style="margin: 0; padding: 0;">
+    <?xml version="1.0" encoding="us-ascii" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="2567px" preserveAspectRatio="none" style="width:4382px;height:2567px;" version="1.1" viewBox="0 0 4382 2567" width="4382px" zoomAndPan="magnify"><defs><linearGradient id="g19eqy64396hxw0" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#F4F4F4" /><stop offset="100%" stop-color="#F4F4F4" /></linearGradient></defs><g><!--cluster Professionnel_part--><g id="cluster_Professionnel_part"><polygon fill="#FFFFFF" points="2606,1273,2730,1273,2737,1312.9688,2786,1312.9688,2786,1400,2606,1400,2606,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2606" x2="2737" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="98" x="2620" y="1296.1387">Professionnel</text></g><!--cluster Dispositif_d'authentification_part--><g id="cluster_Dispositif_d'authentification_part"><polygon fill="#FFFFFF" points="16,2351.5,240,2351.5,247,2391.4688,250,2391.4688,250,2478.5,16,2478.5,16,2351.5" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="16" x2="247" y1="2391.4688" y2="2391.4688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="198" x="30" y="2374.6387">Dispositif d'authentification</text></g><!--cluster Autorisation_part--><g id="cluster_Autorisation_part"><polygon fill="#FFFFFF" points="766,2351.5,880,2351.5,887,2391.4688,1217,2391.4688,1217,2478.5,766,2478.5,766,2351.5" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="766" x2="887" y1="2391.4688" y2="2391.4688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="88" x="780" y="2374.6387">Autorisation</text></g><!--cluster Accord_part--><g id="cluster_Accord_part"><polygon fill="#FFFFFF" points="1856,2351.5,1929,2351.5,1936,2391.4688,2202,2391.4688,2202,2478.5,1856,2478.5,1856,2351.5" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1856" x2="1936" y1="2391.4688" y2="2391.4688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="47" x="1870" y="2374.6387">Accord</text></g><!--cluster Offre_op?rationnelle_part--><g id="cluster_Offre_op&#233;rationnelle_part"><polygon fill="#FFFFFF" points="2810,1273,2981,1273,2988,1312.9688,3004,1312.9688,3004,1400,2810,1400,2810,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2810" x2="2988" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="145" x="2824" y="1296.1387">Offre op&#233;rationnelle</text></g><!--cluster Organisation_op?rationnelle_part--><g id="cluster_Organisation_op&#233;rationnelle_part"><polygon fill="#FFFFFF" points="3028,1273,3256,1273,3263,1312.9688,3266,1312.9688,3266,1400,3028,1400,3028,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3028" x2="3263" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="202" x="3042" y="1296.1387">Organisation op&#233;rationnelle</text></g><!--cluster Personne_prise_en_charge_part--><g id="cluster_Personne_prise_en_charge_part"><polygon fill="#FFFFFF" points="3290,1273,3499,1273,3506,1312.9688,3509,1312.9688,3509,1400,3290,1400,3290,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3290" x2="3506" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="183" x="3304" y="1296.1387">Personne prise en charge</text></g><!--cluster Accompagnant_part--><g id="cluster_Accompagnant_part"><polygon fill="#FFFFFF" points="3533,1273,3663,1273,3670,1312.9688,3892,1312.9688,3892,1400,3533,1400,3533,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3533" x2="3670" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="104" x="3547" y="1296.1387">Accompagnant</text></g><!--cluster Dossier_part--><g id="cluster_Dossier_part"><polygon fill="#FFFFFF" points="3916,1273,3996,1273,4003,1312.9688,4064,1312.9688,4064,1400,3916,1400,3916,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3916" x2="4003" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="54" x="3930" y="1296.1387">Dossier</text></g><!--cluster Agenda_part--><g id="cluster_Agenda_part"><polygon fill="#FFFFFF" points="4088,1273,4168,1273,4175,1312.9688,4365,1312.9688,4365,1400,4088,1400,4088,1273" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="4088" x2="4175" y1="1312.9688" y2="1312.9688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="54" x="4102" y="1296.1387">Agenda</text></g><!--cluster Dispositif_m?dical_part--><g id="cluster_Dispositif_m&#233;dical_part"><polygon fill="#FFFFFF" points="564,2351.5,715,2351.5,722,2391.4688,742,2391.4688,742,2478.5,564,2478.5,564,2351.5" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="564" x2="722" y1="2391.4688" y2="2391.4688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="125" x="578" y="2374.6387">Dispositif m&#233;dical</text></g><!--cluster Classes_communes_part--><g id="cluster_Classes_communes_part"><polygon fill="#FFFFFF" points="1258,2351.5,1418,2351.5,1425,2391.4688,1832,2391.4688,1832,2478.5,1258,2478.5,1258,2351.5" style="stroke:#C6C6C6;stroke-width:1.0;" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1258" x2="1425" y1="2391.4688" y2="2391.4688" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="134" x="1272" y="2374.6387">Classes communes</text></g><!--class SituationExercice--><g id="elem_SituationExercice"><rect codeLine="113" fill="url(#g19eqy64396hxw0)" height="58.8047" id="SituationExercice" style="stroke:#C6C6C6;stroke-width:1.0;" width="147" x="2622.5" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="147" x="2622.5" y="1325" /><ellipse cx="2636.5" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2638.3281,1350.6523 Q2637.9219,1350.8555 2637.4688,1350.9648 Q2637.0156,1351.0742 2636.5313,1351.0742 Q2634.75,1351.0742 2633.8125,1349.918 Q2632.8906,1348.7461 2632.8906,1346.543 Q2632.8906,1344.3242 2633.8125,1343.168 Q2634.75,1341.9961 2636.5313,1341.9961 Q2637.0156,1341.9961 2637.4688,1342.1055 Q2637.9375,1342.1992 2638.3281,1342.418 L2638.3281,1344.3398 Q2637.8906,1343.9336 2637.4688,1343.7461 Q2637.0469,1343.543 2636.6094,1343.543 Q2635.6563,1343.543 2635.1719,1344.3086 Q2634.6875,1345.0586 2634.6875,1346.543 Q2634.6875,1348.0117 2635.1719,1348.7617 Q2635.6563,1349.5117 2636.6094,1349.5117 Q2637.0469,1349.5117 2637.4688,1349.3242 Q2637.8906,1349.1367 2638.3281,1348.7305 L2638.3281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-SituationExercice.html" target="_top" title="StructureDefinition-SituationExercice.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-SituationExercice.html" xlink:show="new" xlink:title="StructureDefinition-SituationExercice.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="97" x="2659.5" y="1350.2104">SituationExercice</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2623.5" x2="2768.5" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2623.5" x2="2768.5" y1="1375.8047" y2="1375.8047" /></g><!--class Certificat--><g id="elem_Certificat"><rect codeLine="117" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Certificat" style="stroke:#C6C6C6;stroke-width:1.0;" width="101" x="130.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="101" x="130.5" y="2403.5" /><ellipse cx="144.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M146.3281,2429.1523 Q145.9219,2429.3555 145.4688,2429.4648 Q145.0156,2429.5742 144.5313,2429.5742 Q142.75,2429.5742 141.8125,2428.418 Q140.8906,2427.2461 140.8906,2425.043 Q140.8906,2422.8242 141.8125,2421.668 Q142.75,2420.4961 144.5313,2420.4961 Q145.0156,2420.4961 145.4688,2420.6055 Q145.9375,2420.6992 146.3281,2420.918 L146.3281,2422.8398 Q145.8906,2422.4336 145.4688,2422.2461 Q145.0469,2422.043 144.6094,2422.043 Q143.6563,2422.043 143.1719,2422.8086 Q142.6875,2423.5586 142.6875,2425.043 Q142.6875,2426.5117 143.1719,2427.2617 Q143.6563,2428.0117 144.6094,2428.0117 Q145.0469,2428.0117 145.4688,2427.8242 Q145.8906,2427.6367 146.3281,2427.2305 L146.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Certificat.html" target="_top" title="StructureDefinition-Certificat.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Certificat.html" xlink:show="new" xlink:title="StructureDefinition-Certificat.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="51" x="167.5" y="2428.7104">Certificat</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="131.5" x2="230.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="131.5" x2="230.5" y1="2454.3047" y2="2454.3047" /></g><!--class EquipementMaterielLourd--><g id="elem_EquipementMaterielLourd"><rect codeLine="121" fill="url(#g19eqy64396hxw0)" height="58.8047" id="EquipementMaterielLourd" style="stroke:#C6C6C6;stroke-width:1.0;" width="194" x="1007" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="194" x="1007" y="2403.5" /><ellipse cx="1021" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1022.8281,2429.1523 Q1022.4219,2429.3555 1021.9688,2429.4648 Q1021.5156,2429.5742 1021.0313,2429.5742 Q1019.25,2429.5742 1018.3125,2428.418 Q1017.3906,2427.2461 1017.3906,2425.043 Q1017.3906,2422.8242 1018.3125,2421.668 Q1019.25,2420.4961 1021.0313,2420.4961 Q1021.5156,2420.4961 1021.9688,2420.6055 Q1022.4375,2420.6992 1022.8281,2420.918 L1022.8281,2422.8398 Q1022.3906,2422.4336 1021.9688,2422.2461 Q1021.5469,2422.043 1021.1094,2422.043 Q1020.1563,2422.043 1019.6719,2422.8086 Q1019.1875,2423.5586 1019.1875,2425.043 Q1019.1875,2426.5117 1019.6719,2427.2617 Q1020.1563,2428.0117 1021.1094,2428.0117 Q1021.5469,2428.0117 1021.9688,2427.8242 Q1022.3906,2427.6367 1022.8281,2427.2305 L1022.8281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-EquipementMaterielLourd.html" target="_top" title="StructureDefinition-EquipementMaterielLourd.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-EquipementMaterielLourd.html" xlink:show="new" xlink:title="StructureDefinition-EquipementMaterielLourd.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="144" x="1044" y="2428.7104">EquipementMaterielLourd</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1008" x2="1200" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1008" x2="1200" y1="2454.3047" y2="2454.3047" /></g><!--class ActiviteAutoriseeExercee--><g id="elem_ActiviteAutoriseeExercee"><rect codeLine="122" fill="url(#g19eqy64396hxw0)" height="58.8047" id="ActiviteAutoriseeExercee" style="stroke:#C6C6C6;stroke-width:1.0;" width="189" x="782.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="189" x="782.5" y="2403.5" /><ellipse cx="796.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M798.3281,2429.1523 Q797.9219,2429.3555 797.4688,2429.4648 Q797.0156,2429.5742 796.5313,2429.5742 Q794.75,2429.5742 793.8125,2428.418 Q792.8906,2427.2461 792.8906,2425.043 Q792.8906,2422.8242 793.8125,2421.668 Q794.75,2420.4961 796.5313,2420.4961 Q797.0156,2420.4961 797.4688,2420.6055 Q797.9375,2420.6992 798.3281,2420.918 L798.3281,2422.8398 Q797.8906,2422.4336 797.4688,2422.2461 Q797.0469,2422.043 796.6094,2422.043 Q795.6563,2422.043 795.1719,2422.8086 Q794.6875,2423.5586 794.6875,2425.043 Q794.6875,2426.5117 795.1719,2427.2617 Q795.6563,2428.0117 796.6094,2428.0117 Q797.0469,2428.0117 797.4688,2427.8242 Q797.8906,2427.6367 798.3281,2427.2305 L798.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-ActiviteAutoriseeExercee.html" target="_top" title="StructureDefinition-ActiviteAutoriseeExercee.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-ActiviteAutoriseeExercee.html" xlink:show="new" xlink:title="StructureDefinition-ActiviteAutoriseeExercee.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="139" x="819.5" y="2428.7104">ActiviteAutoriseeExercee</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="783.5" x2="970.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="783.5" x2="970.5" y1="2454.3047" y2="2454.3047" /></g><!--class LicenceExploitation--><g id="elem_LicenceExploitation"><rect codeLine="126" fill="url(#g19eqy64396hxw0)" height="58.8047" id="LicenceExploitation" style="stroke:#C6C6C6;stroke-width:1.0;" width="157" x="2028.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="157" x="2028.5" y="2403.5" /><ellipse cx="2042.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2044.3281,2429.1523 Q2043.9219,2429.3555 2043.4688,2429.4648 Q2043.0156,2429.5742 2042.5313,2429.5742 Q2040.75,2429.5742 2039.8125,2428.418 Q2038.8906,2427.2461 2038.8906,2425.043 Q2038.8906,2422.8242 2039.8125,2421.668 Q2040.75,2420.4961 2042.5313,2420.4961 Q2043.0156,2420.4961 2043.4688,2420.6055 Q2043.9375,2420.6992 2044.3281,2420.918 L2044.3281,2422.8398 Q2043.8906,2422.4336 2043.4688,2422.2461 Q2043.0469,2422.043 2042.6094,2422.043 Q2041.6563,2422.043 2041.1719,2422.8086 Q2040.6875,2423.5586 2040.6875,2425.043 Q2040.6875,2426.5117 2041.1719,2427.2617 Q2041.6563,2428.0117 2042.6094,2428.0117 Q2043.0469,2428.0117 2043.4688,2427.8242 Q2043.8906,2427.6367 2044.3281,2427.2305 L2044.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-LicenceExploitation.html" target="_top" title="StructureDefinition-LicenceExploitation.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-LicenceExploitation.html" xlink:show="new" xlink:title="StructureDefinition-LicenceExploitation.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="107" x="2065.5" y="2428.7104">LicenceExploitation</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2029.5" x2="2184.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2029.5" x2="2184.5" y1="2454.3047" y2="2454.3047" /></g><!--class Engagement--><g id="elem_Engagement"><rect codeLine="127" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Engagement" style="stroke:#C6C6C6;stroke-width:1.0;" width="121" x="1872.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="121" x="1872.5" y="2403.5" /><ellipse cx="1886.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1888.3281,2429.1523 Q1887.9219,2429.3555 1887.4688,2429.4648 Q1887.0156,2429.5742 1886.5313,2429.5742 Q1884.75,2429.5742 1883.8125,2428.418 Q1882.8906,2427.2461 1882.8906,2425.043 Q1882.8906,2422.8242 1883.8125,2421.668 Q1884.75,2420.4961 1886.5313,2420.4961 Q1887.0156,2420.4961 1887.4688,2420.6055 Q1887.9375,2420.6992 1888.3281,2420.918 L1888.3281,2422.8398 Q1887.8906,2422.4336 1887.4688,2422.2461 Q1887.0469,2422.043 1886.6094,2422.043 Q1885.6563,2422.043 1885.1719,2422.8086 Q1884.6875,2423.5586 1884.6875,2425.043 Q1884.6875,2426.5117 1885.1719,2427.2617 Q1885.6563,2428.0117 1886.6094,2428.0117 Q1887.0469,2428.0117 1887.4688,2427.8242 Q1887.8906,2427.6367 1888.3281,2427.2305 L1888.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Engagement.html" target="_top" title="StructureDefinition-Engagement.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Engagement.html" xlink:show="new" xlink:title="StructureDefinition-Engagement.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="71" x="1909.5" y="2428.7104">Engagement</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1873.5" x2="1992.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1873.5" x2="1992.5" y1="2454.3047" y2="2454.3047" /></g><!--class OffreOperationnelle--><g id="elem_OffreOperationnelle"><rect codeLine="131" fill="url(#g19eqy64396hxw0)" height="58.8047" id="OffreOperationnelle" style="stroke:#C6C6C6;stroke-width:1.0;" width="162" x="2826" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="162" x="2826" y="1325" /><ellipse cx="2840" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2841.8281,1350.6523 Q2841.4219,1350.8555 2840.9688,1350.9648 Q2840.5156,1351.0742 2840.0313,1351.0742 Q2838.25,1351.0742 2837.3125,1349.918 Q2836.3906,1348.7461 2836.3906,1346.543 Q2836.3906,1344.3242 2837.3125,1343.168 Q2838.25,1341.9961 2840.0313,1341.9961 Q2840.5156,1341.9961 2840.9688,1342.1055 Q2841.4375,1342.1992 2841.8281,1342.418 L2841.8281,1344.3398 Q2841.3906,1343.9336 2840.9688,1343.7461 Q2840.5469,1343.543 2840.1094,1343.543 Q2839.1563,1343.543 2838.6719,1344.3086 Q2838.1875,1345.0586 2838.1875,1346.543 Q2838.1875,1348.0117 2838.6719,1348.7617 Q2839.1563,1349.5117 2840.1094,1349.5117 Q2840.5469,1349.5117 2840.9688,1349.3242 Q2841.3906,1349.1367 2841.8281,1348.7305 L2841.8281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-OffreOperationnelle.html" target="_top" title="StructureDefinition-OffreOperationnelle.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-OffreOperationnelle.html" xlink:show="new" xlink:title="StructureDefinition-OffreOperationnelle.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="112" x="2863" y="1350.2104">OffreOperationnelle</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2827" x2="2987" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2827" x2="2987" y1="1375.8047" y2="1375.8047" /></g><!--class OrganisationInterne--><g id="elem_OrganisationInterne"><rect codeLine="135" fill="url(#g19eqy64396hxw0)" height="58.8047" id="OrganisationInterne" style="stroke:#C6C6C6;stroke-width:1.0;" width="163" x="3044.5" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="163" x="3044.5" y="1325" /><ellipse cx="3058.5" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M3060.3281,1350.6523 Q3059.9219,1350.8555 3059.4688,1350.9648 Q3059.0156,1351.0742 3058.5313,1351.0742 Q3056.75,1351.0742 3055.8125,1349.918 Q3054.8906,1348.7461 3054.8906,1346.543 Q3054.8906,1344.3242 3055.8125,1343.168 Q3056.75,1341.9961 3058.5313,1341.9961 Q3059.0156,1341.9961 3059.4688,1342.1055 Q3059.9375,1342.1992 3060.3281,1342.418 L3060.3281,1344.3398 Q3059.8906,1343.9336 3059.4688,1343.7461 Q3059.0469,1343.543 3058.6094,1343.543 Q3057.6563,1343.543 3057.1719,1344.3086 Q3056.6875,1345.0586 3056.6875,1346.543 Q3056.6875,1348.0117 3057.1719,1348.7617 Q3057.6563,1349.5117 3058.6094,1349.5117 Q3059.0469,1349.5117 3059.4688,1349.3242 Q3059.8906,1349.1367 3060.3281,1348.7305 L3060.3281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-OrganisationInterne.html" target="_top" title="StructureDefinition-OrganisationInterne.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-OrganisationInterne.html" xlink:show="new" xlink:title="StructureDefinition-OrganisationInterne.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="113" x="3081.5" y="1350.2104">OrganisationInterne</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3045.5" x2="3206.5" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3045.5" x2="3206.5" y1="1375.8047" y2="1375.8047" /></g><!--class Emploi--><g id="elem_Emploi"><rect codeLine="139" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Emploi" style="stroke:#C6C6C6;stroke-width:1.0;" width="88" x="3306" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="88" x="3306" y="1325" /><ellipse cx="3320" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M3321.8281,1350.6523 Q3321.4219,1350.8555 3320.9688,1350.9648 Q3320.5156,1351.0742 3320.0313,1351.0742 Q3318.25,1351.0742 3317.3125,1349.918 Q3316.3906,1348.7461 3316.3906,1346.543 Q3316.3906,1344.3242 3317.3125,1343.168 Q3318.25,1341.9961 3320.0313,1341.9961 Q3320.5156,1341.9961 3320.9688,1342.1055 Q3321.4375,1342.1992 3321.8281,1342.418 L3321.8281,1344.3398 Q3321.3906,1343.9336 3320.9688,1343.7461 Q3320.5469,1343.543 3320.1094,1343.543 Q3319.1563,1343.543 3318.6719,1344.3086 Q3318.1875,1345.0586 3318.1875,1346.543 Q3318.1875,1348.0117 3318.6719,1348.7617 Q3319.1563,1349.5117 3320.1094,1349.5117 Q3320.5469,1349.5117 3320.9688,1349.3242 Q3321.3906,1349.1367 3321.8281,1348.7305 L3321.8281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-Emploi.html" target="_top" title="StructureDefinition-Emploi.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Emploi.html" xlink:show="new" xlink:title="StructureDefinition-Emploi.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="38" x="3343" y="1350.2104">Emploi</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3307" x2="3393" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3307" x2="3393" y1="1375.8047" y2="1375.8047" /></g><!--class AidantDemarche--><g id="elem_AidantDemarche"><rect codeLine="143" fill="url(#g19eqy64396hxw0)" height="58.8047" id="AidantDemarche" style="stroke:#C6C6C6;stroke-width:1.0;" width="143" x="3732.5" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="143" x="3732.5" y="1325" /><ellipse cx="3746.5" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M3748.3281,1350.6523 Q3747.9219,1350.8555 3747.4688,1350.9648 Q3747.0156,1351.0742 3746.5313,1351.0742 Q3744.75,1351.0742 3743.8125,1349.918 Q3742.8906,1348.7461 3742.8906,1346.543 Q3742.8906,1344.3242 3743.8125,1343.168 Q3744.75,1341.9961 3746.5313,1341.9961 Q3747.0156,1341.9961 3747.4688,1342.1055 Q3747.9375,1342.1992 3748.3281,1342.418 L3748.3281,1344.3398 Q3747.8906,1343.9336 3747.4688,1343.7461 Q3747.0469,1343.543 3746.6094,1343.543 Q3745.6563,1343.543 3745.1719,1344.3086 Q3744.6875,1345.0586 3744.6875,1346.543 Q3744.6875,1348.0117 3745.1719,1348.7617 Q3745.6563,1349.5117 3746.6094,1349.5117 Q3747.0469,1349.5117 3747.4688,1349.3242 Q3747.8906,1349.1367 3748.3281,1348.7305 L3748.3281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-AidantDemarche.html" target="_top" title="StructureDefinition-AidantDemarche.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-AidantDemarche.html" xlink:show="new" xlink:title="StructureDefinition-AidantDemarche.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="93" x="3769.5" y="1350.2104">AidantDemarche</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3733.5" x2="3874.5" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3733.5" x2="3874.5" y1="1375.8047" y2="1375.8047" /></g><!--class MesureProtection--><g id="elem_MesureProtection"><rect codeLine="144" fill="url(#g19eqy64396hxw0)" height="58.8047" id="MesureProtection" style="stroke:#C6C6C6;stroke-width:1.0;" width="149" x="3548.5" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="149" x="3548.5" y="1325" /><ellipse cx="3562.5" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M3564.3281,1350.6523 Q3563.9219,1350.8555 3563.4688,1350.9648 Q3563.0156,1351.0742 3562.5313,1351.0742 Q3560.75,1351.0742 3559.8125,1349.918 Q3558.8906,1348.7461 3558.8906,1346.543 Q3558.8906,1344.3242 3559.8125,1343.168 Q3560.75,1341.9961 3562.5313,1341.9961 Q3563.0156,1341.9961 3563.4688,1342.1055 Q3563.9375,1342.1992 3564.3281,1342.418 L3564.3281,1344.3398 Q3563.8906,1343.9336 3563.4688,1343.7461 Q3563.0469,1343.543 3562.6094,1343.543 Q3561.6563,1343.543 3561.1719,1344.3086 Q3560.6875,1345.0586 3560.6875,1346.543 Q3560.6875,1348.0117 3561.1719,1348.7617 Q3561.6563,1349.5117 3562.6094,1349.5117 Q3563.0469,1349.5117 3563.4688,1349.3242 Q3563.8906,1349.1367 3564.3281,1348.7305 L3564.3281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-MesureProtection.html" target="_top" title="StructureDefinition-MesureProtection.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-MesureProtection.html" xlink:show="new" xlink:title="StructureDefinition-MesureProtection.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="99" x="3585.5" y="1350.2104">MesureProtection</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3549.5" x2="3696.5" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3549.5" x2="3696.5" y1="1375.8047" y2="1375.8047" /></g><!--class NoteLiaison--><g id="elem_NoteLiaison"><rect codeLine="148" fill="url(#g19eqy64396hxw0)" height="58.8047" id="NoteLiaison" style="stroke:#C6C6C6;stroke-width:1.0;" width="116" x="3932" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="116" x="3932" y="1325" /><ellipse cx="3946" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M3947.8281,1350.6523 Q3947.4219,1350.8555 3946.9688,1350.9648 Q3946.5156,1351.0742 3946.0313,1351.0742 Q3944.25,1351.0742 3943.3125,1349.918 Q3942.3906,1348.7461 3942.3906,1346.543 Q3942.3906,1344.3242 3943.3125,1343.168 Q3944.25,1341.9961 3946.0313,1341.9961 Q3946.5156,1341.9961 3946.9688,1342.1055 Q3947.4375,1342.1992 3947.8281,1342.418 L3947.8281,1344.3398 Q3947.3906,1343.9336 3946.9688,1343.7461 Q3946.5469,1343.543 3946.1094,1343.543 Q3945.1563,1343.543 3944.6719,1344.3086 Q3944.1875,1345.0586 3944.1875,1346.543 Q3944.1875,1348.0117 3944.6719,1348.7617 Q3945.1563,1349.5117 3946.1094,1349.5117 Q3946.5469,1349.5117 3946.9688,1349.3242 Q3947.3906,1349.1367 3947.8281,1348.7305 L3947.8281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-NoteLiaison.html" target="_top" title="StructureDefinition-NoteLiaison.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-NoteLiaison.html" xlink:show="new" xlink:title="StructureDefinition-NoteLiaison.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="66" x="3969" y="1350.2104">NoteLiaison</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3933" x2="4047" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="3933" x2="4047" y1="1375.8047" y2="1375.8047" /></g><!--class Agenda--><g id="elem_Agenda"><rect codeLine="152" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Agenda" style="stroke:#C6C6C6;stroke-width:1.0;" width="92" x="4257" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="92" x="4257" y="1325" /><ellipse cx="4271" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M4272.8281,1350.6523 Q4272.4219,1350.8555 4271.9688,1350.9648 Q4271.5156,1351.0742 4271.0313,1351.0742 Q4269.25,1351.0742 4268.3125,1349.918 Q4267.3906,1348.7461 4267.3906,1346.543 Q4267.3906,1344.3242 4268.3125,1343.168 Q4269.25,1341.9961 4271.0313,1341.9961 Q4271.5156,1341.9961 4271.9688,1342.1055 Q4272.4375,1342.1992 4272.8281,1342.418 L4272.8281,1344.3398 Q4272.3906,1343.9336 4271.9688,1343.7461 Q4271.5469,1343.543 4271.1094,1343.543 Q4270.1563,1343.543 4269.6719,1344.3086 Q4269.1875,1345.0586 4269.1875,1346.543 Q4269.1875,1348.0117 4269.6719,1348.7617 Q4270.1563,1349.5117 4271.1094,1349.5117 Q4271.5469,1349.5117 4271.9688,1349.3242 Q4272.3906,1349.1367 4272.8281,1348.7305 L4272.8281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-Agenda.html" target="_top" title="StructureDefinition-Agenda.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Agenda.html" xlink:show="new" xlink:title="StructureDefinition-Agenda.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="42" x="4294" y="1350.2104">Agenda</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="4258" x2="4348" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="4258" x2="4348" y1="1375.8047" y2="1375.8047" /></g><!--class RendezVous--><g id="elem_RendezVous"><rect codeLine="153" fill="url(#g19eqy64396hxw0)" height="58.8047" id="RendezVous" style="stroke:#C6C6C6;stroke-width:1.0;" width="118" x="4104" y="1325" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="118" x="4104" y="1325" /><ellipse cx="4118" cy="1346.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M4119.8281,1350.6523 Q4119.4219,1350.8555 4118.9688,1350.9648 Q4118.5156,1351.0742 4118.0313,1351.0742 Q4116.25,1351.0742 4115.3125,1349.918 Q4114.3906,1348.7461 4114.3906,1346.543 Q4114.3906,1344.3242 4115.3125,1343.168 Q4116.25,1341.9961 4118.0313,1341.9961 Q4118.5156,1341.9961 4118.9688,1342.1055 Q4119.4375,1342.1992 4119.8281,1342.418 L4119.8281,1344.3398 Q4119.3906,1343.9336 4118.9688,1343.7461 Q4118.5469,1343.543 4118.1094,1343.543 Q4117.1563,1343.543 4116.6719,1344.3086 Q4116.1875,1345.0586 4116.1875,1346.543 Q4116.1875,1348.0117 4116.6719,1348.7617 Q4117.1563,1349.5117 4118.1094,1349.5117 Q4118.5469,1349.5117 4118.9688,1349.3242 Q4119.3906,1349.1367 4119.8281,1348.7305 L4119.8281,1350.6523 Z " fill="#000000" /><a href="StructureDefinition-RendezVous.html" target="_top" title="StructureDefinition-RendezVous.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-RendezVous.html" xlink:show="new" xlink:title="StructureDefinition-RendezVous.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="68" x="4141" y="1350.2104">RendezVous</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="4105" x2="4221" y1="1367.8047" y2="1367.8047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="4105" x2="4221" y1="1375.8047" y2="1375.8047" /></g><!--class DispositifMedical--><g id="elem_DispositifMedical"><rect codeLine="157" fill="url(#g19eqy64396hxw0)" height="58.8047" id="DispositifMedical" style="stroke:#C6C6C6;stroke-width:1.0;" width="145" x="580.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="145" x="580.5" y="2403.5" /><ellipse cx="594.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M596.3281,2429.1523 Q595.9219,2429.3555 595.4688,2429.4648 Q595.0156,2429.5742 594.5313,2429.5742 Q592.75,2429.5742 591.8125,2428.418 Q590.8906,2427.2461 590.8906,2425.043 Q590.8906,2422.8242 591.8125,2421.668 Q592.75,2420.4961 594.5313,2420.4961 Q595.0156,2420.4961 595.4688,2420.6055 Q595.9375,2420.6992 596.3281,2420.918 L596.3281,2422.8398 Q595.8906,2422.4336 595.4688,2422.2461 Q595.0469,2422.043 594.6094,2422.043 Q593.6563,2422.043 593.1719,2422.8086 Q592.6875,2423.5586 592.6875,2425.043 Q592.6875,2426.5117 593.1719,2427.2617 Q593.6563,2428.0117 594.6094,2428.0117 Q595.0469,2428.0117 595.4688,2427.8242 Q595.8906,2427.6367 596.3281,2427.2305 L596.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-DispositifMedical.html" target="_top" title="StructureDefinition-DispositifMedical.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-DispositifMedical.html" xlink:show="new" xlink:title="StructureDefinition-DispositifMedical.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="95" x="617.5" y="2428.7104">DispositifMedical</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="581.5" x2="724.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="581.5" x2="724.5" y1="2454.3047" y2="2454.3047" /></g><!--class Document--><g id="elem_Document"><rect codeLine="161" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Document" style="stroke:#C6C6C6;stroke-width:1.0;" width="107" x="1273.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="107" x="1273.5" y="2403.5" /><ellipse cx="1287.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1289.3281,2429.1523 Q1288.9219,2429.3555 1288.4688,2429.4648 Q1288.0156,2429.5742 1287.5313,2429.5742 Q1285.75,2429.5742 1284.8125,2428.418 Q1283.8906,2427.2461 1283.8906,2425.043 Q1283.8906,2422.8242 1284.8125,2421.668 Q1285.75,2420.4961 1287.5313,2420.4961 Q1288.0156,2420.4961 1288.4688,2420.6055 Q1288.9375,2420.6992 1289.3281,2420.918 L1289.3281,2422.8398 Q1288.8906,2422.4336 1288.4688,2422.2461 Q1288.0469,2422.043 1287.6094,2422.043 Q1286.6563,2422.043 1286.1719,2422.8086 Q1285.6875,2423.5586 1285.6875,2425.043 Q1285.6875,2426.5117 1286.1719,2427.2617 Q1286.6563,2428.0117 1287.6094,2428.0117 Q1288.0469,2428.0117 1288.4688,2427.8242 Q1288.8906,2427.6367 1289.3281,2427.2305 L1289.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Document.html" target="_top" title="StructureDefinition-Document.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Document.html" xlink:show="new" xlink:title="StructureDefinition-Document.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="57" x="1310.5" y="2428.7104">Document</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1274.5" x2="1379.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1274.5" x2="1379.5" y1="2454.3047" y2="2454.3047" /></g><!--class Evenement--><g id="elem_Evenement"><rect codeLine="162" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Evenement" style="stroke:#C6C6C6;stroke-width:1.0;" width="113" x="1415.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="113" x="1415.5" y="2403.5" /><ellipse cx="1429.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1431.3281,2429.1523 Q1430.9219,2429.3555 1430.4688,2429.4648 Q1430.0156,2429.5742 1429.5313,2429.5742 Q1427.75,2429.5742 1426.8125,2428.418 Q1425.8906,2427.2461 1425.8906,2425.043 Q1425.8906,2422.8242 1426.8125,2421.668 Q1427.75,2420.4961 1429.5313,2420.4961 Q1430.0156,2420.4961 1430.4688,2420.6055 Q1430.9375,2420.6992 1431.3281,2420.918 L1431.3281,2422.8398 Q1430.8906,2422.4336 1430.4688,2422.2461 Q1430.0469,2422.043 1429.6094,2422.043 Q1428.6563,2422.043 1428.1719,2422.8086 Q1427.6875,2423.5586 1427.6875,2425.043 Q1427.6875,2426.5117 1428.1719,2427.2617 Q1428.6563,2428.0117 1429.6094,2428.0117 Q1430.0469,2428.0117 1430.4688,2427.8242 Q1430.8906,2427.6367 1431.3281,2427.2305 L1431.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Evenement.html" target="_top" title="StructureDefinition-Evenement.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Evenement.html" xlink:show="new" xlink:title="StructureDefinition-Evenement.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="63" x="1452.5" y="2428.7104">Evenement</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1416.5" x2="1527.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1416.5" x2="1527.5" y1="2454.3047" y2="2454.3047" /></g><!--class Groupement--><g id="elem_Groupement"><rect codeLine="163" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Groupement" style="stroke:#C6C6C6;stroke-width:1.0;" width="121" x="1563.5" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="121" x="1563.5" y="2403.5" /><ellipse cx="1577.5" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1579.3281,2429.1523 Q1578.9219,2429.3555 1578.4688,2429.4648 Q1578.0156,2429.5742 1577.5313,2429.5742 Q1575.75,2429.5742 1574.8125,2428.418 Q1573.8906,2427.2461 1573.8906,2425.043 Q1573.8906,2422.8242 1574.8125,2421.668 Q1575.75,2420.4961 1577.5313,2420.4961 Q1578.0156,2420.4961 1578.4688,2420.6055 Q1578.9375,2420.6992 1579.3281,2420.918 L1579.3281,2422.8398 Q1578.8906,2422.4336 1578.4688,2422.2461 Q1578.0469,2422.043 1577.6094,2422.043 Q1576.6563,2422.043 1576.1719,2422.8086 Q1575.6875,2423.5586 1575.6875,2425.043 Q1575.6875,2426.5117 1576.1719,2427.2617 Q1576.6563,2428.0117 1577.6094,2428.0117 Q1578.0469,2428.0117 1578.4688,2427.8242 Q1578.8906,2427.6367 1579.3281,2427.2305 L1579.3281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Groupement.html" target="_top" title="StructureDefinition-Groupement.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Groupement.html" xlink:show="new" xlink:title="StructureDefinition-Groupement.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="71" x="1600.5" y="2428.7104">Groupement</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1564.5" x2="1683.5" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1564.5" x2="1683.5" y1="2454.3047" y2="2454.3047" /></g><!--class Membre--><g id="elem_Membre"><rect codeLine="164" fill="url(#g19eqy64396hxw0)" height="58.8047" id="Membre" style="stroke:#C6C6C6;stroke-width:1.0;" width="96" x="1720" y="2403.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="96" x="1720" y="2403.5" /><ellipse cx="1734" cy="2424.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1735.8281,2429.1523 Q1735.4219,2429.3555 1734.9688,2429.4648 Q1734.5156,2429.5742 1734.0313,2429.5742 Q1732.25,2429.5742 1731.3125,2428.418 Q1730.3906,2427.2461 1730.3906,2425.043 Q1730.3906,2422.8242 1731.3125,2421.668 Q1732.25,2420.4961 1734.0313,2420.4961 Q1734.5156,2420.4961 1734.9688,2420.6055 Q1735.4375,2420.6992 1735.8281,2420.918 L1735.8281,2422.8398 Q1735.3906,2422.4336 1734.9688,2422.2461 Q1734.5469,2422.043 1734.1094,2422.043 Q1733.1563,2422.043 1732.6719,2422.8086 Q1732.1875,2423.5586 1732.1875,2425.043 Q1732.1875,2426.5117 1732.6719,2427.2617 Q1733.1563,2428.0117 1734.1094,2428.0117 Q1734.5469,2428.0117 1734.9688,2427.8242 Q1735.3906,2427.6367 1735.8281,2427.2305 L1735.8281,2429.1523 Z " fill="#000000" /><a href="StructureDefinition-Membre.html" target="_top" title="StructureDefinition-Membre.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-Membre.html" xlink:show="new" xlink:title="StructureDefinition-Membre.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="46" x="1757" y="2428.7104">Membre</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1721" x2="1815" y1="2446.3047" y2="2446.3047" /><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1721" x2="1815" y1="2454.3047" y2="2454.3047" /></g><!--class EntiteGeographiqueExercice--><g id="elem_EntiteGeographiqueExercice"><rect codeLine="3" fill="url(#g19eqy64396hxw0)" height="1141.3594" id="EntiteGeographiqueExercice" style="stroke:#C6C6C6;stroke-width:1.0;" width="379" x="2392.5" y="7" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="379" x="2392.5" y="7" /><ellipse cx="2488.5" cy="28.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2490.3281,32.6523 Q2489.9219,32.8555 2489.4688,32.9648 Q2489.0156,33.0742 2488.5313,33.0742 Q2486.75,33.0742 2485.8125,31.918 Q2484.8906,30.7461 2484.8906,28.543 Q2484.8906,26.3242 2485.8125,25.168 Q2486.75,23.9961 2488.5313,23.9961 Q2489.0156,23.9961 2489.4688,24.1055 Q2489.9375,24.1992 2490.3281,24.418 L2490.3281,26.3398 Q2489.8906,25.9336 2489.4688,25.7461 Q2489.0469,25.543 2488.6094,25.543 Q2487.6563,25.543 2487.1719,26.3086 Q2486.6875,27.0586 2486.6875,28.543 Q2486.6875,30.0117 2487.1719,30.7617 Q2487.6563,31.5117 2488.6094,31.5117 Q2489.0469,31.5117 2489.4688,31.3242 Q2489.8906,31.1367 2490.3281,30.7305 L2490.3281,32.6523 Z " fill="#000000" /><a href="StructureDefinition-EntiteGeographiqueExercice.html" target="_top" title="StructureDefinition-EntiteGeographiqueExercice.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-EntiteGeographiqueExercice.html" xlink:show="new" xlink:title="StructureDefinition-EntiteGeographiqueExercice.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="159" x="2517.5" y="32.2104">EntiteGeographiqueExercice</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2393.5" x2="2770.5" y1="49.8047" y2="49.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="178" x="2408.5" y="74.0151">accessibiliteLieu : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="231" x="2408.5" y="106.8198">agregatCategorieEGENiv1 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="231" x="2408.5" y="139.6245">agregatCategorieEGENiv2 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="231" x="2408.5" y="172.4292">agregatCategorieEGENiv3 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="166" x="2408.5" y="205.2339">aideFinanciere : Coding [0..*]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="161" x="2408.5" y="238.0386">categorieEGE : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="162" x="2408.5" y="270.8433">champActivite : Coding [0..*]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="154" x="2408.5" y="303.6479">commentaire : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="175" x="2408.5" y="336.4526">complementNom : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="164" x="2408.5" y="369.2573">dateAutorisation : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="155" x="2408.5" y="402.062">dateFermeture : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="153" x="2408.5" y="434.8667">dateOuverture : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="133" x="2408.5" y="467.6714">domaine : Coding [0..*]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="168" x="2408.5" y="500.4761">identifiantEG : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="159" x="2408.5" y="533.2808">idNatStruct : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="347" x="2408.5" y="566.0854">indicateurHabilitationSoinSansConsentement : boolean [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="264" x="2408.5" y="598.8901">indicateurHebergementFamille : boolean [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="210" x="2408.5" y="631.6948">indicateurZonePoser : boolean [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="227" x="2408.5" y="664.4995">modaliteParticipationSPH : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="186" x="2408.5" y="697.3042">modeFixationTarif : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="257" x="2408.5" y="730.1089">nbPlaceAideSocialePermanent : integer [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="261" x="2408.5" y="762.9136">nbPlaceAideSocialeTemporaire : integer [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="207" x="2408.5" y="795.7183">niveauRecoursORSAN : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="135" x="2408.5" y="828.5229">nomCourt : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="131" x="2408.5" y="861.3276">nomLong : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="177" x="2408.5" y="894.1323">nomOperationnel : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="248" x="2408.5" y="926.937">numeroEducationNationale : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="240" x="2408.5" y="959.7417">numeroReferenceExterne : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="161" x="2408.5" y="992.5464">numFINESS : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="168" x="2408.5" y="1025.3511">secteurActivite : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="149" x="2408.5" y="1058.1558">typeBudget : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="168" x="2408.5" y="1090.9604">typeFermeture : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="172" x="2408.5" y="1123.7651">typeIdNatStruct : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2393.5" x2="2770.5" y1="1140.3594" y2="1140.3594" /></g><!--class EntiteGroupementStructure--><g id="elem_EntiteGroupementStructure"><rect codeLine="39" fill="#E0FFFF" height="91.6094" id="EntiteGroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" width="206" x="1455" y="1308.5" /><ellipse cx="1469" cy="1329.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1470.8281,1334.1523 Q1470.4219,1334.3555 1469.9688,1334.4648 Q1469.5156,1334.5742 1469.0313,1334.5742 Q1467.25,1334.5742 1466.3125,1333.418 Q1465.3906,1332.2461 1465.3906,1330.043 Q1465.3906,1327.8242 1466.3125,1326.668 Q1467.25,1325.4961 1469.0313,1325.4961 Q1469.5156,1325.4961 1469.9688,1325.6055 Q1470.4375,1325.6992 1470.8281,1325.918 L1470.8281,1327.8398 Q1470.3906,1327.4336 1469.9688,1327.2461 Q1469.5469,1327.043 1469.1094,1327.043 Q1468.1563,1327.043 1467.6719,1327.8086 Q1467.1875,1328.5586 1467.1875,1330.043 Q1467.1875,1331.5117 1467.6719,1332.2617 Q1468.1563,1333.0117 1469.1094,1333.0117 Q1469.5469,1333.0117 1469.9688,1332.8242 Q1470.3906,1332.6367 1470.8281,1332.2305 L1470.8281,1334.1523 Z " fill="#000000" /><a href="StructureDefinition-EntiteGroupementStructure.html" target="_top" title="StructureDefinition-EntiteGroupementStructure.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-EntiteGroupementStructure.html" xlink:show="new" xlink:title="StructureDefinition-EntiteGroupementStructure.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="156" x="1492" y="1333.7104">EntiteGroupementStructure</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1456" x2="1660" y1="1351.3047" y2="1351.3047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="106" x="1471" y="1375.5151">role : Coding [0..*]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1456" x2="1660" y1="1392.1094" y2="1392.1094" /></g><!--class EtablissementINSEE--><g id="elem_EtablissementINSEE"><rect codeLine="43" fill="url(#g19eqy64396hxw0)" height="222.8281" id="EtablissementINSEE" style="stroke:#C6C6C6;stroke-width:1.0;" width="320" x="2093" y="1243" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="320" x="2093" y="1243" /><ellipse cx="2182" cy="1264.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2183.8281,1268.6523 Q2183.4219,1268.8555 2182.9688,1268.9648 Q2182.5156,1269.0742 2182.0313,1269.0742 Q2180.25,1269.0742 2179.3125,1267.918 Q2178.3906,1266.7461 2178.3906,1264.543 Q2178.3906,1262.3242 2179.3125,1261.168 Q2180.25,1259.9961 2182.0313,1259.9961 Q2182.5156,1259.9961 2182.9688,1260.1055 Q2183.4375,1260.1992 2183.8281,1260.418 L2183.8281,1262.3398 Q2183.3906,1261.9336 2182.9688,1261.7461 Q2182.5469,1261.543 2182.1094,1261.543 Q2181.1563,1261.543 2180.6719,1262.3086 Q2180.1875,1263.0586 2180.1875,1264.543 Q2180.1875,1266.0117 2180.6719,1266.7617 Q2181.1563,1267.5117 2182.1094,1267.5117 Q2182.5469,1267.5117 2182.9688,1267.3242 Q2183.3906,1267.1367 2183.8281,1266.7305 L2183.8281,1268.6523 Z " fill="#000000" /><a href="StructureDefinition-EtablissementINSEE.html" target="_top" title="StructureDefinition-EtablissementINSEE.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-EtablissementINSEE.html" xlink:show="new" xlink:title="StructureDefinition-EtablissementINSEE.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="114" x="2211" y="1268.2104">EtablissementINSEE</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2094" x2="2412" y1="1285.8047" y2="1285.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="288" x="2109" y="1310.0151">codeActivitePrincipaleEtablissement : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="225" x="2109" y="1342.8198">dateCreationEtablissement : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="279" x="2109" y="1375.6245">denominationUsuelleEtablissement : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="211" x="2109" y="1408.4292">enseigneEtablissement : string [0..*]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="122" x="2109" y="1441.2339">siret : Identifier [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2094" x2="2412" y1="1457.8281" y2="1457.8281" /></g><!--class GroupeCooperationConventionnelle--><g id="elem_GroupeCooperationConventionnelle"><rect codeLine="51" fill="#E0FFFF" height="157.2188" id="GroupeCooperationConventionnelle" style="stroke:#C6C6C6;stroke-width:1.0;" width="251" x="844.5" y="1276" /><ellipse cx="858.5" cy="1297.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M860.3281,1301.6523 Q859.9219,1301.8555 859.4688,1301.9648 Q859.0156,1302.0742 858.5313,1302.0742 Q856.75,1302.0742 855.8125,1300.918 Q854.8906,1299.7461 854.8906,1297.543 Q854.8906,1295.3242 855.8125,1294.168 Q856.75,1292.9961 858.5313,1292.9961 Q859.0156,1292.9961 859.4688,1293.1055 Q859.9375,1293.1992 860.3281,1293.418 L860.3281,1295.3398 Q859.8906,1294.9336 859.4688,1294.7461 Q859.0469,1294.543 858.6094,1294.543 Q857.6563,1294.543 857.1719,1295.3086 Q856.6875,1296.0586 856.6875,1297.543 Q856.6875,1299.0117 857.1719,1299.7617 Q857.6563,1300.5117 858.6094,1300.5117 Q859.0469,1300.5117 859.4688,1300.3242 Q859.8906,1300.1367 860.3281,1299.7305 L860.3281,1301.6523 Z " fill="#000000" /><a href="StructureDefinition-GroupeCooperationConventionnelle.html" target="_top" title="StructureDefinition-GroupeCooperationConventionnelle.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-GroupeCooperationConventionnelle.html" xlink:show="new" xlink:title="StructureDefinition-GroupeCooperationConventionnelle.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="201" x="881.5" y="1301.2104">GroupeCooperationConventionnelle</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="845.5" x2="1094.5" y1="1318.8047" y2="1318.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="188" x="860.5" y="1343.0151">autoriteRegulation : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="171" x="860.5" y="1375.8198">nomGroupeGCC : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="176" x="860.5" y="1408.6245">typeGroupeGCC : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="845.5" x2="1094.5" y1="1425.2188" y2="1425.2188" /></g><!--class PersonneMorale--><g id="elem_PersonneMorale"><rect codeLine="57" fill="url(#g19eqy64396hxw0)" height="649.2891" id="PersonneMorale" style="stroke:#C6C6C6;stroke-width:1.0;" width="308" x="497" y="1561" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="308" x="497" y="1561" /><ellipse cx="591" cy="1582.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M592.8281,1586.6523 Q592.4219,1586.8555 591.9688,1586.9648 Q591.5156,1587.0742 591.0313,1587.0742 Q589.25,1587.0742 588.3125,1585.918 Q587.3906,1584.7461 587.3906,1582.543 Q587.3906,1580.3242 588.3125,1579.168 Q589.25,1577.9961 591.0313,1577.9961 Q591.5156,1577.9961 591.9688,1578.1055 Q592.4375,1578.1992 592.8281,1578.418 L592.8281,1580.3398 Q592.3906,1579.9336 591.9688,1579.7461 Q591.5469,1579.543 591.1094,1579.543 Q590.1563,1579.543 589.6719,1580.3086 Q589.1875,1581.0586 589.1875,1582.543 Q589.1875,1584.0117 589.6719,1584.7617 Q590.1563,1585.5117 591.1094,1585.5117 Q591.5469,1585.5117 591.9688,1585.3242 Q592.3906,1585.1367 592.8281,1584.7305 L592.8281,1586.6523 Z " fill="#000000" /><a href="StructureDefinition-PersonneMorale.html" target="_top" title="StructureDefinition-PersonneMorale.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-PersonneMorale.html" xlink:show="new" xlink:title="StructureDefinition-PersonneMorale.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="92" x="620" y="1586.2104">PersonneMorale</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="498" x2="804" y1="1603.8047" y2="1603.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="273" x="513" y="1628.0151">agregatStatutJuridiqueFinessNiv1 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="273" x="513" y="1660.8198">agregatStatutJuridiqueFinessNiv2 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="273" x="513" y="1693.6245">agregatStatutJuridiqueFinessNiv3 : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="175" x="513" y="1726.4292">complementNom : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="170" x="513" y="1759.2339">dateEntreeFiness : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="167" x="513" y="1792.0386">dateSortieFiness : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="178" x="513" y="1824.8433">fonctionPublique : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="162" x="513" y="1857.6479">identifiantEJ : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="159" x="513" y="1890.4526">idNatStruct : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="135" x="513" y="1923.2573">nomCourt : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="131" x="513" y="1956.062">nomLong : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="162" x="513" y="1988.8667">numeroSRN : Identifier [0..*]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="276" x="513" y="2021.6714">numeroTVAIntracommunautaire : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="161" x="513" y="2054.4761">numFINESS : Identifier [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="204" x="513" y="2087.2808">statutJuridiqueFiness : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="168" x="513" y="2120.0854">typeFermeture : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="172" x="513" y="2152.8901">typeIdNatStruct : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="201" x="513" y="2185.6948">typePersonneMorale : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="498" x2="804" y1="2202.2891" y2="2202.2891" /></g><!--class RelationEGE--><g id="elem_RelationEGE"><rect codeLine="78" fill="url(#g19eqy64396hxw0)" height="91.6094" id="RelationEGE" style="stroke:#C6C6C6;stroke-width:1.0;" width="139" x="2448.5" y="1308.5" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="139" x="2448.5" y="1308.5" /><ellipse cx="2471.95" cy="1329.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M2473.7781,1334.1523 Q2473.3719,1334.3555 2472.9188,1334.4648 Q2472.4656,1334.5742 2471.9813,1334.5742 Q2470.2,1334.5742 2469.2625,1333.418 Q2468.3406,1332.2461 2468.3406,1330.043 Q2468.3406,1327.8242 2469.2625,1326.668 Q2470.2,1325.4961 2471.9813,1325.4961 Q2472.4656,1325.4961 2472.9188,1325.6055 Q2473.3875,1325.6992 2473.7781,1325.918 L2473.7781,1327.8398 Q2473.3406,1327.4336 2472.9188,1327.2461 Q2472.4969,1327.043 2472.0594,1327.043 Q2471.1063,1327.043 2470.6219,1327.8086 Q2470.1375,1328.5586 2470.1375,1330.043 Q2470.1375,1331.5117 2470.6219,1332.2617 Q2471.1063,1333.0117 2472.0594,1333.0117 Q2472.4969,1333.0117 2472.9188,1332.8242 Q2473.3406,1332.6367 2473.7781,1332.2305 L2473.7781,1334.1523 Z " fill="#000000" /><a href="StructureDefinition-RelationEGE.html" target="_top" title="StructureDefinition-RelationEGE.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-RelationEGE.html" xlink:show="new" xlink:title="StructureDefinition-RelationEGE.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="68" x="2497.05" y="1333.7104">RelationEGE</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2449.5" x2="2586.5" y1="1351.3047" y2="1351.3047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="107" x="2464.5" y="1375.5151">role : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="2449.5" x2="2586.5" y1="1392.1094" y2="1392.1094" /></g><!--class UniteLegaleINSEE--><g id="elem_UniteLegaleINSEE"><rect codeLine="82" fill="url(#g19eqy64396hxw0)" height="255.6328" id="UniteLegaleINSEE" style="stroke:#C6C6C6;stroke-width:1.0;" width="278" x="267" y="2305" /><rect fill="url(#g19eqy64396hxw0)" height="42.8047" style="stroke:#C6C6C6;stroke-width:1.0;" width="278" x="267" y="2305" /><ellipse cx="342.5" cy="2326.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M344.3281,2330.6523 Q343.9219,2330.8555 343.4688,2330.9648 Q343.0156,2331.0742 342.5313,2331.0742 Q340.75,2331.0742 339.8125,2329.918 Q338.8906,2328.7461 338.8906,2326.543 Q338.8906,2324.3242 339.8125,2323.168 Q340.75,2321.9961 342.5313,2321.9961 Q343.0156,2321.9961 343.4688,2322.1055 Q343.9375,2322.1992 344.3281,2322.418 L344.3281,2324.3398 Q343.8906,2323.9336 343.4688,2323.7461 Q343.0469,2323.543 342.6094,2323.543 Q341.6563,2323.543 341.1719,2324.3086 Q340.6875,2325.0586 340.6875,2326.543 Q340.6875,2328.0117 341.1719,2328.7617 Q341.6563,2329.5117 342.6094,2329.5117 Q343.0469,2329.5117 343.4688,2329.3242 Q343.8906,2329.1367 344.3281,2328.7305 L344.3281,2330.6523 Z " fill="#000000" /><a href="StructureDefinition-UniteLegaleINSEE.html" target="_top" title="StructureDefinition-UniteLegaleINSEE.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-UniteLegaleINSEE.html" xlink:show="new" xlink:title="StructureDefinition-UniteLegaleINSEE.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="99" x="371.5" y="2330.2104">UniteLegaleINSEE</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="268" x2="544" y1="2347.8047" y2="2347.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="246" x="283" y="2372.0151">activitePrincipaleUniteLegale : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="220" x="283" y="2404.8198">categorieJuridiqueINSEE : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="245" x="283" y="2437.6245">dateINSEECessationEntreprise : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="236" x="283" y="2470.4292">dateINSEECreationEntreprise : date [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="189" x="283" y="2503.2339">denominationINSEE : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="125" x="283" y="2536.0386">siren : Identifier [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="268" x2="544" y1="2552.6328" y2="2552.6328" /></g><!--class DocumentStructure--><g id="elem_DocumentStructure"><rect codeLine="91" fill="#E0FFFF" height="157.2188" id="DocumentStructure" style="stroke:#C6C6C6;stroke-width:1.0;" width="251" x="1057.5" y="1807" /><ellipse cx="1114" cy="1828.4023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1115.8281,1832.6523 Q1115.4219,1832.8555 1114.9688,1832.9648 Q1114.5156,1833.0742 1114.0313,1833.0742 Q1112.25,1833.0742 1111.3125,1831.918 Q1110.3906,1830.7461 1110.3906,1828.543 Q1110.3906,1826.3242 1111.3125,1825.168 Q1112.25,1823.9961 1114.0313,1823.9961 Q1114.5156,1823.9961 1114.9688,1824.1055 Q1115.4375,1824.1992 1115.8281,1824.418 L1115.8281,1826.3398 Q1115.3906,1825.9336 1114.9688,1825.7461 Q1114.5469,1825.543 1114.1094,1825.543 Q1113.1563,1825.543 1112.6719,1826.3086 Q1112.1875,1827.0586 1112.1875,1828.543 Q1112.1875,1830.0117 1112.6719,1830.7617 Q1113.1563,1831.5117 1114.1094,1831.5117 Q1114.5469,1831.5117 1114.9688,1831.3242 Q1115.3906,1831.1367 1115.8281,1830.7305 L1115.8281,1832.6523 Z " fill="#000000" /><a href="StructureDefinition-DocumentStructure.html" target="_top" title="StructureDefinition-DocumentStructure.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-DocumentStructure.html" xlink:show="new" xlink:title="StructureDefinition-DocumentStructure.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="110" x="1143" y="1832.2104">DocumentStructure</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1058.5" x2="1307.5" y1="1849.8047" y2="1849.8047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="142" x="1073.5" y="1874.0151">description : string [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="202" x="1073.5" y="1906.8198">indicateurJustificatif : boolean [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="219" x="1073.5" y="1939.6245">typeDocumentStructure : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1058.5" x2="1307.5" y1="1956.2188" y2="1956.2188" /></g><!--class EvenementStructure--><g id="elem_EvenementStructure"><rect codeLine="97" fill="#E0FFFF" height="190.0234" id="EvenementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" width="257" x="1343.5" y="1790.5" /><ellipse cx="1400" cy="1811.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1401.8281,1816.1523 Q1401.4219,1816.3555 1400.9688,1816.4648 Q1400.5156,1816.5742 1400.0313,1816.5742 Q1398.25,1816.5742 1397.3125,1815.418 Q1396.3906,1814.2461 1396.3906,1812.043 Q1396.3906,1809.8242 1397.3125,1808.668 Q1398.25,1807.4961 1400.0313,1807.4961 Q1400.5156,1807.4961 1400.9688,1807.6055 Q1401.4375,1807.6992 1401.8281,1807.918 L1401.8281,1809.8398 Q1401.3906,1809.4336 1400.9688,1809.2461 Q1400.5469,1809.043 1400.1094,1809.043 Q1399.1563,1809.043 1398.6719,1809.8086 Q1398.1875,1810.5586 1398.1875,1812.043 Q1398.1875,1813.5117 1398.6719,1814.2617 Q1399.1563,1815.0117 1400.1094,1815.0117 Q1400.5469,1815.0117 1400.9688,1814.8242 Q1401.3906,1814.6367 1401.8281,1814.2305 L1401.8281,1816.1523 Z " fill="#000000" /><a href="StructureDefinition-EvenementStructure.html" target="_top" title="StructureDefinition-EvenementStructure.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-EvenementStructure.html" xlink:show="new" xlink:title="StructureDefinition-EvenementStructure.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="116" x="1429" y="1815.7104">EvenementStructure</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1344.5" x2="1599.5" y1="1833.3047" y2="1833.3047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="137" x="1359.5" y="1857.5151">etatObjet : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="173" x="1359.5" y="1890.3198">macroEtatObjet : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="199" x="1359.5" y="1923.1245">systemeInformation : Coding [0..1]</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="225" x="1359.5" y="1955.9292">typeEvenementStructure : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1344.5" x2="1599.5" y1="1972.5234" y2="1972.5234" /></g><!--class GroupementStructure--><g id="elem_GroupementStructure"><rect codeLine="104" fill="#E0FFFF" height="91.6094" id="GroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" width="209" x="1635.5" y="1839.5" /><ellipse cx="1665.25" cy="1860.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1667.0781,1865.1523 Q1666.6719,1865.3555 1666.2188,1865.4648 Q1665.7656,1865.5742 1665.2813,1865.5742 Q1663.5,1865.5742 1662.5625,1864.418 Q1661.6406,1863.2461 1661.6406,1861.043 Q1661.6406,1858.8242 1662.5625,1857.668 Q1663.5,1856.4961 1665.2813,1856.4961 Q1665.7656,1856.4961 1666.2188,1856.6055 Q1666.6875,1856.6992 1667.0781,1856.918 L1667.0781,1858.8398 Q1666.6406,1858.4336 1666.2188,1858.2461 Q1665.7969,1858.043 1665.3594,1858.043 Q1664.4063,1858.043 1663.9219,1858.8086 Q1663.4375,1859.5586 1663.4375,1861.043 Q1663.4375,1862.5117 1663.9219,1863.2617 Q1664.4063,1864.0117 1665.3594,1864.0117 Q1665.7969,1864.0117 1666.2188,1863.8242 Q1666.6406,1863.6367 1667.0781,1863.2305 L1667.0781,1865.1523 Z " fill="#000000" /><a href="StructureDefinition-GroupementStructure.html" target="_top" title="StructureDefinition-GroupementStructure.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-GroupementStructure.html" xlink:show="new" xlink:title="StructureDefinition-GroupementStructure.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="124" x="1691.75" y="1864.7104">GroupementStructure</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1636.5" x2="1843.5" y1="1882.3047" y2="1882.3047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="177" x="1651.5" y="1906.5151">typeGroupeGCO : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1636.5" x2="1843.5" y1="1923.1094" y2="1923.1094" /></g><!--class GroupeCooperationOrganique--><g id="elem_GroupeCooperationOrganique"><rect codeLine="108" fill="#E0FFFF" height="91.6094" id="GroupeCooperationOrganique" style="stroke:#C6C6C6;stroke-width:1.0;" width="220" x="1696" y="1308.5" /><ellipse cx="1710" cy="1329.9023" fill="#ADD1B2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;" /><path d="M1711.8281,1334.1523 Q1711.4219,1334.3555 1710.9688,1334.4648 Q1710.5156,1334.5742 1710.0313,1334.5742 Q1708.25,1334.5742 1707.3125,1333.418 Q1706.3906,1332.2461 1706.3906,1330.043 Q1706.3906,1327.8242 1707.3125,1326.668 Q1708.25,1325.4961 1710.0313,1325.4961 Q1710.5156,1325.4961 1710.9688,1325.6055 Q1711.4375,1325.6992 1711.8281,1325.918 L1711.8281,1327.8398 Q1711.3906,1327.4336 1710.9688,1327.2461 Q1710.5469,1327.043 1710.1094,1327.043 Q1709.1563,1327.043 1708.6719,1327.8086 Q1708.1875,1328.5586 1708.1875,1330.043 Q1708.1875,1331.5117 1708.6719,1332.2617 Q1709.1563,1333.0117 1710.1094,1333.0117 Q1710.5469,1333.0117 1710.9688,1332.8242 Q1711.3906,1332.6367 1711.8281,1332.2305 L1711.8281,1334.1523 Z " fill="#000000" /><a href="StructureDefinition-GroupeCooperationOrganique.html" target="_top" title="StructureDefinition-GroupeCooperationOrganique.html" xlink:actuate="onRequest" xlink:href="StructureDefinition-GroupeCooperationOrganique.html" xlink:show="new" xlink:title="StructureDefinition-GroupeCooperationOrganique.html" xlink:type="simple"><text fill="#0000FF" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="170" x="1733" y="1333.7104">GroupeCooperationOrganique</text></a><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1697" x2="1915" y1="1351.3047" y2="1351.3047" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="11" lengthAdjust="spacing" textLength="107" x="1712" y="1375.5151">role : Coding [0..1]</text><line style="stroke:#C6C6C6;stroke-width:1.0;" x1="1697" x2="1915" y1="1392.1094" y2="1392.1094" /></g><!--link EntiteGeographiqueExercice to PersonneMorale--><g id="link_EntiteGeographiqueExercice_PersonneMorale"><path codeLine="167" d="M2392.3,583.26 C2022.01,603.28 1201.11,702.16 765,1178 C671.4,1280.13 637.71,1427.32 629.5,1560.94 " fill="none" id="EntiteGeographiqueExercice-PersonneMorale" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="22" x="2352.728" y="571.0237">1..*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="610.557" y="1540.0283">1</text></g><!--link EntiteGeographiqueExercice to EntiteGroupementStructure--><g id="link_EntiteGeographiqueExercice_EntiteGroupementStructure"><path codeLine="168" d="M2392.16,709.38 C2206.35,839.52 1917.29,1047.43 1679,1243 C1653.82,1263.66 1626.96,1287.95 1604.96,1308.48 " fill="none" id="EntiteGeographiqueExercice-EntiteGroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2350.547" y="701.6761">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1593.9479" y="1287.5359">*</text></g><!--link EntiteGeographiqueExercice to EtablissementINSEE--><g id="link_EntiteGeographiqueExercice_EtablissementINSEE"><path codeLine="169" d="M2392.41,1025.11 C2358.08,1105.98 2325.24,1183.34 2300.07,1242.63 " fill="none" id="EntiteGeographiqueExercice-EtablissementINSEE" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2368.4963" y="1030.1008">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2267.7544" y="1222.1821">0..1</text></g><!--link EntiteGeographiqueExercice to RelationEGE--><g id="link_EntiteGeographiqueExercice_RelationEGE"><path codeLine="170" d="M2441.8,1148.3 C2440.43,1158.26 2439.16,1168.17 2438,1178 C2436.17,1193.45 2434.02,1197.96 2438,1213 C2447.09,1247.33 2466.73,1282.03 2484.27,1308.37 " fill="none" id="EntiteGeographiqueExercice-RelationEGE" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="#262626" points="2443.0258,1199.8506,2443.4426,1192.2536,2438.8976,1193.4595,2443.0258,1199.8506" style="stroke:#262626;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="67" x="2461" y="1200.1387">port&#233;e par</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="22" x="2407.5331" y="1177.7019">1..*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2461.6986" y="1287.7969">*</text></g><!--link EntiteGeographiqueExercice to RelationEGE--><g id="link_EntiteGeographiqueExercice_RelationEGE"><path codeLine="171" d="M2550.13,1148.23 C2547.91,1170.11 2545.53,1191.77 2543,1213 C2539.17,1245.1 2532.75,1280.99 2527.37,1308.45 " fill="none" id="EntiteGeographiqueExercice-RelationEGE-1" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="#262626" points="2549.4374,1199.9446,2552.7829,1193.1111,2548.1274,1192.4498,2549.4374,1199.9446" style="stroke:#262626;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="57" x="2569" y="1200.1387">porteuse</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="2538.5834" y="1177.6309">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2510.8368" y="1287.5015">*</text></g><!--link EntiteGroupementStructure to PersonneMorale--><g id="link_EntiteGroupementStructure_PersonneMorale"><path codeLine="172" d="M1454.68,1386.14 C1365.11,1411.51 1231.6,1446.43 1113,1466 C1034.23,1478.99 816.24,1444.79 755,1496 C733.31,1514.14 715.87,1536.26 701.9,1560.66 " fill="none" id="EntiteGroupementStructure-PersonneMorale" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1430.8648" y="1375.3416">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="668.6677" y="1539.7409">0..1</text></g><!--link EntiteGroupementStructure to GroupementStructure--><g id="link_EntiteGroupementStructure_GroupementStructure"><path codeLine="173" d="M1573.52,1400.6 C1607.86,1500.42 1689.97,1739.08 1724.39,1839.14 " fill="none" id="EntiteGroupementStructure-GroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1557.8114" y="1429.0554">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="1685.1011" y="1818.5346">1..1</text></g><!--link GroupeCooperationConventionnelle to PersonneMorale--><g id="link_GroupeCooperationConventionnelle_PersonneMorale"><path codeLine="174" d="M844.24,1397.08 C796.31,1419.13 745.66,1451.17 714,1496 C699.91,1515.95 688.53,1537.91 679.37,1560.92 " fill="none" id="GroupeCooperationConventionnelle-PersonneMorale" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="820.6516" y="1386.6654">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="661.7517" y="1540.0078">1</text></g><!--link PersonneMorale to UniteLegaleINSEE--><g id="link_PersonneMorale_UniteLegaleINSEE"><path codeLine="175" d="M505.65,2210.12 C490.71,2243.39 476.24,2275.61 463.17,2304.71 " fill="none" id="PersonneMorale-UniteLegaleINSEE" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="483.9152" y="2239.2616">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="431.3132" y="2284.0662">0..1</text></g><!--link EntiteGeographiqueExercice to SituationExercice--><g id="link_EntiteGeographiqueExercice_SituationExercice"><path codeLine="176" d="M2665.79,1148.1 C2677.12,1225.14 2686.62,1289.75 2691.8,1324.92 " fill="none" id="EntiteGeographiqueExercice-SituationExercice" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2677.2777" y="1177.4991">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2672.4138" y="1304.1013">*</text></g><!--link EntiteGeographiqueExercice to Certificat--><g id="link_EntiteGeographiqueExercice_Certificat"><path codeLine="177" d="M2392.23,583.69 C1999.54,605.28 1095.84,713.22 632,1243 C302.6,1619.23 203.04,2260.47 184.46,2403.26 " fill="none" id="EntiteGeographiqueExercice-Certificat" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2350.6195" y="605.655">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="166.6414" y="2382.6951">*</text></g><!--link PersonneMorale to Certificat--><g id="link_PersonneMorale_Certificat"><path codeLine="178" d="M496.73,2027.31 C417.11,2104.64 321.7,2204.96 249,2305 C226.06,2336.56 205.83,2376.82 193.52,2403.45 " fill="none" id="PersonneMorale-Certificat" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="454.7428" y="2021.1422">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="210.3161" y="2382.6372">0..1</text></g><!--link EntiteGeographiqueExercice to EquipementMaterielLourd--><g id="link_EntiteGeographiqueExercice_EquipementMaterielLourd"><path codeLine="179" d="M2392.31,677.48 C2161.03,800.67 1761.06,1021.9 1438,1243 C1344.58,1306.94 1089.07,1458.98 1040,1561 C895.24,1861.95 1046.94,2289.77 1092.14,2403.39 " fill="none" id="EntiteGeographiqueExercice-EquipementMaterielLourd" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="2366.3534" y="668.8915">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1071.2457" y="2382.5654">*</text></g><!--link EntiteGeographiqueExercice to ActiviteAutoriseeExercee--><g id="link_EntiteGeographiqueExercice_ActiviteAutoriseeExercee"><path codeLine="180" d="M2392.41,584.64 C2017.87,608.25 1188.15,720.09 827,1243 C792.99,1292.25 861.53,2226.74 874.82,2403.34 " fill="none" id="EntiteGeographiqueExercice-ActiviteAutoriseeExercee" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="#262626" points="828.5627,1510.9132,822.1215,1514.9627,825.7319,1517.9754,828.5627,1510.9132" style="stroke:#262626;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="85" x="845" y="1518.1387">exerc&#233;e dans</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2350.806" y="606.6392">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="886.8826" y="2382.7904">*</text></g><!--link GroupeCooperationConventionnelle to ActiviteAutoriseeExercee--><g id="link_GroupeCooperationConventionnelle_ActiviteAutoriseeExercee"><path codeLine="181" d="M966.74,1433.23 C959.55,1591.89 939.97,1964.28 903,2275 C897.63,2320.13 888.43,2372.09 882.53,2403.46 " fill="none" id="GroupeCooperationConventionnelle-ActiviteAutoriseeExercee" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="949.3935" y="1462.286">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="865.0593" y="2382.6491">*</text></g><!--link PersonneMorale to ActiviteAutoriseeExercee--><g id="link_PersonneMorale_ActiviteAutoriseeExercee"><path codeLine="182" d="M740.85,2210.1 C749.6,2232.36 758.99,2254.2 769,2275 C792.18,2323.14 829.09,2373.02 853.19,2403.29 " fill="none" id="PersonneMorale-ActiviteAutoriseeExercee" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="#262626" points="775.0108,2261.4422,773.4058,2254.005,769.3408,2256.3688,775.0108,2261.4422" style="stroke:#262626;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="48" x="792" y="2262.1387">titulaire</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="753.284" y="2239.2412">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="830.1731" y="2382.7308">*</text></g><!--link PersonneMorale to ActiviteAutoriseeExercee--><g id="link_PersonneMorale_ActiviteAutoriseeExercee"><path codeLine="183" d="M612.24,2210.38 C619.17,2233.46 629.46,2255.34 644,2275 C671.09,2311.62 702.61,2282.13 742,2305 C786.81,2331.01 828.65,2374.54 853.54,2403.26 " fill="none" id="PersonneMorale-ActiviteAutoriseeExercee-1" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="#262626" points="651.1245,2260.4819,646.9402,2254.1273,644.0042,2257.8004,651.1245,2260.4819" style="stroke:#262626;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="70" x="667" y="2262.1387">exploitante</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="576.8159" y="2239.5277">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="829.022" y="2382.6274">*</text></g><!--link EntiteGeographiqueExercice to LicenceExploitation--><g id="link_EntiteGeographiqueExercice_LicenceExploitation"><path codeLine="184" d="M2392.32,758.52 C2276.38,882.22 2138.7,1057.17 2076,1243 C1927.47,1683.23 2063.97,2268.09 2099.21,2403.28 " fill="none" id="EntiteGeographiqueExercice-LicenceExploitation" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="2366.3638" y="787.3862">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2111.9188" y="2382.7189">0..1</text></g><!--link EntiteGeographiqueExercice to Engagement--><g id="link_EntiteGeographiqueExercice_Engagement"><path codeLine="185" d="M2392.28,739.65 C2261.77,862.85 2097.91,1044.8 2017,1243 C1927.25,1462.85 1930.91,2244.1 1932.63,2403.48 " fill="none" id="EntiteGeographiqueExercice-Engagement" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2350.6713" y="733.0339">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1945.1165" y="2382.6731">*</text></g><!--link PersonneMorale to Engagement--><g id="link_PersonneMorale_Engagement"><path codeLine="186" d="M805.21,2049.93 C871.56,2110.22 953.68,2172.83 1040,2210 C1365.63,2350.19 1522.45,2132.19 1832,2305 C1872.34,2327.52 1902.44,2373.31 1918.87,2403.31 " fill="none" id="PersonneMorale-Engagement" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="823.1945" y="2044.7871">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="1897.6983" y="2382.7547">*</text></g><!--link EntiteGeographiqueExercice to OffreOperationnelle--><g id="link_EntiteGeographiqueExercice_OffreOperationnelle"><path codeLine="187" d="M2771.52,1030.44 C2824.31,1156.32 2873.18,1272.86 2895.01,1324.91 " fill="none" id="EntiteGeographiqueExercice-OffreOperationnelle" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2789.7825" y="1035.639">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2874.0901" y="1304.0893">*</text></g><!--link EntiteGeographiqueExercice to OrganisationInterne--><g id="link_EntiteGeographiqueExercice_OrganisationInterne"><path codeLine="188" d="M2771.5,848.47 C2898.45,1029.32 3051.88,1247.9 3105.96,1324.95 " fill="none" id="EntiteGeographiqueExercice-OrganisationInterne" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="22" x="2789.7227" y="846.5608">1..*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="3083.4553" y="1304.1372">*</text></g><!--link EntiteGeographiqueExercice to Emploi--><g id="link_EntiteGeographiqueExercice_Emploi"><path codeLine="189" d="M2771.84,770.07 C2960.4,960.35 3233.72,1236.16 3321.64,1324.88 " fill="none" id="EntiteGeographiqueExercice-Emploi" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="2789.8025" y="765.0983">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="3277.7254" y="1304.0534">0..1</text></g><!--link EntiteGeographiqueExercice to AidantDemarche--><g id="link_EntiteGeographiqueExercice_AidantDemarche"><path codeLine="190" d="M2771.7,663.33 C3008.32,774.79 3417.85,986.77 3715,1243 C3742.98,1267.13 3768.73,1300.92 3785.25,1324.76 " fill="none" id="EntiteGeographiqueExercice-AidantDemarche" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2789.308" y="653.9712">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="3795.8695" y="1304.1951">0..1</text></g><!--link EntiteGeographiqueExercice to MesureProtection--><g id="link_EntiteGeographiqueExercice_MesureProtection"><path codeLine="191" d="M2771.72,719.75 C3024.19,907.7 3453.93,1227.63 3584.35,1324.72 " fill="none" id="EntiteGeographiqueExercice-MesureProtection" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2789.3287" y="712.4188">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="3538.7886" y="1304.1475">0..1</text></g><!--link EntiteGeographiqueExercice to NoteLiaison--><g id="link_EntiteGeographiqueExercice_NoteLiaison"><path codeLine="192" d="M2771.53,648.29 C3038.31,752.13 3532.16,965.25 3892,1243 C3922.65,1266.66 3951.24,1300.85 3969.53,1324.92 " fill="none" id="EntiteGeographiqueExercice-NoteLiaison" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="24" x="2789.7929" y="672.8503">0..1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="3946.9406" y="1304.1013">*</text></g><!--link EntiteGeographiqueExercice to Agenda--><g id="link_EntiteGeographiqueExercice_Agenda"><path codeLine="193" d="M2771.81,611.96 C3104.11,679 3797.88,857.65 4240,1243 C4265.3,1265.05 4282.77,1299.88 4292.78,1324.53 " fill="none" id="EntiteGeographiqueExercice-Agenda" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2789.7323" y="600.8121">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="4272.4988" y="1304.2081">*</text></g><!--link EntiteGeographiqueExercice to RendezVous--><g id="link_EntiteGeographiqueExercice_RendezVous"><path codeLine="194" d="M2771.64,635.05 C3067.08,729.14 3646.6,938.11 4064,1243 C4095.41,1265.94 4124.21,1300.26 4142.55,1324.56 " fill="none" id="EntiteGeographiqueExercice-RendezVous" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="2789.5556" y="624.8041">*</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="4120.3827" y="1304.2436">*</text></g><!--link PersonneMorale to DispositifMedical--><g id="link_PersonneMorale_DispositifMedical"><path codeLine="195" d="M585.33,2210.07 C585.95,2232.07 588.04,2253.88 592,2275 C600.78,2321.85 623.11,2372.69 638.17,2403.44 " fill="none" id="PersonneMorale-DispositifMedical" style="stroke:#C6C6C6;stroke-width:1.0;" /><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="8" x="565.4627" y="2239.2105">1</text><text fill="#262626" font-family="IBM Plex Sans, Noto Sans, Verdana" font-size="12" lengthAdjust="spacing" textLength="6" x="616.691" y="2382.6252">*</text></g><!--link DocumentStructure to Document--><g id="link_DocumentStructure_Document"><path codeLine="196" d="M1203.48,1964.08 C1233.69,2078.54 1289.33,2289.3 1314.29,2383.87 " fill="none" id="DocumentStructure-to-Document" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1321.14,2382.37,1319.47,2403.49,1307.6,2385.94,1321.14,2382.37" style="stroke:#C6C6C6;stroke-width:1.0;" /></g><!--link EvenementStructure to Evenement--><g id="link_EvenementStructure_Evenement"><path codeLine="197" d="M1472,1980.59 C1472,2097.58 1472,2292.87 1472,2383.31 " fill="none" id="EvenementStructure-to-Evenement" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1479,2383.43,1472,2403.43,1465,2383.43,1479,2383.43" style="stroke:#C6C6C6;stroke-width:1.0;" /></g><!--link GroupementStructure to Groupement--><g id="link_GroupementStructure_Groupement"><path codeLine="198" d="M1730.41,1931.6 C1708.82,2033.11 1656.58,2278.8 1634.32,2383.47 " fill="none" id="GroupementStructure-to-Groupement" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1641.11,2385.17,1630.11,2403.28,1627.42,2382.26,1641.11,2385.17" style="stroke:#C6C6C6;stroke-width:1.0;" /></g><!--link GroupeCooperationOrganique to GroupementStructure--><g id="link_GroupeCooperationOrganique_GroupementStructure"><path codeLine="199" d="M1800.37,1400.6 C1788.69,1494.28 1761.74,1710.24 1748.15,1819.16 " fill="none" id="GroupeCooperationOrganique-to-GroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1755.08,1820.16,1745.66,1839.14,1741.19,1818.42,1755.08,1820.16" style="stroke:#C6C6C6;stroke-width:1.0;" /></g><!--link GroupeCooperationConventionnelle to GroupementStructure--><g id="link_GroupeCooperationConventionnelle_GroupementStructure"><path codeLine="200" d="M1095.74,1381.68 C1261.84,1418.52 1542.25,1489.2 1618,1561 C1690.66,1629.87 1720.43,1746.32 1732.35,1819.11 " fill="none" id="GroupeCooperationConventionnelle-to-GroupementStructure" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1739.33,1818.49,1735.38,1839.31,1725.49,1820.57,1739.33,1818.49" style="stroke:#C6C6C6;stroke-width:1.0;" /></g><!--link EntiteGroupementStructure to Membre--><g id="link_EntiteGroupementStructure_Membre"><path codeLine="201" d="M1601.86,1400.73 C1623.85,1422.02 1651.59,1446.87 1679,1466 C1754.14,1518.46 1814.42,1482.68 1862,1561 C2028.17,1834.48 1857.7,2246.78 1791.7,2384.97 " fill="none" id="EntiteGroupementStructure-to-Membre" style="stroke:#C6C6C6;stroke-width:1.0;" /><polygon fill="none" points="1797.82,2388.4,1782.77,2403.33,1785.23,2382.28,1797.82,2388.4" style="stroke:#C6C6C6;stroke-width:1.0;" /></g></g></svg>
+  </p>
+</div>
+
+<!-- Script pour les contrôles SVG interactifs -->
+<script>
+(function() {
+  // Attendre que le DOM soit complètement chargé
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAllSvgWrappers);
+  } else {
+    initAllSvgWrappers();
+  }
+
+  function initAllSvgWrappers() {
+    // Initialiser tous les wrappers SVG sur la page
+    const wrappers = document.querySelectorAll('.svg-wrap');
+    wrappers.forEach(wrap => initSvgWrapper(wrap));
+  }
+
+  function initSvgWrapper(wrap) {
+    if (!wrap) return;
+
+    // Trouver le SVG inclus
+    const svg = wrap.querySelector('svg');
+    if (!svg) {
+      console.warn('SVG non trouvé dans', wrap);
+      return;
+    }
+
+    let scale = 1;
+    let translateX = 0;
+    let translateY = 0;
+    const zoomStep = 0.15;
+    const minScale = 0.3;
+    const maxScale = 5;
+    const panSpeed = 1;
+
+    let isPanning = false;
+    let startX = 0;
+    let startY = 0;
+
+    // Fonction pour vérifier si on est en fullscreen
+    function isFullscreen() {
+      return document.fullscreenElement === wrap;
+    }
+
+    function applyTransform() {
+      if (isFullscreen()) {
+        svg.style.transformOrigin = "center center";
+        svg.style.transform = `translate(${translateX}px, ${translateY}px) scale(${scale})`;
+      } else {
+        // En mode normal, pas de transformation
+        svg.style.transform = '';
+      }
+    }
+
+    // Récupérer les boutons de contrôle pour ce wrapper spécifique
+    const zoomInBtn = wrap.querySelector('.svg-zoom-in');
+    const zoomOutBtn = wrap.querySelector('.svg-zoom-out');
+    const zoomResetBtn = wrap.querySelector('.svg-zoom-reset');
+    const fsBtn = wrap.querySelector('.svg-fullscreen');
+
+    /* ZOOM PAR BOUTONS */
+    if (zoomInBtn) {
+      zoomInBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = Math.min(maxScale, scale + zoomStep);
+        applyTransform();
+      });
+    }
+
+    if (zoomOutBtn) {
+      zoomOutBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = Math.max(minScale, scale - zoomStep);
+        applyTransform();
+      });
+    }
+
+    if (zoomResetBtn) {
+      zoomResetBtn.addEventListener('click', (e) => {
+        if (!isFullscreen()) return; // Actif uniquement en fullscreen
+        e.preventDefault();
+        e.stopPropagation();
+        scale = 1;
+        translateX = 0;
+        translateY = 0;
+        applyTransform();
+      });
+    }
+
+    /* ZOOM À LA MOLETTE */
+    wrap.addEventListener('wheel', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      e.preventDefault();
+      const delta = e.deltaY < 0 ? zoomStep : -zoomStep;
+      scale = Math.min(maxScale, Math.max(minScale, scale + delta));
+      applyTransform();
+    }, { passive: false });
+
+    /* PAN (déplacement à la souris) */
+    wrap.addEventListener('mousedown', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+
+      // Ignorer si clic sur les boutons de contrôle
+      if (e.target.closest('.svg-controls')) return;
+
+      // Ignorer si clic sur un lien ou élément cliquable dans le SVG
+      if (e.target.tagName === 'A' || e.target.closest('a')) return;
+      if (e.target.hasAttribute('href') || e.target.getAttribute('xlink:href')) return;
+
+      // Ignorer si ce n'est pas le bouton gauche
+      if (e.button !== 0) return;
+
+      e.preventDefault();
+      isPanning = true;
+      startX = e.clientX - (translateX / panSpeed);
+      startY = e.clientY - (translateY / panSpeed);
+      wrap.classList.add('grabbing');
+    });
+
+    document.addEventListener('mousemove', (e) => {
+      if (!isPanning) return;
+      e.preventDefault();
+      const deltaX = (e.clientX - startX) * panSpeed;
+      const deltaY = (e.clientY - startY) * panSpeed;
+      translateX = deltaX;
+      translateY = deltaY;
+      applyTransform();
+    });
+
+    document.addEventListener('mouseup', (e) => {
+      if (isPanning) {
+        isPanning = false;
+        wrap.classList.remove('grabbing');
+      }
+    });
+
+    document.addEventListener('mouseleave', () => {
+      if (isPanning) {
+        isPanning = false;
+        wrap.classList.remove('grabbing');
+      }
+    });
+
+    /* PINCH ZOOM (mobile) */
+    let touchDistance = null;
+    let lastTouchX = 0;
+    let lastTouchY = 0;
+
+    wrap.addEventListener('touchstart', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      if (e.touches.length === 2) {
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        touchDistance = Math.sqrt(dx*dx + dy*dy);
+
+        lastTouchX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+        lastTouchY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      } else if (e.touches.length === 1) {
+        lastTouchX = e.touches[0].clientX;
+        lastTouchY = e.touches[0].clientY;
+      }
+    });
+
+    wrap.addEventListener('touchmove', (e) => {
+      if (!isFullscreen()) return; // Actif uniquement en fullscreen
+      if (e.touches.length === 2) {
+        e.preventDefault();
+
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        const newDist = Math.sqrt(dx*dx + dy*dy);
+
+        if (touchDistance) {
+          const diff = newDist - touchDistance;
+          scale += diff * 0.005;
+          scale = Math.min(maxScale, Math.max(minScale, scale));
+          applyTransform();
+        }
+
+        touchDistance = newDist;
+      } else if (e.touches.length === 1 && scale > 1) {
+        e.preventDefault();
+        const touchX = e.touches[0].clientX;
+        const touchY = e.touches[0].clientY;
+
+        translateX += touchX - lastTouchX;
+        translateY += touchY - lastTouchY;
+        applyTransform();
+
+        lastTouchX = touchX;
+        lastTouchY = touchY;
+      }
+    }, { passive: false });
+
+    wrap.addEventListener('touchend', () => {
+      touchDistance = null;
+    });
+
+    /* FULLSCREEN */
+    if (fsBtn) {
+      fsBtn.addEventListener('click', async (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        try {
+          if (!document.fullscreenElement) {
+            // Réinitialiser zoom/pan avant fullscreen
+            scale = 1;
+            translateX = 0;
+            translateY = 0;
+            applyTransform();
+            await wrap.requestFullscreen();
+          } else {
+            await document.exitFullscreen();
+          }
+        } catch (err) {
+          console.error('Erreur fullscreen:', err);
+        }
+      });
+    }
+
+    // Gérer fullscreenchange pour réinitialiser quand on sort du fullscreen
+    document.addEventListener('fullscreenchange', () => {
+      if (!isFullscreen()) {
+        // Sortie du fullscreen : réinitialiser le zoom/pan
+        scale = 1;
+        translateX = 0;
+        translateY = 0;
+        applyTransform();
+      }
+    });
+  }
+})();
+</script>
+
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+<script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div style="background-color:var(--footer-nav-bg-color)">
+        <table style="width:100%">
+          <tbody>
+            <tr>
+              <td style="text-align:left">&#xA0;
+
+                <a href="ressops.html">&lt;prev</a>
+
+              </td>
+              <td style="text-align:center">
+                <a href="#top">top</a>
+              </td>
+              <td style="text-align:right">&#xA0;
+
+                <a href="change_notes.html">next&gt;</a>
+
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2020+ <a style="color:var(--footer-hyperlink-text-color)" href="https://esante.gouv.fr">Agence du Numérique en Santé (ANS) - 2-10 Rue d&#39;Oradour-sur-Glane, 75015 Paris</a>.  Package ans.fr.mos#0.1.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 16, 2026 15:44+0000">2026-12-16</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)"></span>
+            Liens: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table des matières </a> |
+<a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA </a> |
+<a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://interop.esante.gouv.fr/ig/mos/history.html">Historique des versions </a>
+ | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/ansforge/FIG_ans-ig-sample/issues/new">New Issue</a>
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+  
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+
+  <!-- Ajout ANS -->
+  <script src="assets/js/app.js" type="text/javascript"> </script>
+  <script src="assets/js/vendor.js" type="text/javascript"> </script>
+  <!-- Fin ajout ANS -->
+
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  
+
+  <!-- Analytics Below
+  ================================================== -->
+
+
+  <!-- AJOUT ANS -->
+
+<footer class="footer footer-principal" role="contentinfo">
+  <div class="footer__region1">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <div class="logos">        
+            <div class="logo logo--0">
+              <a href="https://solidarites-sante.gouv.fr" title="Ministère des Solidarités et de la Santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ministere.svg" alt="Ministère des Solidarités et de la Santé" width="133" height="77" loading="lazy" />
+                
+              </a>
+            </div>
+        
+            <div class="logo logo--1">
+              <a href="https://esante.gouv.fr/" title="Agence du numérique en santé (nouvelle fenêtre)" target="_blank" rel="nofollow">
+                
+                <img src="assets/images/logo-ANS-footer.svg" alt="Agence du numérique en santé" width="106" height="74" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4 text-center text-md-left">
+          <p class="footer__title">Agence du Numérique en Santé</p>
+          <p>2-10 Rue d'Oradour-sur-Glane 75015 Paris</p>
+
+          <!-- <div class="m-social">
+            <ul class="m-social__list">        
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.linkedin.com/company/agence-du-numerique-en-sante/" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-linkedin" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#linkedin"></use></svg>
+                  </div>
+                  <span class="sr-only">linkedin</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://twitter.com/esante_gouv_fr" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-twitter" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#twitter"></use></svg>
+                  </div>
+                  <span class="sr-only">twitter</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://www.youtube.com/channel/UCd1zuSaU5cE1lRCpwv_HSMA" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-youtube" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#youtube"></use></svg>
+                  </div>
+                  <span class="sr-only">youtube</span>
+                </a>
+              </li>
+              <li class="m-social__item">
+                <a class="m-social__link" href="https://esante.gouv.fr/rss.xml" target="_blank" rel="nofollow">
+                  <div class="m-social__icon">
+                    <svg class="svg-icon svg-rss" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#rss"></use></svg>
+                  </div>
+                  <span class="sr-only">rss</span>
+                </a>
+              </li>
+            </ul>
+          </div> -->
+        </div>
+        
+        <div class="col-6 col-lg-4">
+          <ul class="footer-list">
+            <li class="footer-list__item footer-list__item--hasIcon">
+              <a href="mailto:ci-sis@esante.gouv.fr" class="mailto-link">
+                <svg class="svg-icon svg-angle-right" aria-hidden="true" focusable="false"><use href="assets/images/icon-sprite.svg#angle-right"></use></svg>Contact</a>
+              </li>
+              <!-- <li class="footer-list__item">
+                <a href="https://interop-pprod.esante.gouv.fr/ci-sis-specifications/wp-content/uploads/CGU_espace_de_tests_v1.1.pdf" class="file-link">Mentions légales</a>
+              </li>
+               -->
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    
+    <!-- <div class="footer__region2">
+      <div class="container">
+        <div class="footer-contentinfo">
+          <ul class="footer-list footer-list--inline">
+
+          </ul>
+        </div>
+      </div>
+    </div> -->
+  </footer>
+  </body>
+</html>
+
