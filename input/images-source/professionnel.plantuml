@@ -10,7 +10,16 @@ Class "[[StructureDefinition-ExerciceProfessionnel.html ExerciceProfessionnel]]"
   categorieProfessionnelle : Coding [0..1]
   dateEffetExercice : date [0..1]
   dateFinEffetExercice : date [0..1]
+  motifFinExercice : Coding [0..1]
   departementPremierReferencementAE : Coding [0..1]
+}
+
+Class "[[StructureDefinition-InterruptionExerciceProfessionnel.html InterruptionExerciceProfessionnel]]" as InterruptionExerciceProfessionnel {
+  dateDebutInterruption : date [0..1]
+  dateFinInterruption : date [0..1]
+  origineInterruption : Coding [0..1]
+  perimetreInterruption : Coding [0..1]
+  typeDureeInterruption : Coding [0..1]
 }
 
 Class "[[StructureDefinition-Professionnel.html Professionnel]]" as Professionnel {
@@ -71,6 +80,50 @@ Class NiveauFormation #LightBlue {
   dateFin : date [0..1]
 }
 
+Class "[[StructureDefinition-CapaciteSavoirfaire.html CapaciteSavoirfaire]]" as CapaciteSavoirfaire #LightCyan {
+  capaciteSavoirFaire : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceExclusive.html CompetenceExclusive]]" as CompetenceExclusive #LightCyan {
+  competenceExclusive : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceMedecine.html CompetenceMedecine]]" as CompetenceMedecine #LightCyan {
+  competenceMedecine : Coding [0..1]
+}
+
+Class "[[StructureDefinition-CompetenceMetier.html CompetenceMetier]]" as CompetenceMetier #LightCyan {
+  competenceMetier : Coding [0..1]
+}
+
+Class "[[StructureDefinition-DESCNonQualifiant.html DESCNonQualifiant]]" as DESCNonQualifiant #LightCyan {
+  DESCNonQualifiant : Coding [0..1]
+}
+
+Class "[[StructureDefinition-droitExerciceComplementaire.html DroitExerciceComplementaire]]" as DroitExerciceComplementaire #LightCyan {
+  droitExerciceComplementaire : Coding [0..1]
+}
+
+Class "[[StructureDefinition-FonctionQualifiee.html FonctionQualifiee]]" as FonctionQualifiee #LightCyan {
+  fonctionQualifiee : Coding [0..1]
+}
+
+Class "[[StructureDefinition-OrientationParticuliere.html OrientationParticuliere]]" as OrientationParticuliere #LightCyan {
+  orientationParticuliere : Coding [0..1]
+}
+
+Class "[[StructureDefinition-QualificationPAC.html QualificationPAC]]" as QualificationPAC #LightCyan {
+  qualificationPAC : Coding [0..1]
+}
+
+Class "[[StructureDefinition-Specialite.html Specialite]]" as Specialite #LightCyan {
+  specialite : Coding [0..1]
+}
+
+Class "[[StructureDefinition-SurspecialiteTransversale.html SurspecialiteTransversale]]" as SurspecialiteTransversale #LightCyan {
+  surspecialiteTransversale : Coding [0..1]
+}
+
 package "Dispositif d'authentification" as Dispositif_d'authentification_part {
   Class "[[StructureDefinition-Certificat.html Certificat]]" as Certificat
   Class "[[StructureDefinition-CarteProfessionnel.html CarteProfessionnel]]" as CarteProfessionnel
@@ -95,7 +148,7 @@ package "Agenda" as Agenda_part {
 }
 
 package "Structure" as Structure_part {
-  Class "[[StructureDefinition-EntiteGeographique.html EntiteGeographique]]" as EntiteGeographique
+  Class "[[StructureDefinition-EntiteGeographiqueExercice.html EntiteGeographiqueExercice]]" as EntiteGeographiqueExercice
 }
 
 package "Offre opérationnelle" as Offre_opérationnelle_part {
@@ -106,6 +159,7 @@ ExerciceProfessionnel "1" -- "*" SituationExercice
 ExerciceProfessionnel "1" -- "*" SavoirFaire
 ExerciceProfessionnel "*" -- "1" Professionnel
 ExerciceProfessionnel "1" -- "*" SituationOperationnelle
+ExerciceProfessionnel "1" -- "*" InterruptionExerciceProfessionnel
 ExerciceProfessionnel "0..1" -- "*" Certificat
 ExerciceProfessionnel "1" -- "*" CarteProfessionnel
 Professionnel "0..1" -- "*" NoteLiaison
@@ -114,10 +168,21 @@ Professionnel "*" -- "*" PersonnePriseCharge
 Professionnel "0..1" -- "*" AutorisationExercice
 Professionnel "*" -- "*" Agenda
 Professionnel "*" -- "*" RendezVous
-SituationExercice "*" -- "0..1" EntiteGeographique
+SituationExercice "*" -- "0..1" EntiteGeographiqueExercice
 SituationOperationnelle "*" -- "1" OffreOperationnelle
 ExerciceProfessionnel --> InscriptionOrdre : 0..*
 ExerciceProfessionnel --> AttributionParticuliere : 0..1
 ExerciceProfessionnel --> NiveauFormation : 0..*
+CapaciteSavoirfaire --|> SavoirFaire
+CompetenceExclusive --|> SavoirFaire
+CompetenceMedecine --|> SavoirFaire
+CompetenceMetier --|> SavoirFaire
+DESCNonQualifiant --|> SavoirFaire
+SavoirFaire <|- DroitExerciceComplementaire
+SavoirFaire <|-- FonctionQualifiee
+SavoirFaire <|-- OrientationParticuliere
+SavoirFaire <|-- QualificationPAC
+SavoirFaire <|-- Specialite
+SavoirFaire <|-- SurspecialiteTransversale
 
 @enduml
